@@ -1,12 +1,12 @@
 ---
-title: "9 Clever Responses to Being Called Quiet 🤐 when You're Sick of Hearing It ..."
+title: "9 Clever Responses to Being Called Quiet when You're Sick of Hearing It ..."
 description: "I’d Rather Be Quiet than Rude like You; I’m Only Quiet around the People I Can’t Stand; Not in Bed; I Don’t Waste Words"
 url: "https://funny.allwomenstalk.com/clever-responses-for-when-others-call-you-quiet/"
 category: "funny"
 last_updated: "2026-12-15"
 ---
 
-# 9 Clever Responses to Being Called Quiet 🤐 when You're Sick of Hearing It ...
+# 9 Clever Responses to Being Called Quiet when You're Sick of Hearing It ...
 
 Anyone who is quiet already knows that they're quiet. We don't need strangers pointing it out, because it's usually something that we're self-conscious about. That's why others should learn to stop drawing attention to the fact. Of course, we can't control them, and can only control ourselves. So instead of feeling awkward and embarrassed the next time someone asks you why you're being so quiet, you should say one of the following things:
 

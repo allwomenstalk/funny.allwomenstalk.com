@@ -1,12 +1,12 @@
 ---
-title: "17 Responses to Someone Asking What's Wrong 🤔 ..."
+title: "17 Responses to Someone Asking What's Wrong ..."
 description: "The Fact That I Have Resting Bitch Face; Do You Want a List?; There’s Trouble Back on My Home Planet; You Should Know; How Much I Care"
 url: "https://funny.allwomenstalk.com/responses-to-use-when-someone-asks-whats-wrong/"
 category: "funny"
 last_updated: "2026-12-15"
 ---
 
-# 17 Responses to Someone Asking What's Wrong 🤔 ...
+# 17 Responses to Someone Asking What's Wrong ...
 
 Don't you hate when you're just sitting around, minding your own business, and someone walks up to you and asks what's wrong. If you're actually in a good mood that day, you'll be insulted. Even if they hit the nail on the head and you're genuinely upset, you probably won't want to talk about it. So here are a few responses to use the next time someone asks you what's wrong:
 

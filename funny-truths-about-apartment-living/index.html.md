@@ -1,12 +1,12 @@
 ---
-title: "15 Funny Truths 🤣about Apartment Living Anyone Can Relate to ..."
+title: "15 Funny Truths about Apartment Living Anyone Can Relate to ..."
 description: "Apartment Living Truth #54; Apartment Living Truth #82; Apartment Living Truth #17; Apartment Living Truth #90; Apartment Living Truth #15"
 url: "https://funny.allwomenstalk.com/funny-truths-about-apartment-living/"
 category: "funny"
 last_updated: "2026-12-15"
 ---
 
-# 15 Funny Truths 🤣about Apartment Living Anyone Can Relate to ...
+# 15 Funny Truths about Apartment Living Anyone Can Relate to ...
 
 There are some **truths about apartment living** that I think you should know about. My family of four (plus a goofy golden retriever) lugged our remaining possessions into the second floor, two-bedroom, 950 square foot apartment. We had sold our home, most of our furniture (including beds and couches), and all our décor. Why? Eighteen months ago, we embarked on our dream project – to find some land, build a small ultra-modern home, put in a pool, and live with less material things. We were opting for the great outdoors and seeking some peace and quiet, none of which we can be found living in a huge neighborhood. They can’t be found in apartment living either.
 

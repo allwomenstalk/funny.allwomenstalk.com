@@ -1,12 +1,12 @@
 ---
-title: "51 Jokes 🃏 That Will Make You Giggle or Groan ..."
+title: "51 Jokes That Will Make You Giggle or Groan ..."
 description: "If you're a huge fan of John Green, the writer of The Fault in Our Stars, then you probably know all about his brother, Hank. The video down below stars the…"
 url: "https://funny.allwomenstalk.com/jokes-thatll-either-make-you-giggle-or-groan/"
 category: "funny"
 last_updated: "2026-12-15"
 ---
 
-# 51 Jokes 🃏 That Will Make You Giggle or Groan ...
+# 51 Jokes That Will Make You Giggle or Groan ...
 
 If you're a huge fan of John Green, the writer of The Fault in Our Stars, then you probably know all about his brother, Hank. The video down below stars the hysterical Green brother. You can hear him tell random jokes that'll either make you laugh out loud or groan. But either way, you're going to end up telling the jokes to your friends later in the day.
 

@@ -1,12 +1,12 @@
 ---
-title: "Silly Tattoos You Won't Believe People Actually Kept 🤐 ..."
+title: "Silly Tattoos You Won't Believe People Actually Kept ..."
 description: "Baby Portrait; Suspenders; Megan or Hollie?; Instant Regret; Bee Hive or..."
 url: "https://funny.allwomenstalk.com/silly-tattoos-you-wont-believe-someone-actually-stuck-with/"
 category: "funny"
 last_updated: "2026-12-15"
 ---
 
-# Silly Tattoos You Won't Believe People Actually Kept 🤐 ...
+# Silly Tattoos You Won't Believe People Actually Kept ...
 
 It's sad to say but there are so many cringeworthy tattoo fails out there! Misspelled words, bad artwork, or some people just choose really off the wall stuff to ink on themselves. If you're thinking about getting some ink, make sure you go to a reputable source and scroll through these silly tattoo photos for examples of what not to get!
 

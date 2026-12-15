@@ -1,12 +1,12 @@
 ---
-title: "The Funniest \"Leave My Food Alone\" Notes Seen on Fridges 🥗 ..."
+title: "The Funniest \"Leave My Food Alone\" Notes Seen on Fridges ..."
 description: "The Spoiler; Food Dates; Name That Food; Karma; Pay Raise"
 url: "https://funny.allwomenstalk.com/the-funniest-leave-my-food-alone-notes-ever-to-be-seen-on-fridges/"
 category: "funny"
 last_updated: "2026-12-15"
 ---
 
-# The Funniest "Leave My Food Alone" Notes Seen on Fridges 🥗 ...
+# The Funniest "Leave My Food Alone" Notes Seen on Fridges ...
 
 if you have ever shared a house/apartment or worked in an office with kitchen facilities you will be familiar with the Battle of the Fridge. In the battle for ownership of space and proprietorship of the lunch you bring from home, salvos are made in the form of notes. Most of us are content with a simple sticky note with our name on but sometimes there's the housemate or workmate that has no respect for ownership. And that's when the Battle of the Fridge reaches epic proportions.
 

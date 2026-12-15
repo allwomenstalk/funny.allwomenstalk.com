@@ -1,12 +1,12 @@
 ---
-title: "20 Entertaining Texting Games to Play 🤳 when You're Bored ..."
+title: "20 Entertaining Texting Games to Play when You're Bored ..."
 description: "Song Lyrics; Word Scrambler; Question for a Question; Personal Trivia; Letter Game"
 url: "https://funny.allwomenstalk.com/texting-games-to-play-when-youre-bored/"
 category: "funny"
 last_updated: "2026-12-15"
 ---
 
-# 20 Entertaining Texting Games to Play 🤳 when You're Bored ...
+# 20 Entertaining Texting Games to Play when You're Bored ...
 
 You don't need dozens of apps in order to have fun on your phone because there are entertaining texting games to play when you're bored.
 

@@ -3,7 +3,7 @@ title: "7 of America's Strangest Laws ..."
 description: "In Alabama, It is Illegal to Play Dominoes on a Sunday; In Alaska, No Child is Allowed to Build a Snowman Taller than Himself/herself on School Property"
 url: "https://funny.allwomenstalk.com/of-americas-strangest-laws/"
 category: "funny"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 of America's Strangest Laws ...
@@ -42,15 +42,15 @@ As Americans, we are amazing, unique people. With that, we also can be a little 
 
 ## Related Posts
 
-- [riche stylo sky](https://lifestyle.allwomenstalk.com/types-of-clouds-to-watch-when-gazing-at-the-sky/)
-- [snl cajun man](https://movies.allwomenstalk.com/saturday-night-live-characters-we-miss/)
 - [daniel howell shirtless](https://funny.allwomenstalk.com/funniest-dan-and-phil-videos-on-youtube/)
+- [underdogs girlfriend](https://movies.allwomenstalk.com/most-charming-underdogs-on-tv/)
 - [best sitcom finales](https://movies.allwomenstalk.com/series-finales-ranked-from-worst-to-best/)
-- [michael che sister](https://movies.allwomenstalk.com/hilarious-sketch-comedy-shows-besides-snl/)
+- [dj roomba parks and rec](https://movies.allwomenstalk.com/parks-and-rec-characters-weve-all-identified-with/)
+- [snl cajun man](https://movies.allwomenstalk.com/saturday-night-live-characters-we-miss/)
 - [bloopers pitch perfect](https://funny.allwomenstalk.com/blooper-reels-to-watch-right-here-and-now/)
 - [what days is emmerdale on](https://movies.allwomenstalk.com/long-running-british-soap-operas/)
-- [underdogs girlfriend](https://movies.allwomenstalk.com/most-charming-underdogs-on-tv/)
-- [dj roomba parks and rec](https://movies.allwomenstalk.com/parks-and-rec-characters-weve-all-identified-with/)
+- [michael che sister](https://movies.allwomenstalk.com/hilarious-sketch-comedy-shows-besides-snl/)
+- [riche stylo sky](https://lifestyle.allwomenstalk.com/types-of-clouds-to-watch-when-gazing-at-the-sky/)
 - [neil patrick harris videos](https://funny.allwomenstalk.com/hysterical-neil-patrick-harris-videos-youll-love/)
 - [7 Weirdest Urban Legends ...](https://allwomenstalk.com/7-urban-legends/)
 - [8 Bizarre, Outdated Laws ...](https://allwomenstalk.com/8-bizarre-outdated-laws/)

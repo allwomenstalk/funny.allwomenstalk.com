@@ -3,7 +3,7 @@ title: "7️⃣ of the Funniest Ways to Say No to Alcohol ..."
 description: "I Don’t Need to Loosen up. I Just Got It Together; I Don’t Look Good in a Lamp Shade; I'm Saving My Brain Cells for Science"
 url: "https://funny.allwomenstalk.com/funny-ways-to-turn-down-alcohol/"
 category: "funny"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7️⃣ of the Funniest Ways to Say No to Alcohol ...
@@ -42,13 +42,13 @@ You should never feel embarrassed about turning down drinks at a party. After al
 
 ## Related Posts
 
-- [dessert wine pairing chart](https://food.allwomenstalk.com/wine-hacks-to-help-you-get-your-drink-on/)
-- [good fruit smoothie combinations](https://food.allwomenstalk.com/clever-smoothie-combos-youve-never-tasted/)
-- [whats the best flavored water](https://food.allwomenstalk.com/the-healthiest-fruits-for-creating-flavored-water/)
 - [cocktails fire](https://food.allwomenstalk.com/cocktails-that-are-perfect-for-drinking-by-the-fire/)
-- [marshmallow flask](https://food.allwomenstalk.com/marshmallow-drinks-to-sip-on-this-season/)
 - [pumpkin menu starbucks](https://food.allwomenstalk.com/pumpkin-spice-menu-items-from-starbucks/)
+- [dessert wine pairing chart](https://food.allwomenstalk.com/wine-hacks-to-help-you-get-your-drink-on/)
+- [marshmallow flask](https://food.allwomenstalk.com/marshmallow-drinks-to-sip-on-this-season/)
+- [whats the best flavored water](https://food.allwomenstalk.com/the-healthiest-fruits-for-creating-flavored-water/)
 - [healthiest thing to drink in the morning](https://food.allwomenstalk.com/start-your-day-with-these-healthy-breakfast-drinks/)
+- [good fruit smoothie combinations](https://food.allwomenstalk.com/clever-smoothie-combos-youve-never-tasted/)
 - [soda substitutes](https://food.allwomenstalk.com/alternatives-to-soda-with-far-fewer-calories/)
 - [ice tray hacks](https://food.allwomenstalk.com/ice-cube-tray-hacks-you-have-to-try/)
 - [starbugs menu](https://food.allwomenstalk.com/the-secret-starbucks-holiday-menu/)

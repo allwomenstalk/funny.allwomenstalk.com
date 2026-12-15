@@ -3,7 +3,7 @@ title: "Watch Benedict Cumberbatch Impersonate 11 Celebrities in Just 60 Seconds
 description: "While promoting his new movie, The Imitation Game , acclaimed actor Benedict Cumberbatch was challenged to impersonate some of Hollywood's biggest names! He…"
 url: "https://funny.allwomenstalk.com/lol-watch-benedict-cumberbatch-impersonate-celebs-in-just-one-minute/"
 category: "funny"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # Watch Benedict Cumberbatch Impersonate 11 Celebrities in Just 60 Seconds
@@ -26,16 +26,16 @@ Do you think he did a good job with these celebrity impressions? If you love hil
 
 ## Related Posts
 
-- [THIS is How You Break the Internet - Watch Beyonce...](https://music.allwomenstalk.com/this-is-how-you-break-the-internet-watch-beyonces-new-homemade-music-video/)
-- [The "Jurassic World" Trailer is Everything You Cou...](https://movies.allwomenstalk.com/the-jurassic-world-trailer-is-everything-you-couldve-hoped-for/)
 - [Stand up for Human Rights Day! ...](https://lifestyle.allwomenstalk.com/stand-up-for-human-rights-day/)
-- [unknowns tv series](https://movies.allwomenstalk.com/great-unknown-tv-series-to-watch-this-winter/)
 - [The Force Has Been Awakened in New Star Wars Trail...](https://movies.allwomenstalk.com/the-force-has-been-awakened-in-new-star-wars-trailer/)
-- [loreal paris maximalist eyeshadow blinged and](https://wedding.allwomenstalk.com/aw-these-ring-cam-proposals-will-give-you-major-feels/)
-- [female baby cartoon characters](https://parenting.allwomenstalk.com/adorable-baby-girl-gets-really-emotional-while-watching-a-cartoon/)
-- [The Amazing Spider-Dad Surprises His Sick Son in H...](https://inspiration.allwomenstalk.com/the-amazing-spiderdad-surprises-his-sick-son-in-heart-warming-video/)
-- [Twins Separated at Birth Reunite Thanks to Social ...](https://lifestyle.allwomenstalk.com/twins-separated-at-birth-reunite-thanks-to-social-media/)
 - [dan in real life thanksgiving](https://movies.allwomenstalk.com/portrayals-of-thanksgiving-in-the-movies-and-on-tv/)
+- [unknowns tv series](https://movies.allwomenstalk.com/great-unknown-tv-series-to-watch-this-winter/)
+- [Twins Separated at Birth Reunite Thanks to Social ...](https://lifestyle.allwomenstalk.com/twins-separated-at-birth-reunite-thanks-to-social-media/)
+- [female baby cartoon characters](https://parenting.allwomenstalk.com/adorable-baby-girl-gets-really-emotional-while-watching-a-cartoon/)
+- [loreal paris maximalist eyeshadow blinged and](https://wedding.allwomenstalk.com/aw-these-ring-cam-proposals-will-give-you-major-feels/)
+- [The Amazing Spider-Dad Surprises His Sick Son in H...](https://inspiration.allwomenstalk.com/the-amazing-spiderdad-surprises-his-sick-son-in-heart-warming-video/)
+- [The "Jurassic World" Trailer is Everything You Cou...](https://movies.allwomenstalk.com/the-jurassic-world-trailer-is-everything-you-couldve-hoped-for/)
+- [THIS is How You Break the Internet - Watch Beyonce...](https://music.allwomenstalk.com/this-is-how-you-break-the-internet-watch-beyonces-new-homemade-music-video/)
 - [9 Iconic Roles in the Movies ...](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
 - [11 Hilarious Harry Potter Parody Videos ...](https://movies.allwomenstalk.com/hilarious-harry-potter-parody-videos/)
 

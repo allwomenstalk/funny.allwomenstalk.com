@@ -3,7 +3,7 @@ title: "13 Hilarious Hunger Games Inspired Pick up Lines ..."
 description: "Are You Looking for a Boyfriend? Because I Volunteer as Tribute; Was It the Jabberjays or Did You Just Say You Think I’m Hot?"
 url: "https://funny.allwomenstalk.com/hilarious-hunger-games-inspired-pick-up-lines/"
 category: "funny"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 13 Hilarious Hunger Games Inspired Pick up Lines ...
@@ -66,16 +66,16 @@ These pick up lines might not score you a hot date, but at least they entertaine
 
 ## Related Posts
 
-- [gmaes to play when bored](https://funny.allwomenstalk.com/texting-games-to-play-when-youre-bored/)
-- [i do desire we may be better strangers.](https://funny.allwomenstalk.com/clever-shakespearean-insults-to-add-to-your-vocabulary/)
-- [annoying massage](https://lifestyle.allwomenstalk.com/most-annoying-things-to-do-over-text-messages/)
-- [old fashion sayings](https://funny.allwomenstalk.com/old-sayings-and-their-origins/)
 - [chinese words and meanings in english](https://travel.allwomenstalk.com/chinese-words-you-need-to-know/)
+- [gmaes to play when bored](https://funny.allwomenstalk.com/texting-games-to-play-when-youre-bored/)
+- [old fashion sayings](https://funny.allwomenstalk.com/old-sayings-and-their-origins/)
+- [paris riche stylo smoky eye spark](https://inspiration.allwomenstalk.com/limiting-phrases-you-say-that-age-you/)
+- [i do desire we may be better strangers.](https://funny.allwomenstalk.com/clever-shakespearean-insults-to-add-to-your-vocabulary/)
+- [female police officer pick up lines](https://funny.allwomenstalk.com/funny-pick-up-lines-based-off-bbcs-sherlock/)
 - [pun lovers](https://funny.allwomenstalk.com/corny-and-hilarious-jokes-for-pun-lovers/)
 - [dating customs around the world](https://love.allwomenstalk.com/funny-dating-customs-around-the-world/)
 - [if you’re here, who’s running heaven?](https://funny.allwomenstalk.com/funny-replies-to-overused-pesky-pick-up-lines/)
-- [paris riche stylo smoky eye spark](https://inspiration.allwomenstalk.com/limiting-phrases-you-say-that-age-you/)
-- [female police officer pick up lines](https://funny.allwomenstalk.com/funny-pick-up-lines-based-off-bbcs-sherlock/)
+- [annoying massage](https://lifestyle.allwomenstalk.com/most-annoying-things-to-do-over-text-messages/)
 - [5 Mind Grabbing Scenes from the Twilight Series .....](https://twilight.allwomenstalk.com/5-mind-grabbing-scenes-from-the-twilight-series/)
 - [Top 10 Lines from the Movies ...](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
 

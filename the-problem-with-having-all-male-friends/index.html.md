@@ -3,7 +3,7 @@ title: "17 Problems Only Women with Lots of Guy Friends Understand ..."
 description: "Your Girl Friends Can't Understand How You're Not Secretly in Love with One of Them; You Are Expected to Speak for All Girls in Existence"
 url: "https://funny.allwomenstalk.com/the-problem-with-having-all-male-friends/"
 category: "funny"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 17 Problems Only Women with Lots of Guy Friends Understand ...
@@ -82,16 +82,16 @@ Do you have all guy friends, or do you mostly hang out with girls?
 
 ## Related Posts
 
-- [mean girl personality traits](https://love.allwomenstalk.com/mean-girl-traits-that-will-chase-boys-away/)
-- [most sensitive part in men](https://love.allwomenstalk.com/things-most-men-are-sensitive-about/)
 - [how to take things slow with a guy](https://love.allwomenstalk.com/how-to-stop-getting-screwed-over-by-men/)
 - [i love my psycho girlfriend](https://love.allwomenstalk.com/things-thatll-earn-you-the-title-of-a-psycho-girlfriend/)
-- [what on a man's mind](https://love.allwomenstalk.com/secrets-about-the-way-your-mans-mind-works/)
 - [how do you know if youre a good kisser](https://love.allwomenstalk.com/traits-that-make-a-woman-a-good-kisser/)
-- [bedrooms for men](https://love.allwomenstalk.com/men-dont-care-about-these-things-in-the-bedroom/)
-- [when he carries your bag](https://love.allwomenstalk.com/things-men-only-do-when-theyre-crazy-about-you/)
-- [signs a man is territorial](https://love.allwomenstalk.com/how-to-mark-your-territory-to-keep-women-away-from-your-man/)
+- [what on a man's mind](https://love.allwomenstalk.com/secrets-about-the-way-your-mans-mind-works/)
+- [mean girl personality traits](https://love.allwomenstalk.com/mean-girl-traits-that-will-chase-boys-away/)
 - [men in their 20s](https://love.allwomenstalk.com/annoying-habits-of-men-in-their-20s/)
+- [most sensitive part in men](https://love.allwomenstalk.com/things-most-men-are-sensitive-about/)
+- [signs a man is territorial](https://love.allwomenstalk.com/how-to-mark-your-territory-to-keep-women-away-from-your-man/)
+- [when he carries your bag](https://love.allwomenstalk.com/things-men-only-do-when-theyre-crazy-about-you/)
+- [bedrooms for men](https://love.allwomenstalk.com/men-dont-care-about-these-things-in-the-bedroom/)
 - [11 Things Guys Hate about Girls ...](https://love.allwomenstalk.com/things-guys-hate-about-girls/)
 - [8 Things I Wish I'd Always Known about Men ...](https://allwomenstalk.com/8-things-i-wish-id-always-known-about-men/)
 

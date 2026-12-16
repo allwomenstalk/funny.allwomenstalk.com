@@ -3,7 +3,7 @@ title: "25 Corny and Hilarious Jokes for Pun Lovers ..."
 description: "Start with Steak; Clowning around; Word Woes; Defying Gravity; Star Wars"
 url: "https://funny.allwomenstalk.com/corny-and-hilarious-jokes-for-pun-lovers/"
 category: "funny"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 25 Corny and Hilarious Jokes for Pun Lovers ...
@@ -117,16 +117,16 @@ Sources: _punoftheday.com_ and _yourdictionary.com_
 
 ## Related Posts
 
-- [marvel chat up lines](https://funny.allwomenstalk.com/funny-comic-book-pick-up-lines-to-use-on-any-marvel-fan/)
-- [if you’re here, who’s running heaven?](https://funny.allwomenstalk.com/funny-replies-to-overused-pesky-pick-up-lines/)
-- [all intensive purposes other misused phrases](https://funny.allwomenstalk.com/commonly-misused-words-and-expressions-in-my-neck-of-the-woods/)
-- [50s slang for cool](https://funny.allwomenstalk.com/silly-slang-terms-from-the-50s-to-bring-back/)
-- [i do desire we may be better strangers.](https://funny.allwomenstalk.com/clever-shakespearean-insults-to-add-to-your-vocabulary/)
-- [paris riche stylo smoky eye spark](https://inspiration.allwomenstalk.com/limiting-phrases-you-say-that-age-you/)
-- [old fashion sayings](https://funny.allwomenstalk.com/old-sayings-and-their-origins/)
 - [female police officer pick up lines](https://funny.allwomenstalk.com/funny-pick-up-lines-based-off-bbcs-sherlock/)
-- [western slang terms](https://funny.allwomenstalk.com/funny-old-west-slang-terms-we-should-use-again/)
+- [if you’re here, who’s running heaven?](https://funny.allwomenstalk.com/funny-replies-to-overused-pesky-pick-up-lines/)
+- [marvel chat up lines](https://funny.allwomenstalk.com/funny-comic-book-pick-up-lines-to-use-on-any-marvel-fan/)
 - [long smart sounding words](https://lifestyle.allwomenstalk.com/intelligent-sounding-words-you-can-easily-slip-into-a-conversation-today/)
+- [i do desire we may be better strangers.](https://funny.allwomenstalk.com/clever-shakespearean-insults-to-add-to-your-vocabulary/)
+- [old fashion sayings](https://funny.allwomenstalk.com/old-sayings-and-their-origins/)
+- [all intensive purposes other misused phrases](https://funny.allwomenstalk.com/commonly-misused-words-and-expressions-in-my-neck-of-the-woods/)
+- [paris riche stylo smoky eye spark](https://inspiration.allwomenstalk.com/limiting-phrases-you-say-that-age-you/)
+- [50s slang for cool](https://funny.allwomenstalk.com/silly-slang-terms-from-the-50s-to-bring-back/)
+- [western slang terms](https://funny.allwomenstalk.com/funny-old-west-slang-terms-we-should-use-again/)
 - [7 Amazing Satirists ...](https://allwomenstalk.com/7-amazing-satirists/)
 - [9 Movies That Make Me Laugh ...](https://7fun.net/9-movies-that-make-me-laugh/)
 

@@ -3,7 +3,7 @@ title: "7 Unfortunate Goofs from Politicians ..."
 description: "Talking out of Their …; Microphone off? Check …; Right Hook; Failed Geography at School; Not in Public, Anyway …"
 url: "https://funny.allwomenstalk.com/unfortunate-goofs-from-politicians/"
 category: "funny"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Unfortunate Goofs from Politicians ...
@@ -43,15 +43,15 @@ Politicians just keep coming out with gaffes. What is your own favorite politica
 ## Related Posts
 
 - [Netflix Needs to Add These Shows Pronto ...](https://movies.allwomenstalk.com/awesome-tv-shows-netflix-needs-to-add-to-their-site/)
-- [the most epic safety video ever made](https://travel.allwomenstalk.com/new-zealand-airline-releases-the-most-epic-safety-video-ever-made/)
-- [2014's Top Guilty Pleasure Reality Shows ...](https://movies.allwomenstalk.com/reality-shows-worth-checking-out/)
 - [Does Anyone Remember These TV Spin-Offs?](https://movies.allwomenstalk.com/tv-spin-offs-you-probably-forgot-about/)
-- [7 Private Eyes in the Movies and on TV Who Get the...](https://movies.allwomenstalk.com/private-eyes-in-the-movies-and-on-tv-who-get-the-job-done/)
-- [The US Remakes of These UK Hits Totally Flopped .....](https://7fun.net/british-shows-remade-for-the-us-which-flopped/)
 - [The First Look at Holiday Broadway Musical Event: ...](https://movies.allwomenstalk.com/the-first-look-at-holiday-broadway-musical-event-peter-pan-live/)
 - [Mockingjay Final Trailer Released: BURN! ...](https://movies.allwomenstalk.com/mockingjay-final-trailer-released-burn/)
 - [7 Awesome New Shows to Check out This Fall ...](https://movies.allwomenstalk.com/awesome-new-shows-to-check-out-this-fall/)
+- [2014's Top Guilty Pleasure Reality Shows ...](https://movies.allwomenstalk.com/reality-shows-worth-checking-out/)
 - [Whoa! "the Hunger Games" is Set to Come to Life on...](https://movies.allwomenstalk.com/whoa-the-hunger-games-is-set-to-come-to-life-on-stage/)
+- [7 Private Eyes in the Movies and on TV Who Get the...](https://movies.allwomenstalk.com/private-eyes-in-the-movies-and-on-tv-who-get-the-job-done/)
+- [the most epic safety video ever made](https://travel.allwomenstalk.com/new-zealand-airline-releases-the-most-epic-safety-video-ever-made/)
+- [The US Remakes of These UK Hits Totally Flopped .....](https://7fun.net/british-shows-remade-for-the-us-which-flopped/)
 - [7 Really Stupid Action Movies ...](https://movies.allwomenstalk.com/really-stupid-action-movies/)
 - [7 People Who Shouldn't Have Been Assassinated ...](https://celebs.allwomenstalk.com/7-people-who-shouldnt-have-been-assassinated/)
 

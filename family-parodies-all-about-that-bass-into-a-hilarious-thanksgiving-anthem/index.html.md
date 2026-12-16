@@ -3,7 +3,7 @@ title: "Family Parodies \"All about That Bass\" into a Hilarious Thanksgiving An
 description: "Every special holiday needs an anthem, right? With Thanksgiving just around the corner, the Holderness family Thanksgivi-fied (yes, I'm making that a word)…"
 url: "https://funny.allwomenstalk.com/family-parodies-all-about-that-bass-into-a-hilarious-thanksgiving-anthem/"
 category: "funny"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Family Parodies "All about That Bass" into a Hilarious Thanksgiving Anthem ...
@@ -16,16 +16,16 @@ Catchy songs, right?
 
 ## Related Posts
 
-- [good run songs](https://running.allwomenstalk.com/best-songs-for-your-running-playlist/)
 - [7 Hilarious Holiday Songs to Boost Your Spirit ...](https://funny.allwomenstalk.com/hilarious-holiday-songs-to-boost-your-spirit/)
-- [Hot Albums That Are Dropping at the End of 2015 .....](https://music.allwomenstalk.com/hot-albums-that-are-dropping-at-the-end-of/)
-- [cheddy hair](https://music.allwomenstalk.com/u-ks-biggest-stars-teamed-up-to-record-band-aid-charity-single/)
-- [taylor swift 1789](https://music.allwomenstalk.com/heres-taylor-swifts-album-in-an-epic-minute-mash-up/)
-- [Documentaries That All Musos Should See ...](https://music.allwomenstalk.com/documentaries-that-all-musos-should-see/)
 - [apple music info](https://music.allwomenstalk.com/all-you-need-to-know-about-apple-music/)
-- [The Soundtrack for an Adventurer's Life ...](https://music.allwomenstalk.com/the-soundtrack-for-an-adventurers-life/)
+- [Hot Albums That Are Dropping at the End of 2015 .....](https://music.allwomenstalk.com/hot-albums-that-are-dropping-at-the-end-of/)
 - [This Music Video Features 100 Real-life Couples & ...](https://music.allwomenstalk.com/this-music-video-features-real-life-couples-will-make-your-heart-melt/)
+- [The Soundtrack for an Adventurer's Life ...](https://music.allwomenstalk.com/the-soundtrack-for-an-adventurers-life/)
+- [good run songs](https://running.allwomenstalk.com/best-songs-for-your-running-playlist/)
+- [taylor swift 1789](https://music.allwomenstalk.com/heres-taylor-swifts-album-in-an-epic-minute-mash-up/)
 - [The Ultimate Essentials for Music Fests ...](https://music.allwomenstalk.com/the-ultimate-essentials-for-music-fests/)
+- [cheddy hair](https://music.allwomenstalk.com/u-ks-biggest-stars-teamed-up-to-record-band-aid-charity-single/)
+- [Documentaries That All Musos Should See ...](https://music.allwomenstalk.com/documentaries-that-all-musos-should-see/)
 - [Dolly Parton Vs. Stevie Wonder Mashup!](https://allwomenstalk.com/dolly-parton-vs-stevie-wonder-mashup/)
 - [A Mom's View on Britney Spears ...](https://allwomenstalk.com/a-moms-view-on-britney-spears/)
 

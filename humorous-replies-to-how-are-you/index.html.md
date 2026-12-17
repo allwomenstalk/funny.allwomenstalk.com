@@ -3,7 +3,7 @@ title: "Try a Humorous Reply when Someone Asks \"How Are You?\" ..."
 description: "I'm Better on the inside than I Look on the outside; Can't Complain... I've Tried, but No One Listens; Hopefully Not as Good as I'll Ever Be"
 url: "https://funny.allwomenstalk.com/humorous-replies-to-how-are-you/"
 category: "funny"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Try a Humorous Reply when Someone Asks "How Are You?" ...
@@ -83,15 +83,15 @@ You'll be asked how you are almost every single day, which is why you should add
 ## Related Posts
 
 - [words that sound smart](https://lifestyle.allwomenstalk.com/words-thatll-make-you-sound-smart-when-you-use-them/)
-- [new year pickup line](https://funny.allwomenstalk.com/pick-up-lines-to-use-around-new-years/)
-- [slang words 2015](https://lifestyle.allwomenstalk.com/whos-your-bae-the-slang-words-everyone-used-in/)
-- [crush funny flirty flirty quotes](https://funny.allwomenstalk.com/funny-quotes-about-the-difficulty-of-flirting/)
+- [good excuses for not texting back for days](https://funny.allwomenstalk.com/funny-excuses-for-not-texting-someone-back/)
 - [funny women gif](https://funny.allwomenstalk.com/gifs-to-use-as-pick-up-lines/)
+- [slang words 2015](https://lifestyle.allwomenstalk.com/whos-your-bae-the-slang-words-everyone-used-in/)
 - [holiday pickup line](https://funny.allwomenstalk.com/holiday-themed-pick-up-lines/)
 - [ideas for compliments](https://inspiration.allwomenstalk.com/cute-compliments-to-give-that-arent-about-appearance/)
+- [crush funny flirty flirty quotes](https://funny.allwomenstalk.com/funny-quotes-about-the-difficulty-of-flirting/)
+- [new year pickup line](https://funny.allwomenstalk.com/pick-up-lines-to-use-around-new-years/)
 - [ways to increase your vocabulary](https://lifestyle.allwomenstalk.com/fantastic-ways-to-increase-your-vocabulary/)
 - [funny i love you more](https://funny.allwomenstalk.com/funny-clever-responses-to-i-love-you/)
-- [good excuses for not texting back for days](https://funny.allwomenstalk.com/funny-excuses-for-not-texting-someone-back/)
 - [10 Easy Ways to Compliment Someone ...](https://allwomenstalk.com/10-easy-ways-to-compliment-someone/)
 - [9 Great Ways to Cheer Someone up ...](https://lifestyle.allwomenstalk.com/great-ways-to-cheer-someone-up/)
 

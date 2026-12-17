@@ -3,7 +3,7 @@ title: "11 Funny Old West Slang Terms We Should Use Again ..."
 description: "Above Snakes; Adam's Ale; Beetle Crushers; Catch a Weasel Asleep; Flannel Mouth"
 url: "https://funny.allwomenstalk.com/funny-old-west-slang-terms-we-should-use-again/"
 category: "funny"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 11 Funny Old West Slang Terms We Should Use Again ...
@@ -60,15 +60,15 @@ There are thousands of words and phrases in the English language that we've neve
 ## Related Posts
 
 - [slang of the 80s](https://lifestyle.allwomenstalk.com/slang-words-from-the-80s-you-need-to-start-using/)
-- [coldest comebacks](https://funny.allwomenstalk.com/clever-comebacks-to-use-in-any-argument/)
-- [when something means something else](https://lifestyle.allwomenstalk.com/colloquial-words-that-used-to-mean-something-else/)
 - [7 Popular Sayings That Are Just Plain Dumb ...](https://lifestyle.allwomenstalk.com/popular-sayings-that-are-just-plain-dumb/)
-- [old timer sayings funny](https://funny.allwomenstalk.com/silly-old-time-phrases-that-youll-love-using/)
-- [funny signs to make](https://funny.allwomenstalk.com/funny-signs-to-make-you-chuckle-and-scratch-your-head/)
-- [latin motos](https://funny.allwomenstalk.com/funny-latin-phrases-youll-benefit-from-learning/)
-- [who invented tv shows](https://movies.allwomenstalk.com/words-invented-by-tv-shows/)
-- [peter pan puns](https://funny.allwomenstalk.com/of-the-wittiest-puns-you-must-hear/)
+- [when something means something else](https://lifestyle.allwomenstalk.com/colloquial-words-that-used-to-mean-something-else/)
 - [words teenagers use](https://teen.allwomenstalk.com/words-teenagers-love-to-use/)
+- [peter pan puns](https://funny.allwomenstalk.com/of-the-wittiest-puns-you-must-hear/)
+- [coldest comebacks](https://funny.allwomenstalk.com/clever-comebacks-to-use-in-any-argument/)
+- [who invented tv shows](https://movies.allwomenstalk.com/words-invented-by-tv-shows/)
+- [old timer sayings funny](https://funny.allwomenstalk.com/silly-old-time-phrases-that-youll-love-using/)
+- [latin motos](https://funny.allwomenstalk.com/funny-latin-phrases-youll-benefit-from-learning/)
+- [funny signs to make](https://funny.allwomenstalk.com/funny-signs-to-make-you-chuckle-and-scratch-your-head/)
 - [7 Words That Are Funny to Say ...](https://allwomenstalk.com/7-words-that-are-funny-to-say/)
 - [9 Cool-Sounding Words to Add to Your Vocabulary .....](https://allwomenstalk.com/9-cool-sounding-words-to-add-to-your-vocabulary/)
 

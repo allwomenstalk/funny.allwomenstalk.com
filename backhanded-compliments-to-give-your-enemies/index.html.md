@@ -3,7 +3,7 @@ title: "Brilliant Backhanded Compliments to Totally Disarm Your Enemy ..."
 description: "You Look so Good That I Didn't Recognize You; I Love How You Don’t Care What You Look like; You’re Smarter than You Look"
 url: "https://funny.allwomenstalk.com/backhanded-compliments-to-give-your-enemies/"
 category: "funny"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Brilliant Backhanded Compliments to Totally Disarm Your Enemy ...
@@ -42,16 +42,16 @@ It pays to be nice. However, if someone treats you poorly, you can give them a t
 
 ## Related Posts
 
-- [latin bf](https://love.allwomenstalk.com/the-best-latin-words-to-use-as-pet-names-for-your-bf/)
-- [names like serafina](https://parenting.allwomenstalk.com/unique-alternatives-to-common-baby-names/)
-- [facy words](https://lifestyle.allwomenstalk.com/fancy-words-to-replace-the-common-ones-you-always-use/)
-- [how to end conversation](https://lifestyle.allwomenstalk.com/sneaky-ways-to-get-out-of-a-conversation-you-dont-want-to-have/)
-- [swear words in hebrew](https://lifestyle.allwomenstalk.com/foreign-words-to-use-instead-of-cursing/)
-- [grommet australian slang](https://lifestyle.allwomenstalk.com/australian-words-and-phrases-you-should-steal/)
 - [trick for test](https://funny.allwomenstalk.com/trick-questions-most-people-will-get-wrong/)
-- [5 love languages infographic](https://lifestyle.allwomenstalk.com/love-languages-check-out-these-infographics-on-words-and-language/)
-- [texting etiquette friends](https://lifestyle.allwomenstalk.com/texting-etiquette-you-should-never-fail-to-follow/)
 - [funny things to say when someone asks for your add...](https://funny.allwomenstalk.com/the-funniest-replies-to-are-you-okay/)
+- [how to end conversation](https://lifestyle.allwomenstalk.com/sneaky-ways-to-get-out-of-a-conversation-you-dont-want-to-have/)
+- [latin bf](https://love.allwomenstalk.com/the-best-latin-words-to-use-as-pet-names-for-your-bf/)
+- [texting etiquette friends](https://lifestyle.allwomenstalk.com/texting-etiquette-you-should-never-fail-to-follow/)
+- [names like serafina](https://parenting.allwomenstalk.com/unique-alternatives-to-common-baby-names/)
+- [grommet australian slang](https://lifestyle.allwomenstalk.com/australian-words-and-phrases-you-should-steal/)
+- [5 love languages infographic](https://lifestyle.allwomenstalk.com/love-languages-check-out-these-infographics-on-words-and-language/)
+- [swear words in hebrew](https://lifestyle.allwomenstalk.com/foreign-words-to-use-instead-of-cursing/)
+- [facy words](https://lifestyle.allwomenstalk.com/fancy-words-to-replace-the-common-ones-you-always-use/)
 - [How to Compliment - or Insult - a Woman ...](https://allwomenstalk.com/how-to-compliment-or-insult-a-woman/)
 - [Extremely Helpful Tips on How to Be Approachable ....](https://love.allwomenstalk.com/extremely-helpful-tips-on-how-to-be-approachable/)
 

@@ -3,7 +3,7 @@ title: "13 Funny Lines for when You Don't Know What to Say ..."
 description: "Don't you hate when you can't come up with anything special to say in the middle of a conversation with a friend? Luckily, there are a few phrases that you…"
 url: "https://funny.allwomenstalk.com/funny-lines-for-when-you-cant-think-of-anything-else-to-say/"
 category: "funny"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 13 Funny Lines for when You Don't Know What to Say ...
@@ -19,15 +19,15 @@ Now you'll never be silent when you're expected to speak! What other lines do yo
 ## Related Posts
 
 - [avoid sign language](https://lifestyle.allwomenstalk.com/body-language-infographics-to-help-you-read-people/)
-- [aggresive pick up lines](https://love.allwomenstalk.com/sexual-pick-up-lines-thatll-turn-you-on-or-make-you-laugh/)
-- [your so funny gif](https://lifestyle.allwomenstalk.com/insanely-nice-comments-to-make-someones-day/)
 - [flintstones pick up lines](https://love.allwomenstalk.com/classic-pick-up-lines-that-never-grow-old/)
-- [inoffensive jokes](https://funny.allwomenstalk.com/inoffensive-dad-jokes-you-can-tell-anyone-and-everyone/)
-- [people arguing gif](https://lifestyle.allwomenstalk.com/use-these-gifs-when-you-dont-feel-like-arguing-with-your-words/)
-- [lovedignity.com dirty talk](https://love.allwomenstalk.com/words-thatll-amp-up-the-dirty-talk/)
 - [naughty jokes for boyfriend](https://love.allwomenstalk.com/dirty-jokes-you-should-tell-your-crush/)
-- [vocab websites](https://lifestyle.allwomenstalk.com/useful-websites-thatll-increase-your-vocabulary/)
+- [people arguing gif](https://lifestyle.allwomenstalk.com/use-these-gifs-when-you-dont-feel-like-arguing-with-your-words/)
+- [your so funny gif](https://lifestyle.allwomenstalk.com/insanely-nice-comments-to-make-someones-day/)
+- [lovedignity.com dirty talk](https://love.allwomenstalk.com/words-thatll-amp-up-the-dirty-talk/)
 - [like white on rice similar sayings](https://lifestyle.allwomenstalk.com/replacement-phrases-to-omg-that-sound-more-mature/)
+- [vocab websites](https://lifestyle.allwomenstalk.com/useful-websites-thatll-increase-your-vocabulary/)
+- [inoffensive jokes](https://funny.allwomenstalk.com/inoffensive-dad-jokes-you-can-tell-anyone-and-everyone/)
+- [aggresive pick up lines](https://love.allwomenstalk.com/sexual-pick-up-lines-thatll-turn-you-on-or-make-you-laugh/)
 - [7 Creative Ways to Say I Love You ...](https://allwomenstalk.com/7-simple-ways-to-say-i-love-you/)
 - [7 Dirty Pick up Lines That Will Make You Laugh and...](https://allwomenstalk.com/7-really-terrible-pick-up-lines-from-movies/)
 

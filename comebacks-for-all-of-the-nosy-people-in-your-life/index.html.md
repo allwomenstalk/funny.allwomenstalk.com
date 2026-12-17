@@ -3,7 +3,7 @@ title: "17 Comebacks for All of the Nosy People in Your Life ..."
 description: "Hey, I Found Your Nose. It’s in My Business Again!; Remember when I Asked for Your Opinion? Me Neither"
 url: "https://funny.allwomenstalk.com/comebacks-for-all-of-the-nosy-people-in-your-life/"
 category: "funny"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 17 Comebacks for All of the Nosy People in Your Life ...
@@ -116,16 +116,16 @@ Some people need to learn to mind their own business. What other comebacks have 
 
 ## Related Posts
 
-- [how do you say hi in other languages](https://lifestyle.allwomenstalk.com/how-to-say-hello-in-languages-from-around-the-world/)
-- [i dont even know what to say](https://love.allwomenstalk.com/things-to-talk-about-when-you-dont-know-what-to-say/)
-- [canadian vocabulary](https://lifestyle.allwomenstalk.com/common-canadian-words-you-should-steal/)
-- [synonyms for him](https://love.allwomenstalk.com/alternative-words-to-boyfriend-that-sound-much-better/)
 - [what to say when a guy asks you for a picture](https://love.allwomenstalk.com/comebacks-to-use-when-he-asks-for-nudes/)
-- [words that should exist but don't](https://lifestyle.allwomenstalk.com/words-that-dont-exist-but-should/)
-- [how to talk in different languages](https://love.allwomenstalk.com/how-to-talk-dirty-in-different-languages/)
-- [missile pronunciation](https://lifestyle.allwomenstalk.com/words-that-brits-and-americans-pronounce-differently/)
+- [how do you say hi in other languages](https://lifestyle.allwomenstalk.com/how-to-say-hello-in-languages-from-around-the-world/)
 - [funniest movies you've never seen](https://movies.allwomenstalk.com/the-funniest-movie-insults-that-you-should-totally-steal/)
+- [how to talk in different languages](https://love.allwomenstalk.com/how-to-talk-dirty-in-different-languages/)
+- [canadian vocabulary](https://lifestyle.allwomenstalk.com/common-canadian-words-you-should-steal/)
+- [missile pronunciation](https://lifestyle.allwomenstalk.com/words-that-brits-and-americans-pronounce-differently/)
 - [sounds water makes](https://books.allwomenstalk.com/onomatopoeia-words-to-use-in-your-fiction/)
+- [synonyms for him](https://love.allwomenstalk.com/alternative-words-to-boyfriend-that-sound-much-better/)
+- [words that should exist but don't](https://lifestyle.allwomenstalk.com/words-that-dont-exist-but-should/)
+- [i dont even know what to say](https://love.allwomenstalk.com/things-to-talk-about-when-you-dont-know-what-to-say/)
 - [7 People to Ask for Advice ...](https://lifestyle.allwomenstalk.com/people-to-ask-for-advice/)
 - [7 Things Not to Say to Strangers ...](https://allwomenstalk.com/7-things-not-to-say-to-strangers/)
 

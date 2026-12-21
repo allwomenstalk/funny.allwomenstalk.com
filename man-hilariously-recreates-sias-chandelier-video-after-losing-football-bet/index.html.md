@@ -3,7 +3,7 @@ title: "Man Hilariously Recreates Sia's 'chandelier' Video after Losing Football
 description: "There's a lesson to be learned here and it's right in Chuck Jose's YouTube video's title: \"Never Lose A Fantasy Football Bet!\" After his fantasy football…"
 url: "https://funny.allwomenstalk.com/man-hilariously-recreates-sias-chandelier-video-after-losing-football-bet/"
 category: "funny"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Man Hilariously Recreates Sia's 'chandelier' Video after Losing Football Bet ...
@@ -16,16 +16,16 @@ The video has already gone viral, bringing in nearly 3 million views! Jose's eve
 
 ## Related Posts
 
-- [Blame Andre ...](https://allwomenstalk.com/blame-andre/)
-- [justin timberlake fan](https://celebs.allwomenstalk.com/ten-year-old-fan-makes-justin-timberlake-cry-during-concert-its-so-sweet/)
-- [chris benoit text](https://allwomenstalk.com/wwe-releases-benoit-text-messages/)
-- [Anna Nicole's Journey Home to Daniel](https://allwomenstalk.com/anna-nicoles-journey-home-to-daniel/)
-- [Britney's Ex: "She Definitely Had a Problem with D...](https://allwomenstalk.com/britneys-ex-she-definitely-had-a-problem-with-drugs/)
-- [pop a nosh](https://allwomenstalk.com/pop-nosh-britney-spears-quickie-break/)
-- [Another One to Leave DWTS?](https://allwomenstalk.com/another-one-to-leave-dwts/)
-- [Nicole & Joel Getting Engaged?](https://allwomenstalk.com/nicole-joel-getting-engaged/)
-- [Britney Likely Suffers from Post Partum Depression...](https://allwomenstalk.com/britney-likely-suffers-from-post-partum-depression/)
 - [Another Reason Why Britney Might Have Ditched Reha...](https://allwomenstalk.com/another-reason-why-britney-might-have-ditched-rehab-last-week/)
+- [Another One to Leave DWTS?](https://allwomenstalk.com/another-one-to-leave-dwts/)
+- [justin timberlake fan](https://celebs.allwomenstalk.com/ten-year-old-fan-makes-justin-timberlake-cry-during-concert-its-so-sweet/)
+- [Anna Nicole's Journey Home to Daniel](https://allwomenstalk.com/anna-nicoles-journey-home-to-daniel/)
+- [Britney Likely Suffers from Post Partum Depression...](https://allwomenstalk.com/britney-likely-suffers-from-post-partum-depression/)
+- [Nicole & Joel Getting Engaged?](https://allwomenstalk.com/nicole-joel-getting-engaged/)
+- [chris benoit text](https://allwomenstalk.com/wwe-releases-benoit-text-messages/)
+- [Britney's Ex: "She Definitely Had a Problem with D...](https://allwomenstalk.com/britneys-ex-she-definitely-had-a-problem-with-drugs/)
+- [Blame Andre ...](https://allwomenstalk.com/blame-andre/)
+- [pop a nosh](https://allwomenstalk.com/pop-nosh-britney-spears-quickie-break/)
 - [Angelina Reveals Her Latest Talent…](https://celebs.allwomenstalk.com/angelina-reveals-her-latest-talent/)
 - [Scissor Sisters - She's My Man - Video!](https://allwomenstalk.com/scissor-sisters-shes-my-man-video/)
 

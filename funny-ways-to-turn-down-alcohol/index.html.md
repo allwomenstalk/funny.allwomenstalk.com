@@ -3,7 +3,7 @@ title: "of the Funniest Ways to Say No to Alcohol ..."
 description: "I Don’t Need to Loosen up. I Just Got It Together; I Don’t Look Good in a Lamp Shade; I'm Saving My Brain Cells for Science"
 url: "https://funny.allwomenstalk.com/funny-ways-to-turn-down-alcohol/"
 category: "funny"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # of the Funniest Ways to Say No to Alcohol ...
@@ -42,15 +42,15 @@ You should never feel embarrassed about turning down drinks at a party. After al
 
 ## Related Posts
 
+- [ice tray hacks](https://food.allwomenstalk.com/ice-cube-tray-hacks-you-have-to-try/)
+- [cocktails fire](https://food.allwomenstalk.com/cocktails-that-are-perfect-for-drinking-by-the-fire/)
+- [pumpkin menu starbucks](https://food.allwomenstalk.com/pumpkin-spice-menu-items-from-starbucks/)
+- [healthiest thing to drink in the morning](https://food.allwomenstalk.com/start-your-day-with-these-healthy-breakfast-drinks/)
+- [good fruit smoothie combinations](https://food.allwomenstalk.com/clever-smoothie-combos-youve-never-tasted/)
 - [whats the best flavored water](https://food.allwomenstalk.com/the-healthiest-fruits-for-creating-flavored-water/)
 - [soda substitutes](https://food.allwomenstalk.com/alternatives-to-soda-with-far-fewer-calories/)
-- [healthiest thing to drink in the morning](https://food.allwomenstalk.com/start-your-day-with-these-healthy-breakfast-drinks/)
 - [starbugs menu](https://food.allwomenstalk.com/the-secret-starbucks-holiday-menu/)
-- [cocktails fire](https://food.allwomenstalk.com/cocktails-that-are-perfect-for-drinking-by-the-fire/)
 - [dessert wine pairing chart](https://food.allwomenstalk.com/wine-hacks-to-help-you-get-your-drink-on/)
-- [pumpkin menu starbucks](https://food.allwomenstalk.com/pumpkin-spice-menu-items-from-starbucks/)
-- [good fruit smoothie combinations](https://food.allwomenstalk.com/clever-smoothie-combos-youve-never-tasted/)
-- [ice tray hacks](https://food.allwomenstalk.com/ice-cube-tray-hacks-you-have-to-try/)
 - [marshmallow flask](https://food.allwomenstalk.com/marshmallow-drinks-to-sip-on-this-season/)
 - [7 Positive Tips to Avoid Peer Pressure ...](https://lifestyle.allwomenstalk.com/positive-tips-to-avoid-peer-pressure/)
 - [7 Sure Ways to Have Fun without Drinking ...](https://allwomenstalk.com/8-sure-ways-to-have-fun-without-drinking/)

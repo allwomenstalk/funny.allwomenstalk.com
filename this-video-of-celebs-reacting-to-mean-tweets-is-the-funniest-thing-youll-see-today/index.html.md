@@ -3,7 +3,7 @@ title: "This Video of Celebs Reacting to Mean Tweets is the Funniest Thing You'l
 description: "Anyone else obsessed with the \"Celebrities Read Mean Tweets\" segment on Jimmy Kimmel Live?! It's hilarious! Even though some people are quick to tweet really…"
 url: "https://funny.allwomenstalk.com/this-video-of-celebs-reacting-to-mean-tweets-is-the-funniest-thing-youll-see-today/"
 category: "funny"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # This Video of Celebs Reacting to Mean Tweets is the Funniest Thing You'll See Today ...
@@ -14,15 +14,15 @@ Which tweet made you laugh the most?
 
 ## Related Posts
 
-- [actor that sings](https://celebs.allwomenstalk.com/celebs-who-went-from-singing-to-acting/)
-- [kate upton movie with adam sandler](https://celebs.allwomenstalk.com/celebrities-who-went-from-modeling-to-acting/)
-- [sara ramirez on law and order svu](https://celebs.allwomenstalk.com/celebrities-who-guest-starred-on-law-order/)
 - [corey fogelmanis twitter](https://celebs.allwomenstalk.com/girl-meets-world-celebs-to-follow-on-twitter/)
 - [famous ryans in hollywood](https://funny.allwomenstalk.com/watch-ryan-cabrera-rank-other-famous-ryans-including-gosling-and-reynolds/)
+- [jim parson and rihanna](https://celebs.allwomenstalk.com/random-pair-of-celebrities-you-didnt-know-were-friends/)
+- [kate upton movie with adam sandler](https://celebs.allwomenstalk.com/celebrities-who-went-from-modeling-to-acting/)
+- [actor that sings](https://celebs.allwomenstalk.com/celebs-who-went-from-singing-to-acting/)
+- [sara ramirez on law and order svu](https://celebs.allwomenstalk.com/celebrities-who-guest-starred-on-law-order/)
+- [tahlia hoskins](https://celebs.allwomenstalk.com/celebrities-we-said-a-sad-goodbye-to-in/)
 - [taylor swift favorite candle](https://music.allwomenstalk.com/celebrities-who-have-praised-taylor-swifts-new-album/)
 - [paleo celebrities](https://celebs.allwomenstalk.com/celebs-that-follow-the-paleo-diet/)
-- [jim parson and rihanna](https://celebs.allwomenstalk.com/random-pair-of-celebrities-you-didnt-know-were-friends/)
-- [tahlia hoskins](https://celebs.allwomenstalk.com/celebrities-we-said-a-sad-goodbye-to-in/)
 - [celebrities who love animals](https://celebs.allwomenstalk.com/celebrities-who-love-and-advocate-for-animals/)
 - [OMG It's Celebrity Gossip Overload - Sound the Ala...](https://allwomenstalk.com/omg-its-celebrity-gossip-overload-sound-the-alarm/)
 - [13 Sexiest Funny Stars ...](https://allwomenstalk.com/13-sexiest-funny-stars/)

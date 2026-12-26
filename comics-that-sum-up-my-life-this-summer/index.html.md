@@ -1,12 +1,12 @@
 ---
-title: "17 Funny Comics That Sum up Summer Life for Girls ..."
-description: "Other People; Man Bun Vs. MAN Bun; Period Surprise; Deadline Looming; Makeup!"
+title: "17 Funny Comics That Sum up Summer Life for Girls"
+description: "I'm not sure how she does it, but somehow Sarah C. Anderson captures my life in her comic, Sarah Scribbles."
 url: "https://funny.allwomenstalk.com/comics-that-sum-up-my-life-this-summer/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-07-31"
 ---
 
-# 17 Funny Comics That Sum up Summer Life for Girls ...
+# 17 Funny Comics That Sum up Summer Life for Girls
 
 I'm not sure how she does it, but somehow Sarah C. Anderson captures my life in her comic, Sarah Scribbles. This summer, she's basically summarized my entire life in these 17 comic strips. Seriously, how does she know?
 
@@ -116,18 +116,18 @@ To see more of Sarah's work, follow her at [sarahcandersen.com](https://sarahcan
 
 ## Related Posts
 
-- [angie miraval](https://food.allwomenstalk.com/these-are-the-perfect-wines-for-summer-nights/)
-- [summer tech gadgets](https://travel.allwomenstalk.com/the-ultimate-list-of-beach-gadgets-to-survive-summer-by-the-water/)
+- [why is summer so annoying](https://beauty.allwomenstalk.com/prepare-yourself-for-these-annoying-summer-problems/)
 - [movies under stars](https://movies.allwomenstalk.com/the-best-places-to-watch-a-movie-under-the-stars-this-summer/)
+- [angie miraval](https://food.allwomenstalk.com/these-are-the-perfect-wines-for-summer-nights/)
+- [things to do with your bestie in summer](https://lifestyle.allwomenstalk.com/fun-summer-adventures-to-do-with-your-bestie/)
+- [sunday brunch koh samui](https://food.allwomenstalk.com/best-places-to-eat-in-koh-samui-for-people-traveling-to-thailand-this-summer/)
+- [summer tech gadgets](https://travel.allwomenstalk.com/the-ultimate-list-of-beach-gadgets-to-survive-summer-by-the-water/)
 - [summer catch television show](https://movies.allwomenstalk.com/awesome-tv-shows-to-catch-on-netflix-this-summer/)
+- [how to say food in asl](https://food.allwomenstalk.com/delicious-sorbets-to-keep-you-cool-all-summer-long/)
 - [summer bucket list with boyfriend](https://lifestyle.allwomenstalk.com/summer-bucket-list-ideas-to-nail-before-school-starts-again/)
 - [summer heat download apk](https://beauty.allwomenstalk.com/essential-beauty-items-to-make-you-look-beautiful-in-the-summer-heat/)
-- [sunday brunch koh samui](https://food.allwomenstalk.com/best-places-to-eat-in-koh-samui-for-people-traveling-to-thailand-this-summer/)
-- [why is summer so annoying](https://beauty.allwomenstalk.com/prepare-yourself-for-these-annoying-summer-problems/)
-- [things to do with your bestie in summer](https://lifestyle.allwomenstalk.com/fun-summer-adventures-to-do-with-your-bestie/)
-- [how to say food in asl](https://food.allwomenstalk.com/delicious-sorbets-to-keep-you-cool-all-summer-long/)
-- [8 Comedies to Watch with Your Girlfriends ...](https://movies.allwomenstalk.com/comedies-to-watch-with-your-girlfriends/)
-- [7 Teen Books about Relationships ...](https://allwomenstalk.com/7-teen-books-about-relationships/)
+- [8 Comedies to Watch with Your Girlfriends](https://movies.allwomenstalk.com/comedies-to-watch-with-your-girlfriends/)
+- [7 Teen Books about Relationships](https://allwomenstalk.com/7-teen-books-about-relationships/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "86 Hilarious Drunk Memes That Will Make You Laugh Your Guts out ..."
-description: "#1; #2; #3; #4; #5"
+title: "86 Hilarious Drunk Memes That Will Make You Laugh Your Guts out"
+description: "We all have had those crazy moments where we drank too much on a Friday night or at a party with friends, and ended up doing some silly things, but it's…"
 url: "https://funny.allwomenstalk.com/drunk-memes/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2019-11-12"
 ---
 
-# 86 Hilarious Drunk Memes That Will Make You Laugh Your Guts out ...
+# 86 Hilarious Drunk Memes That Will Make You Laugh Your Guts out
 
 We all have had those crazy moments where we drank too much on a Friday night or at a party with friends, and ended up doing some silly things, but it's all fun in the end as it makes for a great story later. Listening to those stories from drunken nights can be a great way to bond with new friends and it's always good to be able to laugh at yourself. These hilarious drunk memes will remind you of those fun nights and get you all buzzed.
 
@@ -358,18 +358,18 @@ Share these with your drinking buddies and have a laugh. Which one did you enjoy
 
 ## Related Posts
 
-- [Getting the Word out ...](https://allwomenstalk.com/getting-the-word-out/)
 - [cheezy pick up](https://funny.allwomenstalk.com/cheesy-pick-up-lines/)
 - [bad dark jokes](https://funny.allwomenstalk.com/dark-humor-jokes/)
-- [The Next Four Letter Word ...](https://allwomenstalk.com/the-next-four-letter-word/)
-- [The Increased Tolerance of Pet Names ...](https://allwomenstalk.com/the-increased-tolerance-of-pet-names/)
-- [10 Worst Pick up Lines ...](https://allwomenstalk.com/10-worst-pick-up-lines/)
+- [Fighting Words: Names We Call Ourselves and Each Other](https://allwomenstalk.com/fighting-words-names-we-call-ourselves-and-each-other/)
+- [Getting the Word out](https://allwomenstalk.com/getting-the-word-out/)
+- [The Increased Tolerance of Pet Names](https://allwomenstalk.com/the-increased-tolerance-of-pet-names/)
+- [The Instinctiv Application 'Anticipates' What You Want to Hear Next](https://allwomenstalk.com/the-instinctiv-application-anticipates-what-you-want-to-hear-next/)
+- [The Next Four Letter Word](https://allwomenstalk.com/the-next-four-letter-word/)
 - [A Couple of Jokes for Monday Morning :)](https://allwomenstalk.com/a-funny-anti-feminist-joke/)
-- [Fighting Words: Names We Call Ourselves and Each O...](https://allwomenstalk.com/fighting-words-names-we-call-ourselves-and-each-other/)
-- [5 Things to Make You Laugh Today ...](https://allwomenstalk.com/5-things-to-make-you-laugh-today/)
-- [The Instinctiv Application 'Anticipates' What You ...](https://allwomenstalk.com/the-instinctiv-application-anticipates-what-you-want-to-hear-next/)
-- [7 Funny Jokes to Help You Smile ...](https://allwomenstalk.com/7-funny-jokes-to-help-you-smile/)
-- [8 Recent Funny Movies You Have to Watch ...](https://allwomenstalk.com/8-recent-funny-movies-you-have-to-watch/)
+- [10 Worst Pick up Lines](https://allwomenstalk.com/10-worst-pick-up-lines/)
+- [5 Things to Make You Laugh Today](https://allwomenstalk.com/5-things-to-make-you-laugh-today/)
+- [7 Funny Jokes to Help You Smile](https://allwomenstalk.com/7-funny-jokes-to-help-you-smile/)
+- [8 Recent Funny Movies You Have to Watch](https://allwomenstalk.com/8-recent-funny-movies-you-have-to-watch/)
 
 ## Site Information
 

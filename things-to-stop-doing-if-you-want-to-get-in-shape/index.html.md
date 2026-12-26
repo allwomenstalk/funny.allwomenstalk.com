@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Stop Doing if You Want to Get in Shape ..."
-description: "Entering a Marathon... with Netflix; Only Working out Texting Muscles; Having a Short Attention Span; Cheating Yourself; Procrastinating"
+title: "7 Things to Stop Doing if You Want to Get in Shape"
+description: "If you want to get in shape, you're going to have to work hard."
 url: "https://funny.allwomenstalk.com/things-to-stop-doing-if-you-want-to-get-in-shape/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2023-08-14"
 ---
 
-# 7 Things to Stop Doing if You Want to Get in Shape ...
+# 7 Things to Stop Doing if You Want to Get in Shape
 
 If you want to get in shape, you're going to have to work hard. You won't see results if your only exercise involves rolling out of bed and walking to the fridge for a snack. While it's tempting to spend your free time--if you have any--lounging around, you have to get your body moving if you want to get in shape. Here are some things you need to stop doing in order to get fit:
 
@@ -42,18 +42,18 @@ If you want to get in shape, then you have to get your body moving! Are you tryi
 
 ## Related Posts
 
-- [low-fiber restaurant food](https://food.allwomenstalk.com/foods-to-avoid-if-youre-on-a-low-fiber-diet/)
-- [strong skinny people](https://fitness.allwomenstalk.com/reasons-to-focus-on-being-strong-instead-of-skinny/)
-- [is macaroni and cheese good for acid reflux](https://food.allwomenstalk.com/fatty-foods-that-will-trigger-heartburn-or-at-least-ruin-your-diet/)
-- [156 calories](https://food.allwomenstalk.com/youll-learn-so-much-from-these-calorie-infographics/)
-- [kinds of hunger](https://diet.allwomenstalk.com/types-of-hunger-you-should-be-able-to-distinguish/)
-- [is skipping meals bad](https://health.allwomenstalk.com/you-need-to-know-why-skipping-meals-is-bad-for-your-health/)
-- [the 80 10 10 diet](https://diet.allwomenstalk.com/things-you-must-know-about-801010-diet-before-getting-into-it/)
-- [why can't i get a six pack](https://fitness.allwomenstalk.com/reasons-six-pack-abs-are-really-overrated/)
-- [how to stop caring about your weight](https://health.allwomenstalk.com/reasons-to-stop-worrying-about-your-weight/)
 - [pros and cons of the jenny craig diet](https://diet.allwomenstalk.com/surprising-cons-of-prepackaged-food-diets/)
-- [7 Compelling Reasons to Get Back into Shape ...](https://weightloss.allwomenstalk.com/compelling-reasons-to-get-back-into-shape/)
-- [7 Ways to Get in Shape for Summer ...](https://weightloss.allwomenstalk.com/ways-to-get-in-shape-for-summer/)
+- [how to stop caring about your weight](https://health.allwomenstalk.com/reasons-to-stop-worrying-about-your-weight/)
+- [the 80 10 10 diet](https://diet.allwomenstalk.com/things-you-must-know-about-801010-diet-before-getting-into-it/)
+- [strong skinny people](https://fitness.allwomenstalk.com/reasons-to-focus-on-being-strong-instead-of-skinny/)
+- [why can't i get a six pack](https://fitness.allwomenstalk.com/reasons-six-pack-abs-are-really-overrated/)
+- [kinds of hunger](https://diet.allwomenstalk.com/types-of-hunger-you-should-be-able-to-distinguish/)
+- [low-fiber restaurant food](https://food.allwomenstalk.com/foods-to-avoid-if-youre-on-a-low-fiber-diet/)
+- [is macaroni and cheese good for acid reflux](https://food.allwomenstalk.com/fatty-foods-that-will-trigger-heartburn-or-at-least-ruin-your-diet/)
+- [is skipping meals bad](https://health.allwomenstalk.com/you-need-to-know-why-skipping-meals-is-bad-for-your-health/)
+- [156 calories](https://food.allwomenstalk.com/youll-learn-so-much-from-these-calorie-infographics/)
+- [7 Compelling Reasons to Get Back into Shape](https://weightloss.allwomenstalk.com/compelling-reasons-to-get-back-into-shape/)
+- [7 Ways to Get in Shape for Summer](https://weightloss.allwomenstalk.com/ways-to-get-in-shape-for-summer/)
 
 ## Site Information
 

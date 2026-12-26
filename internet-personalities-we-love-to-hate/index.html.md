@@ -1,12 +1,12 @@
 ---
-title: "7 Amusing Internet Personalities We Love to Hate ..."
-description: "The Troll; The Bully; The Stinkbomb; The Perpetual Victim; The Escape Artist"
+title: "7 Amusing Internet Personalities We Love to Hate"
+description: "Regardless of what it's about, every site has its own set of internet personalities."
 url: "https://funny.allwomenstalk.com/internet-personalities-we-love-to-hate/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Amusing Internet Personalities We Love to Hate ...
+# 7 Amusing Internet Personalities We Love to Hate
 
 Regardless of what it's about, every site has its own set of internet personalities. I've been moderating forums in some form for nearly eleven years; in that time, I've come to see (and become) my fair share of interesting and sometimes mind-boggling characters. Most of them are harmless, but occasionally you'll find one that makes you want to punch your screen so hard that your hand will hurt for a week. You've probably already met them but, in case you haven't, here are some of the more, um, colorful internet personalities I've come across. Perhaps my names aren't as clever as ones on other sites, but they work.
 
@@ -42,18 +42,18 @@ These are just a few of the varied internet personalities I've dealt with when m
 
 ## Related Posts
 
-- [10 Celebrity Couples We Hope Will Never Break up ....](https://celebs.allwomenstalk.com/celebrity-couples-we-hope-will-never-break-up/)
-- [7 Viners to Follow for a Daily Dose of Entertainme...](https://lifestyle.allwomenstalk.com/viners-to-follow-for-a-daily-dose-of-entertainment/)
-- [hotels for celebrities](https://travel.allwomenstalk.com/hotels-owned-by-celebrities/)
-- [7 Celebs from ABC's Scandal That Love to Live-Twee...](https://celebs.allwomenstalk.com/celebs-from-abcs-scandal-that-love-to-live-tweet/)
-- [7 Crazy Celebrity Feuds You'd Have to Read about t...](https://celebs.allwomenstalk.com/crazy-celebrity-feuds-youd-have-to-read-about-to-believe/)
-- [13 Actors Who Started off on SNL ...](https://7fun.net/actors-who-started-off-on-snl/)
+- [7 Amazing Things Done by Unexpected Celebrities](https://celebs.allwomenstalk.com/amazing-things-done-by-unexpected-celebrities/)
 - [seth rogen skinny](https://celebs.allwomenstalk.com/most-awesome-canadians-in-hollywood/)
-- [7 Amazing Things Done by Unexpected Celebrities .....](https://celebs.allwomenstalk.com/amazing-things-done-by-unexpected-celebrities/)
-- [7 Celebrities You Wouldn't Want as Your Best Frien...](https://celebs.allwomenstalk.com/celebrities-you-wouldnt-want-as-your-best-friend/)
-- [9 Saturday Night Live Actors We Miss ...](https://7fun.net/saturday-night-live-actors-we-miss/)
-- [7 of My Favorite Celebrities ...](https://celebs.allwomenstalk.com/7-of-my-favorite-celebrities/)
-- [7 Great Celebrity Blogs ...](https://allwomenstalk.com/7-great-celebrity-blogs/)
+- [13 Actors Who Started off on SNL](https://7fun.net/actors-who-started-off-on-snl/)
+- [10 Celebrity Couples We Hope Will Never Break up](https://celebs.allwomenstalk.com/celebrity-couples-we-hope-will-never-break-up/)
+- [7 Viners to Follow for a Daily Dose of Entertainment](https://lifestyle.allwomenstalk.com/viners-to-follow-for-a-daily-dose-of-entertainment/)
+- [7 Celebrities You Wouldn't Want as Your Best Friend](https://celebs.allwomenstalk.com/celebrities-you-wouldnt-want-as-your-best-friend/)
+- [7 Celebs from ABC's Scandal That Love to Live-Tweet](https://celebs.allwomenstalk.com/celebs-from-abcs-scandal-that-love-to-live-tweet/)
+- [9 Saturday Night Live Actors We Miss](https://7fun.net/saturday-night-live-actors-we-miss/)
+- [hotels for celebrities](https://travel.allwomenstalk.com/hotels-owned-by-celebrities/)
+- [7 Crazy Celebrity Feuds You'd Have to Read about to Believe](https://celebs.allwomenstalk.com/crazy-celebrity-feuds-youd-have-to-read-about-to-believe/)
+- [7 of My Favorite Celebrities](https://celebs.allwomenstalk.com/7-of-my-favorite-celebrities/)
+- [7 Great Celebrity Blogs](https://allwomenstalk.com/7-great-celebrity-blogs/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Things That Are Easier than Playing Flappy Bird ..."
-description: "Winning Olympic Gold; Surviving the Hunger Games; Finding Your Soulmate; Dropping Pounds; Winning the Lottery"
+title: "7 Things That Are Easier than Playing Flappy Bird"
+description: "Lately, everyone’s been playing Flappy Bird. If you tried it once, you’re probably tried it a thousand times."
 url: "https://funny.allwomenstalk.com/things-that-are-easier-than-playing-flappy-bird/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things That Are Easier than Playing Flappy Bird ...
+# 7 Things That Are Easier than Playing Flappy Bird
 
 Lately, everyone’s been playing Flappy Bird. If you tried it once, you’re probably tried it a thousand times. Its difficulty is what makes it so darn addictive. If you’re sick of seeing the ‘game over’ screen, then maybe you should try something a bit easier than playing Flappy Bird.
 
@@ -42,18 +42,18 @@ If you have the game installed, you’ve probably played it hundreds of times. T
 
 ## Related Posts
 
-- [7 Fun Activities to Put on Your Spring Bucket List...](https://lifestyle.allwomenstalk.com/fun-activities-to-put-on-your-spring-bucket-list/)
-- [7 Fun and Special Mom and Son Date Ideas ...](https://parenting.allwomenstalk.com/fun-and-special-mom-and-son-date-ideas/)
+- [7 Fun Spring Activities for Kids](https://parenting.allwomenstalk.com/fun-spring-activities-for-kids/)
 - [things to do on the internet when bored](https://lifestyle.allwomenstalk.com/fun-things-to-do-at-home-when-youre-bored/)
-- [7 Super Perfect Ways to Celebrate St. Patrick's Da...](https://lifestyle.allwomenstalk.com/super-perfect-ways-to-celebrate-st-patricks-day/)
-- [7 Fun Spring Activities for Kids ...](https://parenting.allwomenstalk.com/fun-spring-activities-for-kids/)
+- [7 Fun Activities to Put on Your Spring Bucket List](https://lifestyle.allwomenstalk.com/fun-activities-to-put-on-your-spring-bucket-list/)
+- [10 Free Printables for St. Patrick's Day to Download for a Roaring Party](https://diy.allwomenstalk.com/free-printables-for-st-patricks-day-to-download-for-a-roaring-party/)
+- [7 Fun and Special Mom and Son Date Ideas](https://parenting.allwomenstalk.com/fun-and-special-mom-and-son-date-ideas/)
+- [7 New Types of Dances That You Should Try](https://fitness.allwomenstalk.com/new-types-of-dances-that-you-should-try/)
+- [7 Super Perfect Ways to Celebrate St. Patrick's Day](https://lifestyle.allwomenstalk.com/super-perfect-ways-to-celebrate-st-patricks-day/)
+- [7 Exciting Things about Spring That You Can Start Looking Forward to](https://lifestyle.allwomenstalk.com/exciting-things-about-spring-that-you-can-start-looking-forward-to/)
 - [how to make the work week more enjoyable](https://lifestyle.allwomenstalk.com/productive-and-fun-ways-to-spend-work-week-evenings/)
-- [7 Exciting Things about Spring That You Can Start ...](https://lifestyle.allwomenstalk.com/exciting-things-about-spring-that-you-can-start-looking-forward-to/)
-- [10 Free Printables for St. Patrick's Day to Downlo...](https://diy.allwomenstalk.com/free-printables-for-st-patricks-day-to-download-for-a-roaring-party/)
-- [7 New Types of Dances That You Should Try ...](https://fitness.allwomenstalk.com/new-types-of-dances-that-you-should-try/)
-- [7 Wonderful Ways to Celebrate Life ...](https://inspiration.allwomenstalk.com/wonderful-ways-to-celebrate-life/)
-- [7 Tips for Better Multitasking ...](https://lifestyle.allwomenstalk.com/tips-for-better-multitasking/)
-- [5 Things to Help You Pass the Time...](https://baking.allwomenstalk.com/5-things-to-help-you-pass-the-time/)
+- [7 Wonderful Ways to Celebrate Life](https://inspiration.allwomenstalk.com/wonderful-ways-to-celebrate-life/)
+- [7 Tips for Better Multitasking](https://lifestyle.allwomenstalk.com/tips-for-better-multitasking/)
+- [5 Things to Help You Pass the Time](https://baking.allwomenstalk.com/5-things-to-help-you-pass-the-time/)
 
 ## Site Information
 

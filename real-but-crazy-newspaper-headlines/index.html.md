@@ -1,12 +1,12 @@
 ---
-title: "11 Real but Crazy Newspaper Headlines ..."
-description: "Well Who’d Have Guessed?; Birth Announcement; Spell Check!; Move over Monica; Tasty!"
+title: "11 Real but Crazy Newspaper Headlines"
+description: "In the UK, we had a couple of tabloids who tried to outdo each other with crazy newspaper headlines."
 url: "https://funny.allwomenstalk.com/real-but-crazy-newspaper-headlines/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 11 Real but Crazy Newspaper Headlines ...
+# 11 Real but Crazy Newspaper Headlines
 
 In the UK, we had a couple of tabloids who tried to outdo each other with crazy newspaper headlines. The Sunday Sport was truly a dreadful newspaper that saw its demise when people finally got fed up with endless ridiculous stories and pages and pages of boobs and more boobs. Luckily, The Sun continues to keep up the tradition of making its headlines funny, witty, trite and often crazy. The Sun however, does it deliberately. There are other crazy newspaper headlines that aren’t always thought out, resulting in a chuckle or two.
 
@@ -80,18 +80,18 @@ If only editors re-read their headlines before signing off the copy. These newsp
 
 ## Related Posts
 
-- [watch usa network online](https://movies.allwomenstalk.com/usa-network-tv-shows-to-watch/)
-- [sequels to gone with the wind](https://books.allwomenstalk.com/sequels-that-were-not-penned-by-the-authors-of-the-originals/)
-- [addictive series](https://movies.allwomenstalk.com/addictive-tv-shows-you-simply-must-check-out/)
-- [300 movie villain images](https://movies.allwomenstalk.com/of-the-most-ridiculous-movie-villains-ever/)
-- [adam devine blink 182](https://movies.allwomenstalk.com/of-the-best-workaholics-moments/)
-- [most emotional modern family episodes](https://movies.allwomenstalk.com/incredibly-emotional-scenes-from-how-i-met-your-mother/)
-- [lorelai gilmore nails](https://movies.allwomenstalk.com/of-the-most-touching-moments-on-gilmore-girls/)
 - [2013 big events](https://lifestyle.allwomenstalk.com/most-memorable-things-about/)
 - [when the bad guy is actually talented](https://movies.allwomenstalk.com/bad-guys-we-love-even-though-we-shouldnt/)
 - [when someone you loved becomes a stranger](https://lifestyle.allwomenstalk.com/struggles-of-becoming-strangers-again/)
-- [10 Little Known Facts about 9/11 ...](https://lifestyle.allwomenstalk.com/interesting-facts-about-911/)
-- [10 Favorite Quotes ...](https://allwomenstalk.com/10-favorite-quotes/)
+- [watch usa network online](https://movies.allwomenstalk.com/usa-network-tv-shows-to-watch/)
+- [sequels to gone with the wind](https://books.allwomenstalk.com/sequels-that-were-not-penned-by-the-authors-of-the-originals/)
+- [lorelai gilmore nails](https://movies.allwomenstalk.com/of-the-most-touching-moments-on-gilmore-girls/)
+- [300 movie villain images](https://movies.allwomenstalk.com/of-the-most-ridiculous-movie-villains-ever/)
+- [most emotional modern family episodes](https://movies.allwomenstalk.com/incredibly-emotional-scenes-from-how-i-met-your-mother/)
+- [adam devine blink 182](https://movies.allwomenstalk.com/of-the-best-workaholics-moments/)
+- [addictive series](https://movies.allwomenstalk.com/addictive-tv-shows-you-simply-must-check-out/)
+- [10 Little Known Facts about 9/11](https://lifestyle.allwomenstalk.com/interesting-facts-about-911/)
+- [10 Favorite Quotes](https://allwomenstalk.com/10-favorite-quotes/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Funny Quotes for High School and College Kids ..."
-description: "At a Loss; Excuses, Excuses; Drab do-Overs; Mistaken Mirrors; Wait until Later"
+title: "9 Funny Quotes for High School and College Kids"
+description: "Whether you're a straight A student or struggling to pass your classes, you'll appreciate these funny quotes for students."
 url: "https://funny.allwomenstalk.com/funny-quotes-for-high-school-and-college-kids/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-06-25"
 ---
 
-# 9 Funny Quotes for High School and College Kids ...
+# 9 Funny Quotes for High School and College Kids
 
 Whether you're a straight A student or struggling to pass your classes, you'll appreciate these funny quotes for students. It's not easy sitting through class after class, listening to your teachers blabber on about topics you won't need to know after you graduate. If you wish you could stay home and sleep instead of being stuck sitting behind a desk, you'll love the following funny quotes for students:
 
@@ -70,16 +70,16 @@ No matter how horrible your classes are, you'll end up missing school once it's 
 
 - [never forget your past](https://inspiration.allwomenstalk.com/inspirational-quotes-about-letting-go-of-the-past/)
 - [be different quotes](https://inspiration.allwomenstalk.com/fantastic-quotes-that-celebrate-being-unique/)
-- [after rejection quotes](https://teen.allwomenstalk.com/quotes-for-dealing-with-rejection-from-your-dream-school/)
-- [i am not single quotes](https://love.allwomenstalk.com/quotes-for-singles-when-you-need-faith-that-love-will-still-come/)
-- [gone girl ebook](https://books.allwomenstalk.com/thought-provoking-quotes-from-gone-girl-about-life/)
 - [blake lively quotes](https://celebs.allwomenstalk.com/awesome-quotes-from-blake-lively-you-need-to-read/)
-- [accept where you are quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-about-learning-to-accept-yourself/)
+- [gone girl ebook](https://books.allwomenstalk.com/thought-provoking-quotes-from-gone-girl-about-life/)
+- [i am not single quotes](https://love.allwomenstalk.com/quotes-for-singles-when-you-need-faith-that-love-will-still-come/)
 - [quotes about not forgiving someone](https://inspiration.allwomenstalk.com/quotes-about-forgiveness-when-its-not-easy-to-find/)
+- [accept where you are quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-about-learning-to-accept-yourself/)
 - [don't stress quotes funny](https://funny.allwomenstalk.com/silly-quotes-about-stress-that-will-calm-you-down/)
 - [phrases about missing someone](https://inspiration.allwomenstalk.com/calming-quotes-for-when-youre-missing-someone-special/)
-- [10 Funny Things That Children Say ...](https://allwomenstalk.com/10-funny-things-that-children-say/)
-- [7 Funny Jokes for Kids ...](https://allwomenstalk.com/7-funny-jokes-for-kids/)
+- [after rejection quotes](https://teen.allwomenstalk.com/quotes-for-dealing-with-rejection-from-your-dream-school/)
+- [10 Funny Things That Children Say](https://allwomenstalk.com/10-funny-things-that-children-say/)
+- [7 Funny Jokes for Kids](https://allwomenstalk.com/7-funny-jokes-for-kids/)
 
 ## Site Information
 

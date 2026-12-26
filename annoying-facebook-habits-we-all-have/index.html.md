@@ -1,12 +1,12 @@
 ---
-title: "11 Annoying Facebook Habits We All Have ..."
-description: "Game Posts; Sharing Tons of Religious Photos/memes; Sharing Tons of Political Photos/memes; Chain Letter Posts; Promiscuously “friending” People"
+title: "11 Annoying Facebook Habits We All Have"
+description: "This isn't your usual “annoying Facebook habits” article."
 url: "https://funny.allwomenstalk.com/annoying-facebook-habits-we-all-have/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-02-07"
 ---
 
-# 11 Annoying Facebook Habits We All Have ...
+# 11 Annoying Facebook Habits We All Have
 
 This isn't your usual “annoying Facebook habits” article. I say that because most of the other articles, while interesting, talk about annoying Facebook habits other people have, as though the author herself doesn't do anything of the sort. I, on the other hand, fully admit to being annoying on Facebook. It's not intentional, mind you, but there are habits some of us have that some people on our “friends” lists find bothersome. To that end, here are a few of the annoying Facebook habits I've seen most often. I'm mentioning things my friends and I have been “blasted” for, but not necessarily stopped doing. There's nothing saying you have to either. It's up to you to decide whether or not you care what other people think. If you don't like these things either, I've given ways to avoid them.
 
@@ -80,18 +80,18 @@ Like I said before, post what you want, when you want. These are just a few thin
 
 ## Related Posts
 
-- [you're not a bad person it's just a bad world](https://inspiration.allwomenstalk.com/bad-things-that-dont-make-you-a-bad-person/)
-- [real and fake friends](https://lifestyle.allwomenstalk.com/major-differences-between-real-friends-and-fake-friends/)
-- [just hanging out at home](https://lifestyle.allwomenstalk.com/ways-to-hang-out-by-yourself/)
 - [taylor swift philosophy in life](https://inspiration.allwomenstalk.com/inspirational-things-taylor-swift-has-taught-us/)
-- [how to use enemies](https://inspiration.allwomenstalk.com/great-lessons-to-learn-from-your-enemies/)
-- [the holiday season is a perfect time to reflect](https://inspiration.allwomenstalk.com/important-things-to-reflect-upon-during-the-holiday-season/)
-- [candid naturists](https://health.allwomenstalk.com/things-we-can-learn-from-naturists/)
-- [native language effect](https://lifestyle.allwomenstalk.com/surprising-ways-your-native-language-can-affect-your-life/)
-- [signs of a materialistic woman](https://money.allwomenstalk.com/costly-consequences-of-a-materialistic-mindset/)
 - [is family more important than work](https://lifestyle.allwomenstalk.com/things-that-are-more-important-than-work/)
-- [7 Things to Avoid Posting on Facebook during the H...](https://lifestyle.allwomenstalk.com/things-to-avoid-posting-on-facebook-during-the-holidays-that-you-will-regret-later/)
-- [12 Bad Habits You Should Break Right Now ...](https://allwomenstalk.com/12-bad-habits-you-should-break-right-now/)
+- [real and fake friends](https://lifestyle.allwomenstalk.com/major-differences-between-real-friends-and-fake-friends/)
+- [native language effect](https://lifestyle.allwomenstalk.com/surprising-ways-your-native-language-can-affect-your-life/)
+- [the holiday season is a perfect time to reflect](https://inspiration.allwomenstalk.com/important-things-to-reflect-upon-during-the-holiday-season/)
+- [just hanging out at home](https://lifestyle.allwomenstalk.com/ways-to-hang-out-by-yourself/)
+- [how to use enemies](https://inspiration.allwomenstalk.com/great-lessons-to-learn-from-your-enemies/)
+- [signs of a materialistic woman](https://money.allwomenstalk.com/costly-consequences-of-a-materialistic-mindset/)
+- [you're not a bad person it's just a bad world](https://inspiration.allwomenstalk.com/bad-things-that-dont-make-you-a-bad-person/)
+- [candid naturists](https://health.allwomenstalk.com/things-we-can-learn-from-naturists/)
+- [7 Things to Avoid Posting on Facebook during the Holidays That You Will Regret Later](https://lifestyle.allwomenstalk.com/things-to-avoid-posting-on-facebook-during-the-holidays-that-you-will-regret-later/)
+- [12 Bad Habits You Should Break Right Now](https://allwomenstalk.com/12-bad-habits-you-should-break-right-now/)
 
 ## Site Information
 

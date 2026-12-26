@@ -1,12 +1,12 @@
 ---
-title: "7 Silly Ways to Let Him down Easy ..."
-description: "Psychic Says; Twin Trouble; Massive Move; Glasses Are Gone; Dog Duties"
+title: "7 Silly Ways to Let Him down Easy"
+description: "We all want to feel wanted, but that doesn't mean it's any fun turning down a nice guy."
 url: "https://funny.allwomenstalk.com/silly-ways-to-let-him-down-easy/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Silly Ways to Let Him down Easy ...
+# 7 Silly Ways to Let Him down Easy
 
 We all want to feel wanted, but that doesn't mean it's any fun turning down a nice guy. If you want to break up with your boyfriend or turn down a guy that asked you out, there are plenty of weird things to do that'll assure that he never goes near you again. Hey, it's better to make him hate you than to let him pine after you, right? Here are a few ridiculous ways to let him down easy:
 
@@ -57,17 +57,17 @@ While these excuses will probably get you a slap in the face or a bad reputation
 ## Related Posts
 
 - [decoding men](https://love.allwomenstalk.com/decoding-your-man-how-to-figure-out-what-he-wants-from-you/)
-- [Strut Your Stuff - 7 Ways to Get Your Boyfriend's ...](https://love.allwomenstalk.com/strut-your-stuff-ways-to-get-your-boyfriends-attention/)
-- [Here Are the 7 Things You Should Be Happy to do fo...](https://love.allwomenstalk.com/here-are-the-things-you-should-be-happy-to-do-for-your-bf/)
-- [Tell What He's Thinking Just by Looking at His Pup...](https://love.allwomenstalk.com/tell-what-hes-thinking-just-by-looking-at-his-pupils/)
-- [Make Your Mate's Morning Easier with These Sweet T...](https://love.allwomenstalk.com/make-your-mates-morning-easier-with-these-sweet-tips/)
-- [how to find dates online](https://love.allwomenstalk.com/how-to-find-a-great-date-online/)
-- [Body Language That'll Make Him Assume You Don't li...](https://love.allwomenstalk.com/body-language-thatll-make-him-assume-you-dont-like-him/)
-- [Is He Good Enough for You? Date Etiquette a Real G...](https://love.allwomenstalk.com/is-he-good-enough-for-you-date-etiquette-a-real-gentleman-should-always-follow/)
-- [How to Turn Him down without Hurting Him ...](https://love.allwomenstalk.com/how-to-turn-him-down-without-hurting-him/)
+- [Strut Your Stuff - 7 Ways to Get Your Boyfriend's Attention](https://love.allwomenstalk.com/strut-your-stuff-ways-to-get-your-boyfriends-attention/)
 - [laser tag hacks](https://love.allwomenstalk.com/rules-of-attraction-what-to-know-to-land-your-crush/)
-- [7 Easy Ways to Lose Your Boyfriend ...](https://allwomenstalk.com/7-easy-ways-to-lose-your-boyfriend/)
-- [7 Ways to Let Him down Easy ...](https://allwomenstalk.com/7-ways-to-let-him-down-easy/)
+- [Tell What He's Thinking Just by Looking at His Pupils](https://love.allwomenstalk.com/tell-what-hes-thinking-just-by-looking-at-his-pupils/)
+- [Body Language That'll Make Him Assume You Don't like Him](https://love.allwomenstalk.com/body-language-thatll-make-him-assume-you-dont-like-him/)
+- [Is He Good Enough for You? Date Etiquette a Real Gentleman Should Always Follow](https://love.allwomenstalk.com/is-he-good-enough-for-you-date-etiquette-a-real-gentleman-should-always-follow/)
+- [Here Are the 7 Things You Should Be Happy to do for Your BF](https://love.allwomenstalk.com/here-are-the-things-you-should-be-happy-to-do-for-your-bf/)
+- [how to find dates online](https://love.allwomenstalk.com/how-to-find-a-great-date-online/)
+- [Make Your Mate's Morning Easier with These Sweet Tips](https://love.allwomenstalk.com/make-your-mates-morning-easier-with-these-sweet-tips/)
+- [How to Turn Him down without Hurting Him](https://love.allwomenstalk.com/how-to-turn-him-down-without-hurting-him/)
+- [7 Easy Ways to Lose Your Boyfriend](https://allwomenstalk.com/7-easy-ways-to-lose-your-boyfriend/)
+- [7 Ways to Let Him down Easy](https://allwomenstalk.com/7-ways-to-let-him-down-easy/)
 
 ## Site Information
 

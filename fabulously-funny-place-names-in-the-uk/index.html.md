@@ -1,12 +1,12 @@
 ---
-title: "9 Fabulously Funny Place Names in the UK ..."
-description: "Jump; Grimness; Mousehole; Ugley; Great Snoring/ Little Snoring"
+title: "9 Fabulously Funny Place Names in the UK"
+description: "Have you heard of any of the funny place names in the UK? I have to wonder how some of our towns and villages got their names."
 url: "https://funny.allwomenstalk.com/fabulously-funny-place-names-in-the-uk/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 9 Fabulously Funny Place Names in the UK ...
+# 9 Fabulously Funny Place Names in the UK
 
 Have you heard of any of the funny place names in the UK? I have to wonder how some of our towns and villages got their names. There are some really hilarious places on the map, and their poor residents must be thoroughly fed up with all the jokes! But laughter is good for you, so here are just some of the many funny place names in the UK that will make you giggle …
 
@@ -52,18 +52,18 @@ What is your favorite funny place name, and could you bear to live in a place th
 
 ## Related Posts
 
+- [missouri town 1855 photos](https://travel.allwomenstalk.com/attractions-of-kansas-city-you-should-visit/)
 - [famous arches around the world](https://travel.allwomenstalk.com/places-to-see-monumental-triumphal-arches/)
-- [in which african country can you find the acacus m...](https://travel.allwomenstalk.com/postcards-from-north-africa-that-say-wish-you-here/)
 - [mykonos things to do](https://travel.allwomenstalk.com/best-things-to-do-in-mykonos/)
+- [what does disneyland do for new years eve](https://travel.allwomenstalk.com/best-places-to-see-new-years-eve-fireworks/)
+- [in which african country can you find the acacus mountains?](https://travel.allwomenstalk.com/postcards-from-north-africa-that-say-wish-you-here/)
+- [marseille attraction](https://travel.allwomenstalk.com/top-attractions-of-marseille/)
 - [place to visit in key west](https://travel.allwomenstalk.com/places-to-visit-in-key-west/)
 - [why do people visit new mexico](https://travel.allwomenstalk.com/fabulous-places-to-visit-in-new-mexico/)
 - [pinspiration grand junction](https://travel.allwomenstalk.com/unforgettable-sights-of-croatia/)
-- [missouri town 1855 photos](https://travel.allwomenstalk.com/attractions-of-kansas-city-you-should-visit/)
 - [fashion city in the world](https://fashion.allwomenstalk.com/most-fashionable-cities-in-the-world/)
-- [what does disneyland do for new years eve](https://travel.allwomenstalk.com/best-places-to-see-new-years-eve-fireworks/)
-- [marseille attraction](https://travel.allwomenstalk.com/top-attractions-of-marseille/)
-- [10 Famous British Pubs ...](https://travel.allwomenstalk.com/10-famous-british-pubs/)
-- [12 Funny London Street Names ...](https://travel.allwomenstalk.com/12-funny-london-street-names/)
+- [10 Famous British Pubs](https://travel.allwomenstalk.com/10-famous-british-pubs/)
+- [12 Funny London Street Names](https://travel.allwomenstalk.com/12-funny-london-street-names/)
 
 ## Site Information
 

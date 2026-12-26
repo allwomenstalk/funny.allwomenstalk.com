@@ -1,12 +1,12 @@
 ---
-title: "Snappy Comebacks to Comments on Your Weight ..."
-description: "I Can Lose Weight, but You Can't Lose That Attitude; If You Ran like Your Mouth, You'd Be in Good Shape, Too; It's a Good Thing I'm Not Insecure, like You"
+title: "Snappy Comebacks to Comments on Your Weight"
+description: "You shouldn't cry in a corner if someone claims you're too skinny or heavy, which is why it's useful to have a mental list of replies for when someone…"
 url: "https://funny.allwomenstalk.com/clever-replies-for-when-someone-comments-on-your-weight/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2024-02-22"
 ---
 
-# Snappy Comebacks to Comments on Your Weight ...
+# Snappy Comebacks to Comments on Your Weight
 
 You shouldn't cry in a corner if someone claims you're too skinny or heavy, which is why it's useful to have a mental list of replies for when someone comments on your weight. People can be incredibly rude, but you should never let them get you down. Why should their opinion mean anything to you? Here are some of the best replies for when someone comments on your weight:
 
@@ -42,18 +42,18 @@ No matter what you weigh, others will criticize you for it. That's why you shoul
 
 ## Related Posts
 
-- [healthy condiments for weight loss](https://food.allwomenstalk.com/condiment-swaps-that-can-help-you-lose-weight/)
-- [how to stop eating to lose weight](https://weightloss.allwomenstalk.com/the-key-to-losing-weight-how-to-stop-eating-when-youre-full/)
-- [80 20 rule losing weight](https://weightloss.allwomenstalk.com/wonderful-weight-loss-infographics-to-help-you-achieve-your-goals/)
-- [weight loss infographics](https://weightloss.allwomenstalk.com/weight-loss-infographics-to-keep-you-in-the-know/)
-- [is suya good for weight loss](https://food.allwomenstalk.com/foods-perfect-for-weight-loss/)
-- [how to help a friend lose weight](https://weightloss.allwomenstalk.com/ways-to-support-a-friend-whos-trying-to-lose-weight/)
 - [creative ways to lose weight](https://weightloss.allwomenstalk.com/easy-and-creative-weight-loss-tips-to-transform-your-lifestyle/)
-- [workouts to lose 10 pounds in a month](https://fitness.allwomenstalk.com/workouts-to-help-you-lose-10-pounds-in-30-days/)
+- [healthy condiments for weight loss](https://food.allwomenstalk.com/condiment-swaps-that-can-help-you-lose-weight/)
+- [80 20 rule losing weight](https://weightloss.allwomenstalk.com/wonderful-weight-loss-infographics-to-help-you-achieve-your-goals/)
+- [how to help a friend lose weight](https://weightloss.allwomenstalk.com/ways-to-support-a-friend-whos-trying-to-lose-weight/)
+- [is suya good for weight loss](https://food.allwomenstalk.com/foods-perfect-for-weight-loss/)
+- [weight loss infographics](https://weightloss.allwomenstalk.com/weight-loss-infographics-to-keep-you-in-the-know/)
 - [dita von teese exercise](https://fitness.allwomenstalk.com/exercises-to-drop-a-dresssize/)
+- [workouts to lose 10 pounds in a month](https://fitness.allwomenstalk.com/workouts-to-help-you-lose-10-pounds-in-30-days/)
 - [fridge quotes](https://weightloss.allwomenstalk.com/want-to-lose-weight-inspiring-quotes-to-hang-on-your-fridge/)
-- [10 Beautiful and Highly Motivational Weight Loss Q...](https://weightloss.allwomenstalk.com/beautiful-and-highly-motivational-weight-loss-quotes/)
-- [Weight Your Life ...](https://allwomenstalk.com/weight-your-life/)
+- [how to stop eating to lose weight](https://weightloss.allwomenstalk.com/the-key-to-losing-weight-how-to-stop-eating-when-youre-full/)
+- [10 Beautiful and Highly Motivational Weight Loss Quotes](https://weightloss.allwomenstalk.com/beautiful-and-highly-motivational-weight-loss-quotes/)
+- [Weight Your Life](https://allwomenstalk.com/weight-your-life/)
 
 ## Site Information
 

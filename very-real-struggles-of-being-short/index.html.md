@@ -1,12 +1,12 @@
 ---
-title: "10 Very Real Struggles of Being Short ..."
-description: "The Questions; Everything is out of Reach; Weight Gain; You Are so Slow; Shopping for Clothes is a Nightmare"
+title: "10 Very Real Struggles of Being Short"
+description: "At 5'2, I’m very familiar with the struggles of being short."
 url: "https://funny.allwomenstalk.com/very-real-struggles-of-being-short/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2024-03-05"
 ---
 
-# 10 Very Real Struggles of Being Short ...
+# 10 Very Real Struggles of Being Short
 
 At 5'2, I’m very familiar with the struggles of being short. Now that I'm almost 30, I have made my peace with my height and accepted that I will never be a supermodel. But that doesn't mean my everyday problems have disappeared. Here are some very real struggles of being short:
 
@@ -66,18 +66,18 @@ What are some struggles you have faced as a short woman?
 
 ## Related Posts
 
-- [is family more important than work](https://lifestyle.allwomenstalk.com/things-that-are-more-important-than-work/)
+- [irritating facebook posts](https://funny.allwomenstalk.com/annoying-facebook-habits-we-all-have/)
 - [taylor swift philosophy in life](https://inspiration.allwomenstalk.com/inspirational-things-taylor-swift-has-taught-us/)
-- [the holiday season is a perfect time to reflect](https://inspiration.allwomenstalk.com/important-things-to-reflect-upon-during-the-holiday-season/)
+- [is family more important than work](https://lifestyle.allwomenstalk.com/things-that-are-more-important-than-work/)
+- [real and fake friends](https://lifestyle.allwomenstalk.com/major-differences-between-real-friends-and-fake-friends/)
 - [native language effect](https://lifestyle.allwomenstalk.com/surprising-ways-your-native-language-can-affect-your-life/)
+- [the holiday season is a perfect time to reflect](https://inspiration.allwomenstalk.com/important-things-to-reflect-upon-during-the-holiday-season/)
+- [just hanging out at home](https://lifestyle.allwomenstalk.com/ways-to-hang-out-by-yourself/)
+- [how to use enemies](https://inspiration.allwomenstalk.com/great-lessons-to-learn-from-your-enemies/)
 - [signs of a materialistic woman](https://money.allwomenstalk.com/costly-consequences-of-a-materialistic-mindset/)
 - [you're not a bad person it's just a bad world](https://inspiration.allwomenstalk.com/bad-things-that-dont-make-you-a-bad-person/)
-- [how to use enemies](https://inspiration.allwomenstalk.com/great-lessons-to-learn-from-your-enemies/)
-- [just hanging out at home](https://lifestyle.allwomenstalk.com/ways-to-hang-out-by-yourself/)
-- [real and fake friends](https://lifestyle.allwomenstalk.com/major-differences-between-real-friends-and-fake-friends/)
-- [irritating facebook posts](https://funny.allwomenstalk.com/annoying-facebook-habits-we-all-have/)
-- [7 Things That No-One Told You about Getting Older ...](https://allwomenstalk.com/7-things-that-no-one-told-you-about-getting-older/)
-- [9 Advantages of Being Short ...](https://allwomenstalk.com/9-advantages-of-being-short/)
+- [7 Things That No-One Told You about Getting Older](https://allwomenstalk.com/7-things-that-no-one-told-you-about-getting-older/)
+- [9 Advantages of Being Short](https://allwomenstalk.com/9-advantages-of-being-short/)
 
 ## Site Information
 

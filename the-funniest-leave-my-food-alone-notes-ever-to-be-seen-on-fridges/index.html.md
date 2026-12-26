@@ -1,12 +1,12 @@
 ---
-title: "The Funniest \"Leave My Food Alone\" Notes Seen on Fridges ..."
-description: "The Spoiler; Food Dates; Name That Food; Karma; Pay Raise"
+title: "The Funniest \"Leave My Food Alone\" Notes Seen on Fridges"
+description: "if you have ever shared a house/apartment or worked in an office with kitchen facilities you will be familiar with the Battle of the Fridge."
 url: "https://funny.allwomenstalk.com/the-funniest-leave-my-food-alone-notes-ever-to-be-seen-on-fridges/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-10-20"
 ---
 
-# The Funniest "Leave My Food Alone" Notes Seen on Fridges ...
+# The Funniest "Leave My Food Alone" Notes Seen on Fridges
 
 if you have ever shared a house/apartment or worked in an office with kitchen facilities you will be familiar with the Battle of the Fridge. In the battle for ownership of space and proprietorship of the lunch you bring from home, salvos are made in the form of notes. Most of us are content with a simple sticky note with our name on but sometimes there's the housemate or workmate that has no respect for ownership. And that's when the Battle of the Fridge reaches epic proportions.
 
@@ -140,18 +140,18 @@ And that says it all!
 
 ## Related Posts
 
-- [seasonal fruit recipes](https://food.allwomenstalk.com/yummy-seasonal-fruit-recipes-anyone-who-hates-cooking-can-do/)
-- [frominsta](https://food.allwomenstalk.com/cinco-de-mayo-food-inspos-from-insta-you-are-gonna-love/)
-- [skinny bell pepper nacho boats](https://food.allwomenstalk.com/these-recipes-are-fit-for-girls-who-are-going-gluten-free/)
-- [paula's choice oil free moisturizer](https://food.allwomenstalk.com/brand-new-ideas-for-a-nutritious-and-delicious-salad/)
-- [jcpenney fiestaware](https://food.allwomenstalk.com/the-cooking-checklist-for-everyone-who-is-obsessed-with-baking/)
-- [nutritious breakfast ideas](https://food.allwomenstalk.com/lazy-day-brunch-recipes-for-under-minutes/)
-- [ooey gooey cheesy](https://food.allwomenstalk.com/ooey-gooey-recipes-for-cheese-lovers/)
-- [girls food gear](https://food.allwomenstalk.com/tips-for-girls-who-want-to-be-better-cooks/)
 - [pan cake decoration](https://food.allwomenstalk.com/youll-flip-over-these-easy-peasy-pancake-recipes/)
+- [ooey gooey cheesy](https://food.allwomenstalk.com/ooey-gooey-recipes-for-cheese-lovers/)
+- [nutritious breakfast ideas](https://food.allwomenstalk.com/lazy-day-brunch-recipes-for-under-minutes/)
+- [paula's choice oil free moisturizer](https://food.allwomenstalk.com/brand-new-ideas-for-a-nutritious-and-delicious-salad/)
+- [frominsta](https://food.allwomenstalk.com/cinco-de-mayo-food-inspos-from-insta-you-are-gonna-love/)
+- [jcpenney fiestaware](https://food.allwomenstalk.com/the-cooking-checklist-for-everyone-who-is-obsessed-with-baking/)
 - [pizza delivery grand junction](https://food.allwomenstalk.com/vegan-recipes-for-girls-who-are-obsessed-with-animals/)
-- [7 Great Food Memoirs ...](https://allwomenstalk.com/7-great-food-memoirs/)
-- [7 Picnic Menus That Will Leave You Stuffed and Hap...](https://food.allwomenstalk.com/picnic-menus-that-will-leave-you-stuffed-and-happy/)
+- [seasonal fruit recipes](https://food.allwomenstalk.com/yummy-seasonal-fruit-recipes-anyone-who-hates-cooking-can-do/)
+- [girls food gear](https://food.allwomenstalk.com/tips-for-girls-who-want-to-be-better-cooks/)
+- [skinny bell pepper nacho boats](https://food.allwomenstalk.com/these-recipes-are-fit-for-girls-who-are-going-gluten-free/)
+- [7 Great Food Memoirs](https://allwomenstalk.com/7-great-food-memoirs/)
+- [7 Picnic Menus That Will Leave You Stuffed and Happy](https://food.allwomenstalk.com/picnic-menus-that-will-leave-you-stuffed-and-happy/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "The Long Asked Question : What if Men Got Periods ..."
-description: "Free Pads and Tampons for Everyone; Free Chocolate for Everyone; Midol Would Be Replaced by Something Stronger; There Would Be No Period Euphemisms"
+title: "The Long Asked Question : What if Men Got Periods"
+description: "What if men experienced periods? I often wonder about that, especially since there are so many aspects of women's health in which men are involved."
 url: "https://funny.allwomenstalk.com/what-would-it-be-like-if-men-experienced-periods/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2023-04-29"
 ---
 
-# The Long Asked Question : What if Men Got Periods ...
+# The Long Asked Question : What if Men Got Periods
 
 What if men experienced periods? I often wonder about that, especially since there are so many aspects of women's health in which men are involved. Our reproductive health makes it into the news all the time, you know? There's the tampon tax, the idea of paid time off for painful periods – some guys get awfully mad about these things. I'm not going to go all political, though. I'm just going to indulge in a little daydream because I think the world would be a much different place if guys had periods.
 
@@ -118,18 +118,18 @@ Sorry, guys! This is all tongue-in-cheek, all in fun … but it's still somethin
 
 ## Related Posts
 
-- [how to deal with sexual insecurities](https://love.allwomenstalk.com/do-men-have-sexual-insecurities-too/)
-- [quotes to make your girlfriend jealous](https://lifestyle.allwomenstalk.com/reassuring-quotes-for-women-who-get-jealous-easily/)
-- [settling for a man](https://love.allwomenstalk.com/what-happens-when-you-settle-for-a-man-when-you-deserve-more/)
-- [beyonce independent woman gif](https://inspiration.allwomenstalk.com/these-assumptions-about-independent-women-are-all-wrong/)
-- [what arouses a women](https://love.allwomenstalk.com/things-that-men-find-exceptionally-arousing-in-women/)
-- [things that make a woman unattractive](https://love.allwomenstalk.com/things-men-find-unattractive-in-women/)
-- [anti relationship year](https://love.allwomenstalk.com/things-men-who-dont-want-a-relationship-need-to-understand/)
-- [why am i not relationship material](https://love.allwomenstalk.com/how-do-guys-decide-if-youre-girlfriend-material/)
 - [questions to ask about your childhood](https://love.allwomenstalk.com/questions-to-ask-your-serious-boyfriend-about-his-childhood/)
+- [anti relationship year](https://love.allwomenstalk.com/things-men-who-dont-want-a-relationship-need-to-understand/)
+- [things that make a woman unattractive](https://love.allwomenstalk.com/things-men-find-unattractive-in-women/)
+- [settling for a man](https://love.allwomenstalk.com/what-happens-when-you-settle-for-a-man-when-you-deserve-more/)
 - [places to find love](https://love.allwomenstalk.com/the-worst-places-to-meet-men-if-you-want-something-serious/)
-- [If Women Were Apples and Men Were Grapes ...](https://allwomenstalk.com/if-women-were-apples-and-men-were-grapes/)
-- [10 Things Men Won't Ever Understand about Women .....](https://allwomenstalk.com/10-things-men-wont-ever-understand-about-women/)
+- [quotes to make your girlfriend jealous](https://lifestyle.allwomenstalk.com/reassuring-quotes-for-women-who-get-jealous-easily/)
+- [what arouses a women](https://love.allwomenstalk.com/things-that-men-find-exceptionally-arousing-in-women/)
+- [how to deal with sexual insecurities](https://love.allwomenstalk.com/do-men-have-sexual-insecurities-too/)
+- [beyonce independent woman gif](https://inspiration.allwomenstalk.com/these-assumptions-about-independent-women-are-all-wrong/)
+- [why am i not relationship material](https://love.allwomenstalk.com/how-do-guys-decide-if-youre-girlfriend-material/)
+- [If Women Were Apples and Men Were Grapes](https://allwomenstalk.com/if-women-were-apples-and-men-were-grapes/)
+- [10 Things Men Won't Ever Understand about Women](https://allwomenstalk.com/10-things-men-wont-ever-understand-about-women/)
 
 ## Site Information
 

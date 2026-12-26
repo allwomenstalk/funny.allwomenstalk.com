@@ -1,12 +1,12 @@
 ---
-title: "The Absolute Worst Phases of Having a Crush ..."
-description: "Butterflies; Denial; Social Media Stalking; Telling Your BFF; Awkward Mess"
+title: "The Absolute Worst Phases of Having a Crush"
+description: "You know you’ve got it bad when you miss a day without your friend and your whole life’s off track. (Please tell me you ALL got that Usher reference!)"
 url: "https://funny.allwomenstalk.com/the-absolute-worst-phases-of-having-a-crush/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2014-08-29"
 ---
 
-# The Absolute Worst Phases of Having a Crush ...
+# The Absolute Worst Phases of Having a Crush
 
 You know you’ve got it bad when you miss a day without your friend and your whole life’s off track. (Please tell me you ALL got that Usher reference!) Anyways, having a crush can be wonderful, but it can also be SO stressful. There’s major feels, the need to stalk social media accounts, etc. Check out the main (worst) phases of crushing hard on someone. Which phase stresses you out the most?
 
@@ -42,18 +42,18 @@ Of course, there's no certainty on just how long each of these phases will last.
 
 ## Related Posts
 
-- [embarrassing songs in public](https://music.allwomenstalk.com/awkward-songs-you-should-never-sing-in-public/)
-- [keep people in your life](https://lifestyle.allwomenstalk.com/people-to-keep-out-of-your-life/)
-- [embarrassing school photos](https://lifestyle.allwomenstalk.com/embarrassing-high-school-situations-you-never-mention-in-your-adult-life/)
-- [couples making out in public](https://love.allwomenstalk.com/things-couples-shouldnt-do-in-public/)
-- [things considered cheating](https://love.allwomenstalk.com/tiny-things-that-count-as-cheating/)
-- [which words should not be used in this essay?](https://teen.allwomenstalk.com/words-to-avoid-using-in-essays-to-get-higher-grades/)
-- [things you should never tolerate in a relationship](https://love.allwomenstalk.com/things-you-should-never-tolerate-in-a-relationship-2/)
 - [true friends don't](https://lifestyle.allwomenstalk.com/things-true-friends-dont-do/)
+- [things you should never tolerate in a relationship](https://love.allwomenstalk.com/things-you-should-never-tolerate-in-a-relationship-2/)
+- [which words should not be used in this essay?](https://teen.allwomenstalk.com/words-to-avoid-using-in-essays-to-get-higher-grades/)
+- [embarrassing school photos](https://lifestyle.allwomenstalk.com/embarrassing-high-school-situations-you-never-mention-in-your-adult-life/)
+- [keep people in your life](https://lifestyle.allwomenstalk.com/people-to-keep-out-of-your-life/)
+- [embarrassing songs in public](https://music.allwomenstalk.com/awkward-songs-you-should-never-sing-in-public/)
 - [what not to wear on a date](https://fashion.allwomenstalk.com/things-not-to-wear-on-a-first-date/)
+- [couples making out in public](https://love.allwomenstalk.com/things-couples-shouldnt-do-in-public/)
 - [meanest things to say to a guy](https://love.allwomenstalk.com/of-the-worst-things-your-guy-can-say/)
-- [It's Just a Little Crush ...](https://allwomenstalk.com/its-just-a-little-crush/)
-- [13 Celebs You're Ashamed to Admit You Have a Crush...](https://celebs.allwomenstalk.com/celebs-youre-ashamed-to-admit-you-have-a-crush-on/)
+- [things considered cheating](https://love.allwomenstalk.com/tiny-things-that-count-as-cheating/)
+- [It's Just a Little Crush](https://allwomenstalk.com/its-just-a-little-crush/)
+- [13 Celebs You're Ashamed to Admit You Have a Crush on](https://celebs.allwomenstalk.com/celebs-youre-ashamed-to-admit-you-have-a-crush-on/)
 
 ## Site Information
 

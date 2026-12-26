@@ -1,12 +1,12 @@
 ---
-title: "23 Hysterical Drunk Text Fails ..."
-description: "We do Not Understand Your Request; A Half Dozen Babies; 'but I'm Sober!'; HELP ME!; Harry Potter Drunk?"
+title: "23 Hysterical Drunk Text Fails"
+description: "Alright, so we have all been there. We've had too much to drink, grab our phones and start to drunk text our friends."
 url: "https://funny.allwomenstalk.com/hysterical-drunk-text-fails/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2015-10-15"
 ---
 
-# 23 Hysterical Drunk Text Fails ...
+# 23 Hysterical Drunk Text Fails
 
 Alright, so we have all been there. We've had too much to drink, grab our phones and start to drunk text our friends. The problem? Our friends are assholes and they screenshot it and submit to it Tumblr, where we have to relive our drunk texts forever!
 
@@ -110,16 +110,16 @@ Now that you've had a good laugh, what are some of your drunk texts that you've 
 
 - [hate doesnt know own name](https://lifestyle.allwomenstalk.com/things-you-can-do-if-you-hate-your-name/)
 - [funny things to say in class](https://funny.allwomenstalk.com/funny-excuses-for-skipping-class/)
-- [how to professionally say someone is lazy](https://funny.allwomenstalk.com/the-best-comebacks-for-being-called-lazy/)
 - [united kingdom accent](https://lifestyle.allwomenstalk.com/how-to-fake-a-british-accent/)
-- [sherlock holmes catch phrases](https://books.allwomenstalk.com/words-to-steal-from-sherlock-holmes/)
-- [apocalypse jokes](https://funny.allwomenstalk.com/dad-jokes-that-will-actually-make-you-laugh/)
-- [use that word lightly](https://lifestyle.allwomenstalk.com/words-you-should-never-use-lightly/)
 - [brown food names](https://food.allwomenstalk.com/food-names-youve-been-saying-wrong/)
-- [aussie pick up lines](https://lifestyle.allwomenstalk.com/australian-slang-terms-you-havent-heard/)
+- [use that word lightly](https://lifestyle.allwomenstalk.com/words-you-should-never-use-lightly/)
+- [sherlock holmes catch phrases](https://books.allwomenstalk.com/words-to-steal-from-sherlock-holmes/)
 - [crazy things parents text](https://funny.allwomenstalk.com/embarrassing-things-our-parents-say-over-text/)
-- [Flirty Texts for Him to Make His Day ...](https://love.allwomenstalk.com/text-flirting-ideas-to-try-today/)
-- [Drunk Dialer ...](https://allwomenstalk.com/drunk-dialer/)
+- [apocalypse jokes](https://funny.allwomenstalk.com/dad-jokes-that-will-actually-make-you-laugh/)
+- [aussie pick up lines](https://lifestyle.allwomenstalk.com/australian-slang-terms-you-havent-heard/)
+- [how to professionally say someone is lazy](https://funny.allwomenstalk.com/the-best-comebacks-for-being-called-lazy/)
+- [Flirty Texts for Him to Make His Day](https://love.allwomenstalk.com/text-flirting-ideas-to-try-today/)
+- [Drunk Dialer](https://allwomenstalk.com/drunk-dialer/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Things to do Now That the Sochi Winter Olympics Are over ..."
-description: "Cry Hysterically; Relive Every Minute by \"Liking\" All the Olympic Photos on Facebook; Relive Every Moment All over Again through NBC’s Olympics Channel"
+title: "7 Things to do Now That the Sochi Winter Olympics Are over"
+description: "Here are 7 things to do now that the Sochi winter Olympics are over. This because I care for your well being..."
 url: "https://funny.allwomenstalk.com/things-to-do-now-that-the-sochi-winter-olympics-are-over/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to do Now That the Sochi Winter Olympics Are over ...
+# 7 Things to do Now That the Sochi Winter Olympics Are over
 
 Here are 7 things to do now that the Sochi winter Olympics are over. This because I care for your well being... and because I will be utilizing most of them myself. So brace yourself, it might be rough at first, but follow the 7 things to do now that the Sochi Winter Olympics are over, and you too can go back to a "normal" life.
 
@@ -42,18 +42,18 @@ So now hopefully I’ve prepared you for your after Sochi Olympic withdrawals. I
 
 ## Related Posts
 
-- [7 Fun and Special Mom and Son Date Ideas ...](https://parenting.allwomenstalk.com/fun-and-special-mom-and-son-date-ideas/)
-- [7 Super Perfect Ways to Celebrate St. Patrick's Da...](https://lifestyle.allwomenstalk.com/super-perfect-ways-to-celebrate-st-patricks-day/)
-- [how to make the work week more enjoyable](https://lifestyle.allwomenstalk.com/productive-and-fun-ways-to-spend-work-week-evenings/)
-- [10 Free Printables for St. Patrick's Day to Downlo...](https://diy.allwomenstalk.com/free-printables-for-st-patricks-day-to-download-for-a-roaring-party/)
-- [7 Fun Activities to Put on Your Spring Bucket List...](https://lifestyle.allwomenstalk.com/fun-activities-to-put-on-your-spring-bucket-list/)
+- [7 Things That Are Easier than Playing Flappy Bird](https://funny.allwomenstalk.com/things-that-are-easier-than-playing-flappy-bird/)
+- [7 Fun Spring Activities for Kids](https://parenting.allwomenstalk.com/fun-spring-activities-for-kids/)
 - [things to do on the internet when bored](https://lifestyle.allwomenstalk.com/fun-things-to-do-at-home-when-youre-bored/)
-- [7 Fun Spring Activities for Kids ...](https://parenting.allwomenstalk.com/fun-spring-activities-for-kids/)
-- [7 Things That Are Easier than Playing Flappy Bird ...](https://funny.allwomenstalk.com/things-that-are-easier-than-playing-flappy-bird/)
-- [7 New Types of Dances That You Should Try ...](https://fitness.allwomenstalk.com/new-types-of-dances-that-you-should-try/)
-- [7 Exciting Things about Spring That You Can Start ...](https://lifestyle.allwomenstalk.com/exciting-things-about-spring-that-you-can-start-looking-forward-to/)
+- [7 Fun Activities to Put on Your Spring Bucket List](https://lifestyle.allwomenstalk.com/fun-activities-to-put-on-your-spring-bucket-list/)
+- [10 Free Printables for St. Patrick's Day to Download for a Roaring Party](https://diy.allwomenstalk.com/free-printables-for-st-patricks-day-to-download-for-a-roaring-party/)
+- [7 Fun and Special Mom and Son Date Ideas](https://parenting.allwomenstalk.com/fun-and-special-mom-and-son-date-ideas/)
+- [7 New Types of Dances That You Should Try](https://fitness.allwomenstalk.com/new-types-of-dances-that-you-should-try/)
+- [7 Super Perfect Ways to Celebrate St. Patrick's Day](https://lifestyle.allwomenstalk.com/super-perfect-ways-to-celebrate-st-patricks-day/)
+- [7 Exciting Things about Spring That You Can Start Looking Forward to](https://lifestyle.allwomenstalk.com/exciting-things-about-spring-that-you-can-start-looking-forward-to/)
+- [how to make the work week more enjoyable](https://lifestyle.allwomenstalk.com/productive-and-fun-ways-to-spend-work-week-evenings/)
 - [Does a Chef's Body Size Matter?](https://allwomenstalk.com/does-a-chefs-body-size-matter/)
-- [12 Ingredients and Directions of Flourless Chocola...](https://allwomenstalk.com/flourless-chocolate-cake-ingredients-and-directions/)
+- [12 Ingredients and Directions of Flourless Chocolate Cake Recipe](https://allwomenstalk.com/flourless-chocolate-cake-ingredients-and-directions/)
 
 ## Site Information
 

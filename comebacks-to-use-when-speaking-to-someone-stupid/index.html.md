@@ -1,12 +1,12 @@
 ---
-title: "17 Comebacks to Use when Talking to Someone Stupid ..."
-description: "Of Course I Sound like an Idiot. How else Would You Understand Me?; It’s Scary to Know That People like You Are Allowed to Vote"
+title: "17 Comebacks to Use when Talking to Someone Stupid"
+description: "Don't you hate when you get stuck in a conversation with someone who has no idea what they're talking about? It can be incredibly frustrating."
 url: "https://funny.allwomenstalk.com/comebacks-to-use-when-speaking-to-someone-stupid/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2025-11-12"
 ---
 
-# 17 Comebacks to Use when Talking to Someone Stupid ...
+# 17 Comebacks to Use when Talking to Someone Stupid
 
 Don't you hate when you get stuck in a conversation with someone who has no idea what they're talking about? It can be incredibly frustrating. Instead of going off on them, all you have to do is give them a good one-liner. If you need some help, here a few comebacks to use when speaking to someone stupid:
 
@@ -116,18 +116,18 @@ Now you'll be able to put your friends in their place when they act ignorant. Wh
 
 ## Related Posts
 
-- [cute names to save your boyfriend's number](https://love.allwomenstalk.com/cute-names-to-list-your-boyfriend-as-on-your-phone/)
-- [inoffensive jokes](https://funny.allwomenstalk.com/inoffensive-dad-jokes-you-can-tell-anyone-and-everyone/)
-- [funny words for period](https://funny.allwomenstalk.com/silly-period-puns-to-make-that-time-of-the-month-feel-better/)
-- [when you dont know what to say](https://funny.allwomenstalk.com/funny-lines-for-when-you-cant-think-of-anything-else-to-say/)
-- [idiom let sleeping dogs lie](https://lifestyle.allwomenstalk.com/idioms-you-should-start-using-more-often/)
-- [plain black tattoo](https://funny.allwomenstalk.com/silly-tattoos-you-wont-believe-someone-actually-stuck-with/)
-- [naughty jokes for boyfriend](https://love.allwomenstalk.com/dirty-jokes-you-should-tell-your-crush/)
-- [flintstones pick up lines](https://love.allwomenstalk.com/classic-pick-up-lines-that-never-grow-old/)
-- [like white on rice similar sayings](https://lifestyle.allwomenstalk.com/replacement-phrases-to-omg-that-sound-more-mature/)
 - [words to sound intelligent](https://lifestyle.allwomenstalk.com/avoid-these-words-that-can-make-you-sound-uneducated/)
-- [7 Things You Should Never Say in a Conversation .....](https://allwomenstalk.com/things-you-should-never-say-in-a-conversation/)
-- [15 Stupidest Quotes Celebrities Have Blurted out ....](https://celebs.allwomenstalk.com/stupidest-quotes-celebrities-have-blurted-out/)
+- [plain black tattoo](https://funny.allwomenstalk.com/silly-tattoos-you-wont-believe-someone-actually-stuck-with/)
+- [idiom let sleeping dogs lie](https://lifestyle.allwomenstalk.com/idioms-you-should-start-using-more-often/)
+- [funny words for period](https://funny.allwomenstalk.com/silly-period-puns-to-make-that-time-of-the-month-feel-better/)
+- [cute names to save your boyfriend's number](https://love.allwomenstalk.com/cute-names-to-list-your-boyfriend-as-on-your-phone/)
+- [when you dont know what to say](https://funny.allwomenstalk.com/funny-lines-for-when-you-cant-think-of-anything-else-to-say/)
+- [naughty jokes for boyfriend](https://love.allwomenstalk.com/dirty-jokes-you-should-tell-your-crush/)
+- [like white on rice similar sayings](https://lifestyle.allwomenstalk.com/replacement-phrases-to-omg-that-sound-more-mature/)
+- [inoffensive jokes](https://funny.allwomenstalk.com/inoffensive-dad-jokes-you-can-tell-anyone-and-everyone/)
+- [flintstones pick up lines](https://love.allwomenstalk.com/classic-pick-up-lines-that-never-grow-old/)
+- [7 Things You Should Never Say in a Conversation](https://allwomenstalk.com/things-you-should-never-say-in-a-conversation/)
+- [15 Stupidest Quotes Celebrities Have Blurted out](https://celebs.allwomenstalk.com/stupidest-quotes-celebrities-have-blurted-out/)
 
 ## Site Information
 

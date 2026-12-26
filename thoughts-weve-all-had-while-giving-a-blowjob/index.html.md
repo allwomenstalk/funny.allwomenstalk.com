@@ -1,9 +1,9 @@
 ---
 title: "Thoughts We've All Had While Giving a Blowjob!"
-description: "\" I Wonder How Blow Jobs Came into Existence\"; \"Am I Doing This Right? I Hope He's Enjoying It\"; \"Should I Make Eye Contact?\"; \"and We've Got Moans, People!\""
+description: "Samantha Jones said it best when she said \"You men have no idea what we're dealing with down there."
 url: "https://funny.allwomenstalk.com/thoughts-weve-all-had-while-giving-a-blowjob/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
 # Thoughts We've All Had While Giving a Blowjob!
@@ -114,18 +114,18 @@ Tell me, what do you usually think about when you're going down on someone?
 
 ## Related Posts
 
-- [kandom ka english name](https://love.allwomenstalk.com/how-to-ask-for-a-condom-in-different-languages/)
-- [10 Blowjob Myths Women Need to Stop Believing ...](https://love.allwomenstalk.com/blowjob-myths-women-need-to-stop-believing/)
-- [dem crazy shirts](https://love.allwomenstalk.com/the-o-factor-ways-to-boost-your-orgasm/)
-- [how does it feel to lose virginity](https://love.allwomenstalk.com/what-youll-really-feel-when-you-lose-your-virginity/)
-- [french dirry talk](https://love.allwomenstalk.com/french-phrases-thatll-help-you-have-better-sex/)
 - [tlc hair show](https://health.allwomenstalk.com/how-to-show-your-vagina-some-tlc/)
-- [sexy fact](https://love.allwomenstalk.com/sex-infographics-thatll-teach-you-a-thing-or-two/)
+- [how does it feel to lose virginity](https://love.allwomenstalk.com/what-youll-really-feel-when-you-lose-your-virginity/)
+- [kandom ka english name](https://love.allwomenstalk.com/how-to-ask-for-a-condom-in-different-languages/)
+- [dem crazy shirts](https://love.allwomenstalk.com/the-o-factor-ways-to-boost-your-orgasm/)
+- [french dirry talk](https://love.allwomenstalk.com/french-phrases-thatll-help-you-have-better-sex/)
 - [asking for what you want in bed](https://love.allwomenstalk.com/ask-him-these-questions-to-be-the-best-sex-hes-ever-had/)
 - [how to feel more confident in bed](https://love.allwomenstalk.com/tips-for-feeling-more-confident-during-sex/)
+- [10 Blowjob Myths Women Need to Stop Believing](https://love.allwomenstalk.com/blowjob-myths-women-need-to-stop-believing/)
 - [seductive things](https://love.allwomenstalk.com/sexy-things-to-do-with-your-boyfriend-on-spring-break/)
+- [sexy fact](https://love.allwomenstalk.com/sex-infographics-thatll-teach-you-a-thing-or-two/)
 - [My First Kiss Sucked - I Wish I Read This then!](https://love.allwomenstalk.com/things-you-didnt-know-about-kissing/)
-- [Be on the 'Verge' of Orgasm with the Slightest Tou...](https://allwomenstalk.com/be-on-the-verge-of-orgasm/)
+- [Be on the 'Verge' of Orgasm with the Slightest Touch](https://allwomenstalk.com/be-on-the-verge-of-orgasm/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Funny Excuses We Give for Buying Something Extravagant ..."
-description: "It Was a Bargain!; It's an Investment; I Needed It to Go with My (Insert Item Here); I'll Get so Much Wear out of Them; I Needed to Treat Myself"
+title: "7 Funny Excuses We Give for Buying Something Extravagant"
+description: "There are some funny excuses for buying something extravagant that you may have used in the past."
 url: "https://funny.allwomenstalk.com/funny-excuses-we-give-for-buying-something-extravagant/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-09-19"
 ---
 
-# 7 Funny Excuses We Give for Buying Something Extravagant ...
+# 7 Funny Excuses We Give for Buying Something Extravagant
 
 There are some funny excuses for buying something extravagant that you may have used in the past. We all love to treat ourselves every now and then, and when the sales come to town, it's even more of an excuse to loosen those purse strings and go shopping crazy. I don't know about you, but I love to shop and I do have to hide some of my purchases from my significant other or give him one of the following excuses for buying something which may be a little out of my price range.
 
@@ -43,17 +43,17 @@ These are my favorite excuses. Do you have any others which I can use in the fut
 ## Related Posts
 
 - [dream sports car](https://lifestyle.allwomenstalk.com/jaw-dropping-sports-cars-you-can-dream-about-owning/)
-- [what does vinegar](https://food.allwomenstalk.com/types-of-vinegar-to-choose-from-at-the-store/)
-- [expensive gadgets](https://money.allwomenstalk.com/reasons-you-dont-need-the-most-expensive-gadgets/)
-- [fun thumb drives](https://lifestyle.allwomenstalk.com/fun-flash-drives-youll-love-to-use/)
-- [pet rock box template](https://lifestyle.allwomenstalk.com/original-one-hit-wonder-inventions/)
-- [best things to sell at flea markets](https://lifestyle.allwomenstalk.com/great-things-you-can-buy-at-a-flea-market/)
 - [nostalic toys](https://lifestyle.allwomenstalk.com/nostalgic-toys-from-the-80s-and-90s-you-used-to-love/)
 - [funky business card](https://lifestyle.allwomenstalk.com/insanely-clever-business-cards-youll-want-for-yourself/)
-- [cool things on etsy](https://funny.allwomenstalk.com/strangely-terrifying-and-weird-finds-on-etsy/)
+- [what does vinegar](https://food.allwomenstalk.com/types-of-vinegar-to-choose-from-at-the-store/)
+- [pet rock box template](https://lifestyle.allwomenstalk.com/original-one-hit-wonder-inventions/)
+- [fun thumb drives](https://lifestyle.allwomenstalk.com/fun-flash-drives-youll-love-to-use/)
+- [best things to sell at flea markets](https://lifestyle.allwomenstalk.com/great-things-you-can-buy-at-a-flea-market/)
+- [expensive gadgets](https://money.allwomenstalk.com/reasons-you-dont-need-the-most-expensive-gadgets/)
 - [coolest phone cases ever](https://fashion.allwomenstalk.com/really-cool-phone-cases-that-you-wont-be-able-to-resist/)
-- [7 Surprisingly Useful Tips to Frugal Shopping ...](https://money.allwomenstalk.com/surprisingly-useful-tips-to-frugal-shopping/)
-- [9 Things Worth Spending on ...](https://allwomenstalk.com/10-things-worth-spending-on/)
+- [cool things on etsy](https://funny.allwomenstalk.com/strangely-terrifying-and-weird-finds-on-etsy/)
+- [7 Surprisingly Useful Tips to Frugal Shopping](https://money.allwomenstalk.com/surprisingly-useful-tips-to-frugal-shopping/)
+- [9 Things Worth Spending on](https://allwomenstalk.com/10-things-worth-spending-on/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Silly Latin Insults You Need to Learn ..."
-description: "Utinam Barbari Spatium Proprium Tuum Invadant; Vescere Bracis Meis; Asinus Ad Lyram; Asinus Asinum Fricat; Derideo Te"
+title: "7 Silly Latin Insults You Need to Learn"
+description: "Latin is a language that we shouldn't let fade away completely, even if we only remember a few words here and there."
 url: "https://funny.allwomenstalk.com/silly-latin-insults-you-need-to-learn/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 7 Silly Latin Insults You Need to Learn ...
+# 7 Silly Latin Insults You Need to Learn
 
 Latin is a language that we shouldn't let fade away completely, even if we only remember a few words here and there. In addition to feeling good about yourself for helping resurrect a dead language, you can also feel intelligent about knowing words that your friends won't understand unless you're nice enough to translate for them. Here are some of the silliest Latin insults that will come in handy the next time you need to criticize someone without letting them know it:
 
@@ -42,18 +42,18 @@ When you don't want to be mean, but you just can't help yourself, you can just s
 
 ## Related Posts
 
-- [carcolepsy](https://funny.allwomenstalk.com/these-words-need-to-exist-starting-now/)
 - [words you didn't know existed](https://lifestyle.allwomenstalk.com/words-youve-always-needed-but-never-realized-existed/)
-- [el emoji nervioso](https://lifestyle.allwomenstalk.com/emojis-you-didnt-know-you-were-using-wrong/)
-- [hawaii saying](https://lifestyle.allwomenstalk.com/hawaiian-words-to-learn-besides-aloha/)
 - [comebacks for glasses insults](https://lifestyle.allwomenstalk.com/classy-comebacks-thatll-help-you-stay-sophisticated/)
+- [carcolepsy](https://funny.allwomenstalk.com/these-words-need-to-exist-starting-now/)
 - [backhanded compliment for a girl](https://inspiration.allwomenstalk.com/these-are-the-perfect-comebacks-to-backhanded-compliments/)
 - [self deprecating quotes](https://inspiration.allwomenstalk.com/here-are-most-self-deprecating-phrases-people-say-but-shouldnt-ever/)
 - [cute smooth pick up lines](https://funny.allwomenstalk.com/the-fast-track-to-a-fling-pickup-lines-that-are-perfect-for-the-beach/)
 - [catcall examples](https://funny.allwomenstalk.com/its-time-to-take-a-stand-the-ultimate-list-of-comebacks-to-catcalls/)
+- [el emoji nervioso](https://lifestyle.allwomenstalk.com/emojis-you-didnt-know-you-were-using-wrong/)
 - [feel like royalty](https://lifestyle.allwomenstalk.com/fancy-words-to-use-thatll-make-you-feel-like-royalty/)
-- [7 Ways to Handle an Insult ...](https://lifestyle.allwomenstalk.com/ways-to-handle-an-insult/)
-- [7 Verbal Mistakes You Make ...](https://lifestyle.allwomenstalk.com/verbal-mistakes-you-make/)
+- [hawaii saying](https://lifestyle.allwomenstalk.com/hawaiian-words-to-learn-besides-aloha/)
+- [7 Ways to Handle an Insult](https://lifestyle.allwomenstalk.com/ways-to-handle-an-insult/)
+- [7 Verbal Mistakes You Make](https://lifestyle.allwomenstalk.com/verbal-mistakes-you-make/)
 
 ## Site Information
 

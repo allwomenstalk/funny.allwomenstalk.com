@@ -1,12 +1,12 @@
 ---
-title: "7 Comebacks for when You're Asked if You're on Your Period ..."
-description: "I Won't Be the Only One Bleeding if You Ask Me That Again"
+title: "7 Comebacks for when You're Asked if You're on Your Period"
+description: "You should have a list of comebacks for when you're asked if you're on your period, because people can be cruel."
 url: "https://funny.allwomenstalk.com/comebacks-for-when-youre-asked-if-youre-on-your-period/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2023-11-26"
 ---
 
-# 7 Comebacks for when You're Asked if You're on Your Period ...
+# 7 Comebacks for when You're Asked if You're on Your Period
 
 You should have a list of comebacks for when you're asked if you're on your period, because people can be cruel. If you whine about one little thing or shed a single tear, boys will accuse you of having your period. They think "that time of the month" causes you to turn into some crazy creature that they can look down upon. Of course, that's far from the truth, which is why you should use these comebacks for when you're asked if you're on your period:
 
@@ -44,18 +44,18 @@ Having a period isn't a walk in the park, which is why it shouldn't be made fun 
 
 ## Related Posts
 
-- [holiday pickup line](https://funny.allwomenstalk.com/holiday-themed-pick-up-lines/)
-- [ideas for compliments](https://inspiration.allwomenstalk.com/cute-compliments-to-give-that-arent-about-appearance/)
-- [funny women gif](https://funny.allwomenstalk.com/gifs-to-use-as-pick-up-lines/)
-- [ways to increase your vocabulary](https://lifestyle.allwomenstalk.com/fantastic-ways-to-increase-your-vocabulary/)
-- [funny i love you more](https://funny.allwomenstalk.com/funny-clever-responses-to-i-love-you/)
-- [good excuses for not texting back for days](https://funny.allwomenstalk.com/funny-excuses-for-not-texting-someone-back/)
-- [best response to how are you doing today](https://funny.allwomenstalk.com/humorous-replies-to-how-are-you/)
 - [crazy grandma memes](https://funny.allwomenstalk.com/hilarious-grandmas-has-yours-ever-given-you-advice-as-crazy-as-this/)
-- [new year pickup line](https://funny.allwomenstalk.com/pick-up-lines-to-use-around-new-years/)
+- [best response to how are you doing today](https://funny.allwomenstalk.com/humorous-replies-to-how-are-you/)
+- [good excuses for not texting back for days](https://funny.allwomenstalk.com/funny-excuses-for-not-texting-someone-back/)
+- [funny i love you more](https://funny.allwomenstalk.com/funny-clever-responses-to-i-love-you/)
+- [ideas for compliments](https://inspiration.allwomenstalk.com/cute-compliments-to-give-that-arent-about-appearance/)
+- [ways to increase your vocabulary](https://lifestyle.allwomenstalk.com/fantastic-ways-to-increase-your-vocabulary/)
+- [holiday pickup line](https://funny.allwomenstalk.com/holiday-themed-pick-up-lines/)
+- [funny women gif](https://funny.allwomenstalk.com/gifs-to-use-as-pick-up-lines/)
 - [words that sound smart](https://lifestyle.allwomenstalk.com/words-thatll-make-you-sound-smart-when-you-use-them/)
-- [7 Smart Answers to Silly and Irritating Questions ...](https://love.allwomenstalk.com/smart-answers-to-silly-and-irritating-questions/)
-- [7 Classic White Lies Women Tell ...](https://love.allwomenstalk.com/classic-white-lies-women-tell/)
+- [new year pickup line](https://funny.allwomenstalk.com/pick-up-lines-to-use-around-new-years/)
+- [7 Smart Answers to Silly and Irritating Questions](https://love.allwomenstalk.com/smart-answers-to-silly-and-irritating-questions/)
+- [7 Classic White Lies Women Tell](https://love.allwomenstalk.com/classic-white-lies-women-tell/)
 
 ## Site Information
 

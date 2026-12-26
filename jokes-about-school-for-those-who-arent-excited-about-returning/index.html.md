@@ -1,12 +1,12 @@
 ---
-title: "Soothe Your Back-to-School Woes with These Hilarious Jokes ..."
-description: "Why do Teachers Talk to Themselves?; What Did You Learn in School Today?; Why Does It Take Pirates so Long to Learn the Alphabet?"
+title: "Soothe Your Back-to-School Woes with These Hilarious Jokes"
+description: "It's that time of the year again, whether you like it or not, so you might as well cheer yourself up by reading some jokes about school."
 url: "https://funny.allwomenstalk.com/jokes-about-school-for-those-who-arent-excited-about-returning/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Soothe Your Back\-to\-School Woes with These Hilarious Jokes ...
+# Soothe Your Back\-to\-School Woes with These Hilarious Jokes
 
 It's that time of the year again, whether you like it or not, so you might as well cheer yourself up by reading some jokes about school. Even though you'll be stuck in the same building for months, it'll be over before you know it. Don't stress yourself out too much by worrying about what will happen. When you're sitting in class, miserable, you can at least remember these jokes about school and smile.
 
@@ -50,18 +50,18 @@ If you're stressed about going back to school, remember that everyone is in the 
 
 ## Related Posts
 
+- [what to do if you didn't do your homework](https://funny.allwomenstalk.com/excuses-for-when-you-forget-your-homework/)
 - [scandalous meaning](https://love.allwomenstalk.com/complimentary-words-to-call-your-mate-instead-of-hot/)
 - [importance of grammar quotes](https://funny.allwomenstalk.com/hysterical-quotes-for-grammar-nazis/)
-- [tsunaina plastic surgery](https://lifestyle.allwomenstalk.com/phrases-you-can-use-to-earn-trust/)
-- [negative words to remove from your vocabulary](https://inspiration.allwomenstalk.com/negative-words-to-remove-from-your-vocabulary-to-be-happier/)
-- [color roses and their meaning](https://gardening.allwomenstalk.com/rose-colors-and-their-meanings-the-language-of-flowers/)
-- [what to do if you didn't do your homework](https://funny.allwomenstalk.com/excuses-for-when-you-forget-your-homework/)
-- [inappropriate spelling](https://funny.allwomenstalk.com/try-not-to-laugh-at-these-childrens-inappropriate-spelling-errors/)
 - [phrases people get wrong](https://funny.allwomenstalk.com/phrases-people-need-to-stop-using-incorrectly/)
-- [only just saw this](https://funny.allwomenstalk.com/different-text-messages-and-what-they-really-mean/)
+- [color roses and their meaning](https://gardening.allwomenstalk.com/rose-colors-and-their-meanings-the-language-of-flowers/)
 - [harry pick up lines](https://funny.allwomenstalk.com/harry-potter-pick-up-lines-thatll-work-on-any-potterhead/)
-- [Easy Stress-Busting Tips to Set You Free ...](https://allwomenstalk.com/easy-stress-busting-tips-to-set-you-free/)
-- [8 Instant Pick Me-ups That Will Put a Smile on You...](https://allwomenstalk.com/8-instant-pick-me-ups-that-will-put-a-smile-on-your-face/)
+- [inappropriate spelling](https://funny.allwomenstalk.com/try-not-to-laugh-at-these-childrens-inappropriate-spelling-errors/)
+- [only just saw this](https://funny.allwomenstalk.com/different-text-messages-and-what-they-really-mean/)
+- [negative words to remove from your vocabulary](https://inspiration.allwomenstalk.com/negative-words-to-remove-from-your-vocabulary-to-be-happier/)
+- [tsunaina plastic surgery](https://lifestyle.allwomenstalk.com/phrases-you-can-use-to-earn-trust/)
+- [Easy Stress-Busting Tips to Set You Free](https://allwomenstalk.com/easy-stress-busting-tips-to-set-you-free/)
+- [8 Instant Pick Me-ups That Will Put a Smile on Your Face](https://allwomenstalk.com/8-instant-pick-me-ups-that-will-put-a-smile-on-your-face/)
 
 ## Site Information
 

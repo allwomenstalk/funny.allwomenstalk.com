@@ -1,12 +1,12 @@
 ---
-title: "7 Silly Songs about Not Wanting to Grow up ..."
-description: "Grow up by Simple Plan; What's My Age Again by Blink 182; Seventeen Forever by Metro Station; Parents Just Don't Understand by Will Smith"
+title: "7 Silly Songs about Not Wanting to Grow up"
+description: "If you're dreading the day when you have to do taxes and get a 'real' job, you'll enjoy listening to songs about not wanting to grow up."
 url: "https://funny.allwomenstalk.com/silly-songs-about-not-wanting-to-grow-up/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Silly Songs about Not Wanting to Grow up ...
+# 7 Silly Songs about Not Wanting to Grow up
 
 If you're dreading the day when you have to do taxes and get a 'real' job, you'll enjoy listening to songs about not wanting to grow up. I mean, who wants to be a responsible adult when you could stay at home all day, munch on snacks, and watch Netflix instead? Even though we spend our childhoods wishing we were older, we'll miss our youth once it's gone. Here are some great songs about not wanting to grow up that you should be able to relate to:
 
@@ -43,17 +43,17 @@ You can't stop yourself from aging, so there's no need to worry about losing you
 ## Related Posts
 
 - [indie arie boyfriend](https://music.allwomenstalk.com/empowering-songs-from-india-arie/)
-- [would that i song](https://music.allwomenstalk.com/awesome-songs-thatll-turn-you-into-a-hozier-fan/)
-- [who dances with ed sheeran in thinking out loud](https://music.allwomenstalk.com/most-amazing-music-videos-so-far-this-year/)
 - [the phoenix fob lyrics](https://music.allwomenstalk.com/fall-out-boy-lyrics-thatll-never-get-old/)
 - [no change of heart a change in me](https://music.allwomenstalk.com/broadway-songs-that-are-relatable/)
-- [singing impressionist](https://music.allwomenstalk.com/wow-vocal-impressionist-sings-popular-song-in-celeb-voices/)
-- [tpain without autotune](https://music.allwomenstalk.com/whoa-t-pain-singing-without-auto-tune-will-blow-your-mind/)
 - [yiruma family](https://music.allwomenstalk.com/piano-ballads-from-yiruma-thatll-put-your-mind-at-ease/)
 - [songs about positive body image](https://music.allwomenstalk.com/body-positive-songs-that-will-make-you-feel-gorgeous/)
 - [defcool](https://music.allwomenstalk.com/ok-go-will-not-let-you-down-with-their-new-music-video/)
-- [7 Funny Jokes ...](https://allwomenstalk.com/7-funny-jokes/)
-- [7 Funny Jokes for Kids ...](https://allwomenstalk.com/7-funny-jokes-for-kids/)
+- [tpain without autotune](https://music.allwomenstalk.com/whoa-t-pain-singing-without-auto-tune-will-blow-your-mind/)
+- [singing impressionist](https://music.allwomenstalk.com/wow-vocal-impressionist-sings-popular-song-in-celeb-voices/)
+- [would that i song](https://music.allwomenstalk.com/awesome-songs-thatll-turn-you-into-a-hozier-fan/)
+- [who dances with ed sheeran in thinking out loud](https://music.allwomenstalk.com/most-amazing-music-videos-so-far-this-year/)
+- [7 Funny Jokes](https://allwomenstalk.com/7-funny-jokes/)
+- [7 Funny Jokes for Kids](https://allwomenstalk.com/7-funny-jokes-for-kids/)
 
 ## Site Information
 

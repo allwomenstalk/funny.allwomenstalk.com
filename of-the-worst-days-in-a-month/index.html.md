@@ -1,12 +1,12 @@
 ---
-title: "7 of the Worst Days in a Month ..."
-description: "The First Day of Your Period; Bills Due; Corporate Visit; The Night before a Final Assignment; Presentations"
+title: "7 of the Worst Days in a Month"
+description: "No matter how good your week is going, sometimes the worst days can just completely trump the good days."
 url: "https://funny.allwomenstalk.com/of-the-worst-days-in-a-month/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 of the Worst Days in a Month ...
+# 7 of the Worst Days in a Month
 
 No matter how good your week is going, sometimes the worst days can just completely trump the good days. Although those days aren’t really that bad, it’s in our nature to be completely overdramatic about it. Even though they really aren’t as bad as we say they are, here are a few of the worst days in a month.
 
@@ -43,17 +43,17 @@ The worst days of the month can suck, but they’re only as bad as you make them
 ## Related Posts
 
 - [jimmy fallon and benedict cumberbatch](https://funny.allwomenstalk.com/funny-videos-of-benedict-cumberbatch/)
+- [loreal color riche le stylo smoky with a twist](https://lifestyle.allwomenstalk.com/unexpected-stories-behind-famous-logos/)
 - [carnival ride names](https://lifestyle.allwomenstalk.com/classic-carnival-rides-we-cant-get-enough-of/)
 - [funny problems to have](https://funny.allwomenstalk.com/most-hilarious-first-world-problems/)
-- [loreal color riche le stylo smoky with a twist](https://lifestyle.allwomenstalk.com/unexpected-stories-behind-famous-logos/)
-- [kellyandryan com recipes](https://movies.allwomenstalk.com/classic-tv-couples-from-the-office/)
 - [disney movie conspiracy theory](https://movies.allwomenstalk.com/craziest-disney-conspiracy-theories/)
+- [kellyandryan com recipes](https://movies.allwomenstalk.com/classic-tv-couples-from-the-office/)
 - [bizarre state laws](https://lifestyle.allwomenstalk.com/bizarre-state-laws-that-are-still-on-the-books/)
-- [ghosts videos](https://movies.allwomenstalk.com/ghost-videos-on-youtube-that-cant-be-explained/)
 - [shows we watched as a kid](https://movies.allwomenstalk.com/childhood-tv-shows-that-will-make-you-reminisce/)
 - [craziest sport](https://fitness.allwomenstalk.com/craziest-sports-that-really-exist/)
-- [7 Times I Feel I'm a Bad Parent ...](https://parenting.allwomenstalk.com/7-times-i-feel-im-a-bad-parent/)
-- [7 Horrible Diseases ...](https://health.allwomenstalk.com/7-horrible-diseases/)
+- [ghosts videos](https://movies.allwomenstalk.com/ghost-videos-on-youtube-that-cant-be-explained/)
+- [7 Times I Feel I'm a Bad Parent](https://parenting.allwomenstalk.com/7-times-i-feel-im-a-bad-parent/)
+- [7 Horrible Diseases](https://health.allwomenstalk.com/7-horrible-diseases/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "17 Mixed up Feelings We All Experience when Job Hunting ..."
-description: "You Start out so Determined; You're an Eager Little Shark; You Feel Tremendous Confidence in Yourself; You're Excited about All the Possibilities"
+title: "17 Mixed up Feelings We All Experience when Job Hunting"
+description: "Job hunting is brutal. It is just brutal."
 url: "https://funny.allwomenstalk.com/feelings-youll-have-when-on-a-job-hunt/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# 17 Mixed up Feelings We All Experience when Job Hunting ...
+# 17 Mixed up Feelings We All Experience when Job Hunting
 
 Job hunting is brutal. It is just brutal. It's worse depending on your field, of course, but there are universal horrors experienced by everyone who has ever gone on a mad, frantic hunt for a new job – or even a slower, more leisurely paced one. Haha, joke, is there such a thing? BUT SERIOUSLY, FOLKS. Allow me to bond with you, and vent about all the feels we experienced when we're trying to find a new place to work ASAP.
 
@@ -114,18 +114,18 @@ We are not unemployable, damn it! There's always tomorrow. Oh, god … there's a
 
 ## Related Posts
 
-- [10 Interview Techniques Ambitious Girls Can Use to...](https://money.allwomenstalk.com/interview-techniques-ambitious-girls-can-use-to-land-their-dream-job/)
-- [loreal paris color stylo infinite sky](https://lifestyle.allwomenstalk.com/hard-truths-that-hit-you-when-youre-unemployed/)
-- [7 Things to Prevent Office Bod for Those Who Are W...](https://weightloss.allwomenstalk.com/things-to-prevent-office-bod-for-those-who-are-working-at-a-desk/)
-- [Anyone Looking for a Job Will Laugh at These 7 Twe...](https://money.allwomenstalk.com/anyone-looking-for-a-job-will-laugh-at-these-tweets/)
-- [8 Tips for Job Hunters and Interviews ...](https://money.allwomenstalk.com/tips-for-job-hunters-and-interviews/)
-- [All the Things to Know 🤔 before You Take Your Fir...](https://money.allwomenstalk.com/what-you-should-know-before-your-start-your-first-job/)
+- [Anyone Looking for a Job Will Laugh at These 7 Tweets](https://money.allwomenstalk.com/anyone-looking-for-a-job-will-laugh-at-these-tweets/)
 - [onelife fitness front desk salary](https://fitness.allwomenstalk.com/how-to-redefine-your-desk-job-to-keep-active/)
-- [Search Techniques for Anyone on the Job Hunt ...](https://money.allwomenstalk.com/search-techniques-everyone-whos-looking-for-a-job-should-try/)
-- [LinkedIn Tips All New Grads Need to Remember for P...](https://money.allwomenstalk.com/this-is-how-new-grads-can-make-the-most-of-linkedin/)
-- [You Need to Stop These Behaviors to Be a Better Em...](https://money.allwomenstalk.com/stop-doing-these-things-at-work-if-you-want-to-be-a-better-employee/)
-- [10 Tips on Finding a Job ...](https://allwomenstalk.com/10-tips-on-finding-a-job/)
-- [7 Lessons to Learn from Losing Your Job ...](https://allwomenstalk.com/7-lessons-to-learn-from-losing-your-job/)
+- [You Need to Stop These Behaviors to Be a Better Employee](https://money.allwomenstalk.com/stop-doing-these-things-at-work-if-you-want-to-be-a-better-employee/)
+- [8 Tips for Job Hunters and Interviews](https://money.allwomenstalk.com/tips-for-job-hunters-and-interviews/)
+- [All the Things to Know 🤔 before You Take Your First Job](https://money.allwomenstalk.com/what-you-should-know-before-your-start-your-first-job/)
+- [Search Techniques for Anyone on the Job Hunt](https://money.allwomenstalk.com/search-techniques-everyone-whos-looking-for-a-job-should-try/)
+- [10 Interview Techniques Ambitious Girls Can Use to Land Their Dream Job](https://money.allwomenstalk.com/interview-techniques-ambitious-girls-can-use-to-land-their-dream-job/)
+- [loreal paris color stylo infinite sky](https://lifestyle.allwomenstalk.com/hard-truths-that-hit-you-when-youre-unemployed/)
+- [LinkedIn Tips All New Grads Need to Remember for Prime Job Opportunities](https://money.allwomenstalk.com/this-is-how-new-grads-can-make-the-most-of-linkedin/)
+- [7 Things to Prevent Office Bod for Those Who Are Working at a Desk](https://weightloss.allwomenstalk.com/things-to-prevent-office-bod-for-those-who-are-working-at-a-desk/)
+- [10 Tips on Finding a Job](https://allwomenstalk.com/10-tips-on-finding-a-job/)
+- [7 Lessons to Learn from Losing Your Job](https://allwomenstalk.com/7-lessons-to-learn-from-losing-your-job/)
 
 ## Site Information
 

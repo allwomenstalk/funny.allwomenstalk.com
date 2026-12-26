@@ -1,12 +1,12 @@
 ---
-title: "Have a Laugh when You Feel Too Lazy to Exercise ..."
-description: "I Really Don't Think I Need Buns of Steel. I'd Be Happy with Buns of Cinnamon; I Named My Dog \"5 Miles\" so I Can Say I Walked 5 Miles Every Day"
+title: "Have a Laugh when You Feel Too Lazy to Exercise"
+description: "If you're too tired to step off the couch and onto a treadmill, there are jokes about exercising that you'll enjoy."
 url: "https://funny.allwomenstalk.com/jokes-that-poke-fun-at-exercising-for-when-youre-feeling-lazy/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# Have a Laugh when You Feel Too Lazy to Exercise ...
+# Have a Laugh when You Feel Too Lazy to Exercise
 
 If you're too tired to step off the couch and onto a treadmill, there are jokes about exercising that you'll enjoy. Even though you know it's important to work out, it's incredibly hard to bring yourself to do it. It'll make you sweat, and pant, and just hate your life--who wants that? Well, if you're not the most enthusiastic athlete around, here are some jokes about exercising to make you laugh:
 
@@ -44,18 +44,18 @@ As much as you might hate exercising, you have to do it. Your body deserves to b
 
 ## Related Posts
 
-- [how to get rid of muffin top in a week](https://fitness.allwomenstalk.com/exercises-to-banish-that-muffin-top/)
-- [rewards to give yourself](https://fitness.allwomenstalk.com/excellent-exercise-rewards-to-keep-you-motivated/)
-- [oblique exercises love handles](https://fitness.allwomenstalk.com/exercises-to-lose-those-love-handles/)
-- [best drugstore pre workout](https://fitness.allwomenstalk.com/great-ways-to-relax-before-working-out/)
-- [how to get rid of bingo wings](https://fitness.allwomenstalk.com/the-best-exercises-to-tone-your-arms-to-prevent-bingo-wings/)
-- [active activities for couples](https://love.allwomenstalk.com/active-date-ideas-thatll-help-you-both-get-fit-while-having-fun/)
-- [can you lose weight jumping on a trampoline](https://fitness.allwomenstalk.com/super-easy-trampoline-exercises-to-boost-weight-loss/)
-- [does jump rope build calves](https://fitness.allwomenstalk.com/awesome-exercises-for-curvaceous-calves/)
 - [yoga sore legs](https://fitness.allwomenstalk.com/soothe-your-sore-muscles-with-these-yoga-inspired-stretches/)
+- [rewards to give yourself](https://fitness.allwomenstalk.com/excellent-exercise-rewards-to-keep-you-motivated/)
+- [can you lose weight jumping on a trampoline](https://fitness.allwomenstalk.com/super-easy-trampoline-exercises-to-boost-weight-loss/)
+- [active activities for couples](https://love.allwomenstalk.com/active-date-ideas-thatll-help-you-both-get-fit-while-having-fun/)
+- [best drugstore pre workout](https://fitness.allwomenstalk.com/great-ways-to-relax-before-working-out/)
+- [how to get rid of muffin top in a week](https://fitness.allwomenstalk.com/exercises-to-banish-that-muffin-top/)
+- [does jump rope build calves](https://fitness.allwomenstalk.com/awesome-exercises-for-curvaceous-calves/)
+- [how to get rid of bingo wings](https://fitness.allwomenstalk.com/the-best-exercises-to-tone-your-arms-to-prevent-bingo-wings/)
+- [oblique exercises love handles](https://fitness.allwomenstalk.com/exercises-to-lose-those-love-handles/)
 - [20 lb kettlebell workout](https://fitness.allwomenstalk.com/the-best-exercises-using-kettle-bells/)
-- [Exercise to Feel Great when Naked ...](https://allwomenstalk.com/exercise-to-feel-great-when-naked/)
-- [Exercise Today! Even if You Don't Want to ...](https://fitness.allwomenstalk.com/reasons-to-exercise-today-even-if-you-dont-want-to/)
+- [Exercise to Feel Great when Naked](https://allwomenstalk.com/exercise-to-feel-great-when-naked/)
+- [Exercise Today! Even if You Don't Want to](https://fitness.allwomenstalk.com/reasons-to-exercise-today-even-if-you-dont-want-to/)
 
 ## Site Information
 

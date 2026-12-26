@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Things to Say on Your First Day at Work ..."
-description: "\"so, Who do I Have to Sleep with around Here to Get a Promotion?\"; \"Who Wants to See My Breasts First?!\""
+title: "7 Worst Things to Say on Your First Day at Work"
+description: "So, you've just landed that dream job and you're über excited to get started, but before you begin it may be wise to take heed of some of the worst…"
 url: "https://funny.allwomenstalk.com/worst-things-to-say-on-your-first-day-at-work/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2014-05-15"
 ---
 
-# 7 Worst Things to Say on Your First Day at Work ...
+# 7 Worst Things to Say on Your First Day at Work
 
 So, you've just landed that dream job and you're über excited to get started, but before you begin it may be wise to take heed of some of the worst things to say on your first day at work. The work place is an interesting setting where you're thrown together with different personalities. It's usually protocol to be on your best behaviour on your first day, to make it clear to the powers that be that they have made the best decision in hiring you. The worst things to say on your first day at work should therefore be reserved for at least a week or so later.
 
@@ -42,18 +42,18 @@ These are just a few things you shouldn't say on your very first day at work. Ma
 
 ## Related Posts
 
+- [how much alone time do introverts need](https://inspiration.allwomenstalk.com/things-you-should-never-say-to-introverts/)
+- [three ways how travellers should be considerate towards travellers when using public transport](https://travel.allwomenstalk.com/things-you-should-never-do-on-public-transport/)
+- [7 Hilariously Terrible Online Dating Photos Men Should Avoid](https://funny.allwomenstalk.com/hilariously-terrible-online-dating-photos-men-should-avoid/)
+- [little girls taboo](https://parenting.allwomenstalk.com/toys-you-should-not-buy-for-your-little-girl/)
+- [why do i sneeze when cooking](https://food.allwomenstalk.com/things-you-should-not-do-while-cooking/)
+- [how to ruin a date in the first minute](https://funny.allwomenstalk.com/things-that-ruin-a-date-instantly/)
 - [how to lose weight as a stay at home mom](https://parenting.allwomenstalk.com/worst-things-to-say-to-a-stay-at-home-mom/)
 - [should you brag in your college essay](https://teen.allwomenstalk.com/things-to-avoid-when-writing-a-college-essay/)
-- [why do i sneeze when cooking](https://food.allwomenstalk.com/things-you-should-not-do-while-cooking/)
 - [what to say to a gurl](https://lifestyle.allwomenstalk.com/worst-things-a-girl-can-say-according-to-guys/)
 - [lovepanky first date](https://love.allwomenstalk.com/annoying-girlfriend-habits-that-guys-dont-like/)
-- [how much alone time do introverts need](https://inspiration.allwomenstalk.com/things-you-should-never-say-to-introverts/)
-- [three ways how travellers should be considerate to...](https://travel.allwomenstalk.com/things-you-should-never-do-on-public-transport/)
-- [7 Hilariously Terrible Online Dating Photos Men Sh...](https://funny.allwomenstalk.com/hilariously-terrible-online-dating-photos-men-should-avoid/)
-- [how to ruin a date in the first minute](https://funny.allwomenstalk.com/things-that-ruin-a-date-instantly/)
-- [little girls taboo](https://parenting.allwomenstalk.com/toys-you-should-not-buy-for-your-little-girl/)
-- [7 Worst Interview Mistakes ...](https://lifestyle.allwomenstalk.com/worst-interview-mistakes/)
-- [7 Things Not to Say to Strangers ...](https://allwomenstalk.com/7-things-not-to-say-to-strangers/)
+- [7 Worst Interview Mistakes](https://lifestyle.allwomenstalk.com/worst-interview-mistakes/)
+- [7 Things Not to Say to Strangers](https://allwomenstalk.com/7-things-not-to-say-to-strangers/)
 
 ## Site Information
 

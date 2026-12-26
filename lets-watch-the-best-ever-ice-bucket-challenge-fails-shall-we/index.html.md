@@ -1,12 +1,12 @@
 ---
-title: "Let's Watch the Best-ever Ice Bucket Challenge Fails, Shall We? ..."
-description: "This summer's ice bucket challenge has been brilliant - awareness of ALS has skyrocketed, and it's raised millions for research for a cure. And who knew there…"
+title: "Let's Watch the Best-ever Ice Bucket Challenge Fails, Shall We?"
+description: "This summer's ice bucket challenge has been brilliant - awareness of ALS has skyrocketed, and it's raised millions for research for a cure."
 url: "https://funny.allwomenstalk.com/lets-watch-the-best-ever-ice-bucket-challenge-fails-shall-we/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-10-23"
 ---
 
-# Let's Watch the Best\-ever Ice Bucket Challenge Fails, Shall We? ...
+# Let's Watch the Best\-ever Ice Bucket Challenge Fails, Shall We?
 
 This summer's ice bucket challenge has been brilliant - awareness of ALS has skyrocketed, and it's raised millions for research for a cure. And who knew there were so many creative ways to do what seems like a straightforward challenge?
 
@@ -16,18 +16,18 @@ I lost count how many times the person who was supposed to be dumping the water 
 
 ## Related Posts
 
-- [mythical creature paintings](https://inspiration.allwomenstalk.com/impressive-paintings-featuring-mythological-creatures/)
-- [best songs about siblings](https://music.allwomenstalk.com/successful-bands-with-siblings/)
-- [rast game of thrones](https://movies.allwomenstalk.com/seemingly-important-game-of-thrones-characters-george-r-r-martin-has-killed/)
-- [unusual saint names](https://lifestyle.allwomenstalk.com/unusual-patron-saints-you-might-not-have-heard-of/)
-- [can cancelled shows come back](https://movies.allwomenstalk.com/tv-shows-that-came-back-on-after-being-cancelled/)
-- [it looks realistic](https://lifestyle.allwomenstalk.com/works-of-art-that-look-real/)
-- [no no no gif](https://funny.allwomenstalk.com/baby-videos-that-will-have-you-in-stitches/)
 - [youtubers like bethany mota](https://movies.allwomenstalk.com/relatable-youtubers-you-must-add-to-your-subscription-box/)
+- [can cancelled shows come back](https://movies.allwomenstalk.com/tv-shows-that-came-back-on-after-being-cancelled/)
+- [rast game of thrones](https://movies.allwomenstalk.com/seemingly-important-game-of-thrones-characters-george-r-r-martin-has-killed/)
+- [best songs about siblings](https://music.allwomenstalk.com/successful-bands-with-siblings/)
+- [it looks realistic](https://lifestyle.allwomenstalk.com/works-of-art-that-look-real/)
 - [funny parking quotes](https://funny.allwomenstalk.com/epic-parking-fails/)
+- [mythical creature paintings](https://inspiration.allwomenstalk.com/impressive-paintings-featuring-mythological-creatures/)
+- [no no no gif](https://funny.allwomenstalk.com/baby-videos-that-will-have-you-in-stitches/)
+- [unusual saint names](https://lifestyle.allwomenstalk.com/unusual-patron-saints-you-might-not-have-heard-of/)
 - [inside out teaser trailer](https://movies.allwomenstalk.com/finally-teaser-trailer-for-disney-pixars-inside-out/)
-- [7 Funny Proposals-Went-Wrong Videos ...](https://wedding.allwomenstalk.com/funny-proposals-went-wrong-videos/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [7 Funny Proposals-Went-Wrong Videos](https://wedding.allwomenstalk.com/funny-proposals-went-wrong-videos/)
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
 
 ## Site Information
 

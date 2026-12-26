@@ -1,12 +1,12 @@
 ---
-title: "The 11 Funniest Commercials from Superbowl 50 ..."
-description: "Toyota Prius \"Longest Chase\"; Toyota Prius \"Hunters\"; T-Mobile \"Drop the Balls\"; Heinz \"Wiener Stampede\"; Doritos \"Ultrasound\""
+title: "The 11 Funniest Commercials from Superbowl 50"
+description: "You don't have to be a football fan to love the Superbowl: there's the half-time shows, the silly commentary, and of course, the commercials!"
 url: "https://funny.allwomenstalk.com/the-funniest-commercials-from-superbowl-50/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# The 11 Funniest Commercials from Superbowl 50 ...
+# The 11 Funniest Commercials from Superbowl 50
 
 You don't have to be a football fan to love the Superbowl: there's the half-time shows, the silly commentary, and of course, the commercials! Superbowl 50 had some weird ones, for sure (puppy-monkey-baby was just wrong), but there were some funny ones, too. Here's a rundown of the funniest (and best) commercials from Superbowl 50.
 
@@ -59,17 +59,17 @@ Which ad from Superbowl 50 did you like best?
 ## Related Posts
 
 - [true crime docs](https://movies.allwomenstalk.com/true-crime-shock-docs-that-will-keep-you-up-at-night/)
-- [mark zuckerberg chinese](https://lifestyle.allwomenstalk.com/watch-mark-zuckerbergs-chinese-new-year-greeting-in-mandarin/)
 - [cards against humanity funny](https://funny.allwomenstalk.com/the-funniest-cards-against-humanity-photos/)
+- [blackout arm tattoo meaning](https://funny.allwomenstalk.com/unfortunate-souls-who-really-really-regret-their-tattoos/)
+- [antm best makeovers](https://movies.allwomenstalk.com/antms-most-unforgettable-makeovers-meltdowns-and-melodramas/)
+- [mark zuckerberg chinese](https://lifestyle.allwomenstalk.com/watch-mark-zuckerbergs-chinese-new-year-greeting-in-mandarin/)
+- [famous kisses](https://love.allwomenstalk.com/historys-most-memorable-kisses/)
+- [stomach kisses](https://funny.allwomenstalk.com/yuk-stomach-churning-kisses-we-cant-stand/)
+- [tattoo skin stories](https://beauty.allwomenstalk.com/a-short-story-for-anyone-who-wants-a-tattoo/)
 - [most addictive podcasts](https://lifestyle.allwomenstalk.com/extremely-addictive-podcasts-you-should-play-today/)
 - [downton abbey hair styles](https://movies.allwomenstalk.com/shows-that-downton-abbey-fans-will-flip-over/)
-- [famous kisses](https://love.allwomenstalk.com/historys-most-memorable-kisses/)
-- [tattoo skin stories](https://beauty.allwomenstalk.com/a-short-story-for-anyone-who-wants-a-tattoo/)
-- [blackout arm tattoo meaning](https://funny.allwomenstalk.com/unfortunate-souls-who-really-really-regret-their-tattoos/)
-- [stomach kisses](https://funny.allwomenstalk.com/yuk-stomach-churning-kisses-we-cant-stand/)
-- [antm best makeovers](https://movies.allwomenstalk.com/antms-most-unforgettable-makeovers-meltdowns-and-melodramas/)
-- [11 Hilarious Harry Potter Parody Videos ...](https://movies.allwomenstalk.com/hilarious-harry-potter-parody-videos/)
-- [10 Funniest Songs Ever ...](https://allwomenstalk.com/10-funniest-songs-ever/)
+- [11 Hilarious Harry Potter Parody Videos](https://movies.allwomenstalk.com/hilarious-harry-potter-parody-videos/)
+- [10 Funniest Songs Ever](https://allwomenstalk.com/10-funniest-songs-ever/)
 
 ## Site Information
 

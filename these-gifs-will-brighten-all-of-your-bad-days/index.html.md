@@ -1,12 +1,12 @@
 ---
-title: "These 21 GIFs Will Brighten All of Your Bad Days ..."
-description: "Get Excited...; Tell Your Bad Day to Suck It; Break out Your Best Moves; Call Your Gram-Gram; Refuse to Mourn That Winged Liner"
+title: "These 21 GIFs Will Brighten All of Your Bad Days"
+description: "It's bound to happen sooner or later (and probably will happen on a Monday): a bad day."
 url: "https://funny.allwomenstalk.com/these-gifs-will-brighten-all-of-your-bad-days/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-12-19"
 ---
 
-# These 21 GIFs Will Brighten All of Your Bad Days ...
+# These 21 GIFs Will Brighten All of Your Bad Days
 
 It's bound to happen sooner or later (and probably will happen on a Monday): a bad day. A day when your hair won't do what you want, your winged liner refuses to flick properly, and you snag your favorite leggings. But rather than retreat to your sofa and watch Netflix all day, whilst pouting, have a peek at these GIFs and get back at it.
 
@@ -142,15 +142,15 @@ And she's never, ever wrong.
 - [ariana grande hiccups](https://celebs.allwomenstalk.com/check-out-the-sexiest-instagrammers-of/)
 - [redo bedroom ideas](https://diy.allwomenstalk.com/instagram-accounts-thatll-make-you-want-to-redo-your-bedroom/)
 - [riche le stylo smoky eye bronzed taupe](https://diy.allwomenstalk.com/use-these-photoshop-hacks-to-fix-all-your-pictures/)
-- [is iceland real](https://travel.allwomenstalk.com/you-wont-believe-these-breathtaking-photos-of-iceland-are-real/)
-- [insta lovers](https://food.allwomenstalk.com/sushi-lovers-should-follow-these-instagram-accounts/)
-- [le smoky avant azure](https://beauty.allwomenstalk.com/photos-youll-understand-if-youre-a-little-obsessed-with-your-eyebrows/)
-- [taylor swift instagram captions](https://music.allwomenstalk.com/lyrics-you-should-use-as-instagram-captions/)
 - [selfie duckface](https://lifestyle.allwomenstalk.com/the-new-selfie-pose-thats-replacing-duck-face/)
+- [is iceland real](https://travel.allwomenstalk.com/you-wont-believe-these-breathtaking-photos-of-iceland-are-real/)
 - [engagement announcement post](https://wedding.allwomenstalk.com/how-to-nail-your-engagement-announcement-on-instagram/)
+- [taylor swift instagram captions](https://music.allwomenstalk.com/lyrics-you-should-use-as-instagram-captions/)
 - [brock elbank freckles](https://skincare.allwomenstalk.com/these-photos-will-make-you-look-your-freckles/)
-- [21 One Liner Jokes to Make You Giggle ...](https://health.allwomenstalk.com/one-liner-jokes-to-make-you-giggle/)
-- [21 Inspirational Celebrity Quotes That Will Change...](https://inspiration.allwomenstalk.com/inspirational-celebrity-quotes/)
+- [le smoky avant azure](https://beauty.allwomenstalk.com/photos-youll-understand-if-youre-a-little-obsessed-with-your-eyebrows/)
+- [insta lovers](https://food.allwomenstalk.com/sushi-lovers-should-follow-these-instagram-accounts/)
+- [21 One Liner Jokes to Make You Giggle](https://health.allwomenstalk.com/one-liner-jokes-to-make-you-giggle/)
+- [21 Inspirational Celebrity Quotes That Will Change Your Life](https://inspiration.allwomenstalk.com/inspirational-celebrity-quotes/)
 
 ## Site Information
 

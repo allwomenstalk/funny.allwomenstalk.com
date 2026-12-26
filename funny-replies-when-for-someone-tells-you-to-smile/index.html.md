@@ -1,12 +1,12 @@
 ---
-title: "17 Funny Replies when Someone Tells You to Smile ..."
-description: "I Will, as Soon as You Leave; It Takes More Energy to Frown than It Does to Smile, so I’m Exercising"
+title: "17 Funny Replies when Someone Tells You to Smile"
+description: "Sometimes, men will tell you to smile, just because it would make you look prettier."
 url: "https://funny.allwomenstalk.com/funny-replies-when-for-someone-tells-you-to-smile/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2025-11-04"
 ---
 
-# 17 Funny Replies when Someone Tells You to Smile ...
+# 17 Funny Replies when Someone Tells You to Smile
 
 Sometimes, men will tell you to smile, just because it would make you look prettier. At other times, they'll tell you to smile, because you look miserable, even though you're just walking around like usual. While they might have good intentions, their request can be pretty irritating. That's why you should use these replies the next time someone orders you to smile:
 
@@ -116,18 +116,18 @@ Not all men tell you to smile in order to be rude. Sometimes, it's a friendly re
 
 ## Related Posts
 
-- [funny words for period](https://funny.allwomenstalk.com/silly-period-puns-to-make-that-time-of-the-month-feel-better/)
-- [idiom let sleeping dogs lie](https://lifestyle.allwomenstalk.com/idioms-you-should-start-using-more-often/)
-- [plain black tattoo](https://funny.allwomenstalk.com/silly-tattoos-you-wont-believe-someone-actually-stuck-with/)
-- [naughty jokes for boyfriend](https://love.allwomenstalk.com/dirty-jokes-you-should-tell-your-crush/)
-- [words to sound intelligent](https://lifestyle.allwomenstalk.com/avoid-these-words-that-can-make-you-sound-uneducated/)
-- [cute names to save your boyfriend's number](https://love.allwomenstalk.com/cute-names-to-list-your-boyfriend-as-on-your-phone/)
-- [funny comebacks and insults](https://funny.allwomenstalk.com/comebacks-to-use-when-speaking-to-someone-stupid/)
-- [when you dont know what to say](https://funny.allwomenstalk.com/funny-lines-for-when-you-cant-think-of-anything-else-to-say/)
 - [funny ways to leave a group chat](https://funny.allwomenstalk.com/silly-lines-you-can-use-to-end-a-conversation/)
+- [funny comebacks and insults](https://funny.allwomenstalk.com/comebacks-to-use-when-speaking-to-someone-stupid/)
+- [words to sound intelligent](https://lifestyle.allwomenstalk.com/avoid-these-words-that-can-make-you-sound-uneducated/)
+- [plain black tattoo](https://funny.allwomenstalk.com/silly-tattoos-you-wont-believe-someone-actually-stuck-with/)
+- [idiom let sleeping dogs lie](https://lifestyle.allwomenstalk.com/idioms-you-should-start-using-more-often/)
+- [funny words for period](https://funny.allwomenstalk.com/silly-period-puns-to-make-that-time-of-the-month-feel-better/)
+- [cute names to save your boyfriend's number](https://love.allwomenstalk.com/cute-names-to-list-your-boyfriend-as-on-your-phone/)
+- [when you dont know what to say](https://funny.allwomenstalk.com/funny-lines-for-when-you-cant-think-of-anything-else-to-say/)
+- [naughty jokes for boyfriend](https://love.allwomenstalk.com/dirty-jokes-you-should-tell-your-crush/)
 - [like white on rice similar sayings](https://lifestyle.allwomenstalk.com/replacement-phrases-to-omg-that-sound-more-mature/)
-- [7 Funny Jokes to Help You Smile ...](https://allwomenstalk.com/7-funny-jokes-to-help-you-smile/)
-- [7 Funny Jokes ...](https://allwomenstalk.com/7-funny-jokes/)
+- [7 Funny Jokes to Help You Smile](https://allwomenstalk.com/7-funny-jokes-to-help-you-smile/)
+- [7 Funny Jokes](https://allwomenstalk.com/7-funny-jokes/)
 
 ## Site Information
 

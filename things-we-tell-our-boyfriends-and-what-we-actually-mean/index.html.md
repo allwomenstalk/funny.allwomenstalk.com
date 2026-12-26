@@ -1,12 +1,12 @@
 ---
-title: "7 Things We Tell Our Boyfriends and What We Actually Mean ..."
-description: "Five More Minutes; He's Funny; You're Better; You Don't Have to; You Can Pick"
+title: "7 Things We Tell Our Boyfriends and What We Actually Mean"
+description: "We love our boyfriends, but we're not always completely honest with them. We don't mean to lie, but it occasionally happens without us even realizing it."
 url: "https://funny.allwomenstalk.com/things-we-tell-our-boyfriends-and-what-we-actually-mean/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Things We Tell Our Boyfriends and What We Actually Mean ...
+# 7 Things We Tell Our Boyfriends and What We Actually Mean
 
 We love our boyfriends, but we're not always completely honest with them. We don't mean to lie, but it occasionally happens without us even realizing it. We don't mean any harm--we're just expressing ourselves in the only way we know how. Here are a few things that we commonly tell our boyfriends and what they actually mean:
 
@@ -56,18 +56,18 @@ Your boyfriend is just as guilty as you are when it comes to saying things that 
 
 ## Related Posts
 
-- [Never Fight Again! What Men and Women Commonly Mis...](https://love.allwomenstalk.com/never-fight-again-what-men-and-women-commonly-miscommunicate-over/)
-- [Hilarious! This is What Happens when Men Cheat on ...](https://funny.allwomenstalk.com/revenge-is-a-dish-best-served-cold-this-is-what-happens-when-women-who-have-been-cheated-on-fight-back/)
-- [Is It Really Possible to Be Just Friends with a Gu...](https://lifestyle.allwomenstalk.com/is-it-really-possible-to-be-just-friends-with-a-guy-yes-and-heres-why-you-need-a-male-bff/)
-- [What You Should Know about Yourself before Looking...](https://love.allwomenstalk.com/what-you-should-know-about-yourself-before-looking-for-a-man/)
+- [7 Ways Women Prepare for Dates Vs How Men Prepare](https://funny.allwomenstalk.com/ways-women-prepare-for-dates-vs-how-men-prepare/)
+- [7 Funny Reasons to Go out with a Guy Who Has a Beard](https://love.allwomenstalk.com/funny-reasons-to-go-out-with-a-guy-who-has-a-beard/)
+- [Never Fight Again! What Men and Women Commonly Miscommunicate over](https://love.allwomenstalk.com/never-fight-again-what-men-and-women-commonly-miscommunicate-over/)
 - [does love come naturally](https://love.allwomenstalk.com/if-these-things-come-naturally-youve-found-the-right-guy/)
-- [7 Ways Women Prepare for Dates Vs How Men Prepare ...](https://funny.allwomenstalk.com/ways-women-prepare-for-dates-vs-how-men-prepare/)
-- [7 Traits That Are Guaranteed to Attract Male Atten...](https://love.allwomenstalk.com/traits-that-are-guaranteed-to-attract-male-attention/)
-- [7 Qualities Independent Women Should Always Look f...](https://love.allwomenstalk.com/qualities-independent-women-should-always-look-for-in-a-man/)
-- [7 Funny Reasons to Go out with a Guy Who Has a Bea...](https://love.allwomenstalk.com/funny-reasons-to-go-out-with-a-guy-who-has-a-beard/)
-- [Marry a Man Who Makes You Want to do These 7 Thing...](https://love.allwomenstalk.com/marry-a-man-who-makes-you-want-to-do-these-things/)
-- [15 Sweet Things to Say to Your Boyfriend ...](https://allwomenstalk.com/8-sweet-things-to-say-to-your-boyfriend/)
-- [8 Interesting Things Your Boyfriend's Friends Won'...](https://love.allwomenstalk.com/interesting-things-your-boyfriends-friends-wont-tell-you/)
+- [7 Qualities Independent Women Should Always Look for in a Man](https://love.allwomenstalk.com/qualities-independent-women-should-always-look-for-in-a-man/)
+- [Hilarious! This is What Happens when Men Cheat on Us](https://funny.allwomenstalk.com/revenge-is-a-dish-best-served-cold-this-is-what-happens-when-women-who-have-been-cheated-on-fight-back/)
+- [Marry a Man Who Makes You Want to do These 7 Things](https://love.allwomenstalk.com/marry-a-man-who-makes-you-want-to-do-these-things/)
+- [7 Traits That Are Guaranteed to Attract Male Attention](https://love.allwomenstalk.com/traits-that-are-guaranteed-to-attract-male-attention/)
+- [What You Should Know about Yourself before Looking for a Man](https://love.allwomenstalk.com/what-you-should-know-about-yourself-before-looking-for-a-man/)
+- [Is It Really Possible to Be Just Friends with a Guy? Yes, and Here's Why You Need a Male BFF](https://lifestyle.allwomenstalk.com/is-it-really-possible-to-be-just-friends-with-a-guy-yes-and-heres-why-you-need-a-male-bff/)
+- [15 Sweet Things to Say to Your Boyfriend](https://allwomenstalk.com/8-sweet-things-to-say-to-your-boyfriend/)
+- [8 Interesting Things Your Boyfriend's Friends Won't Tell You](https://love.allwomenstalk.com/interesting-things-your-boyfriends-friends-wont-tell-you/)
 
 ## Site Information
 

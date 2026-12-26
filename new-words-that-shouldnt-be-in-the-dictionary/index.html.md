@@ -1,12 +1,12 @@
 ---
-title: "7 New Words That Shouldn't Be in the Dictionary ..."
-description: "Amazeballs; Chillax; Adorbs; Mansplain; YOLO"
+title: "7 New Words That Shouldn't Be in the Dictionary"
+description: "Recently, the Oxford English dictionary added some new words that shouldn't be in the dictionary at all."
 url: "https://funny.allwomenstalk.com/new-words-that-shouldnt-be-in-the-dictionary/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-09-03"
 ---
 
-# 7 New Words That Shouldn't Be in the Dictionary ...
+# 7 New Words That Shouldn't Be in the Dictionary
 
 Recently, the Oxford English dictionary added some new words that shouldn't be in the dictionary at all. Language does evolve, but some of the words that are now in the dictionary are just awful and an ugly development that shouldn't be encouraged. Here are some of the words that shouldn't be in the dictionary …
 
@@ -42,18 +42,18 @@ I'm going to make a case for new words only being permitted if they are useful o
 
 ## Related Posts
 
-- [phrases people get wrong](https://funny.allwomenstalk.com/phrases-people-need-to-stop-using-incorrectly/)
-- [funny jokes on education](https://funny.allwomenstalk.com/jokes-about-school-for-those-who-arent-excited-about-returning/)
-- [only just saw this](https://funny.allwomenstalk.com/different-text-messages-and-what-they-really-mean/)
 - [pickup in french](https://funny.allwomenstalk.com/french-pick-up-lines-that-are-as-corny-as-they-are-romantic/)
-- [scandalous meaning](https://love.allwomenstalk.com/complimentary-words-to-call-your-mate-instead-of-hot/)
-- [inappropriate spelling](https://funny.allwomenstalk.com/try-not-to-laugh-at-these-childrens-inappropriate-spelling-errors/)
-- [harry pick up lines](https://funny.allwomenstalk.com/harry-potter-pick-up-lines-thatll-work-on-any-potterhead/)
-- [importance of grammar quotes](https://funny.allwomenstalk.com/hysterical-quotes-for-grammar-nazis/)
-- [color roses and their meaning](https://gardening.allwomenstalk.com/rose-colors-and-their-meanings-the-language-of-flowers/)
+- [funny jokes on education](https://funny.allwomenstalk.com/jokes-about-school-for-those-who-arent-excited-about-returning/)
 - [what to do if you didn't do your homework](https://funny.allwomenstalk.com/excuses-for-when-you-forget-your-homework/)
-- [10 Most Annoying Words ...](https://allwomenstalk.com/10-most-annoying-words/)
-- [7 Phrases I Cordially Detest ...](https://allwomenstalk.com/7-phrases-i-cordially-detest/)
+- [scandalous meaning](https://love.allwomenstalk.com/complimentary-words-to-call-your-mate-instead-of-hot/)
+- [importance of grammar quotes](https://funny.allwomenstalk.com/hysterical-quotes-for-grammar-nazis/)
+- [phrases people get wrong](https://funny.allwomenstalk.com/phrases-people-need-to-stop-using-incorrectly/)
+- [color roses and their meaning](https://gardening.allwomenstalk.com/rose-colors-and-their-meanings-the-language-of-flowers/)
+- [harry pick up lines](https://funny.allwomenstalk.com/harry-potter-pick-up-lines-thatll-work-on-any-potterhead/)
+- [inappropriate spelling](https://funny.allwomenstalk.com/try-not-to-laugh-at-these-childrens-inappropriate-spelling-errors/)
+- [only just saw this](https://funny.allwomenstalk.com/different-text-messages-and-what-they-really-mean/)
+- [10 Most Annoying Words](https://allwomenstalk.com/10-most-annoying-words/)
+- [7 Phrases I Cordially Detest](https://allwomenstalk.com/7-phrases-i-cordially-detest/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Ways Not Giving a Damn Will Make You Happier ..."
-description: "Opens up Opportunities; Saves More Sweet Time; It's Wonderful Being Weird; You'll Learn New Knowledge; You'll Make More Mates"
+title: "7 Ways Not Giving a Damn Will Make You Happier"
+description: "There are tons of ways not giving a damn will make you happier."
 url: "https://funny.allwomenstalk.com/ways-not-giving-a-damn-will-make-you-happier/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-03-14"
 ---
 
-# 7 Ways Not Giving a Damn Will Make You Happier ...
+# 7 Ways Not Giving a Damn Will Make You Happier
 
 There are tons of ways not giving a damn will make you happier. People care too much about what others think of them, which can ruin their life and self-confidence. Instead of worrying about how many people like you and how pretty you look, try shrugging things off. Here are some ways not giving a damn will make you happier:
 
@@ -42,18 +42,18 @@ There's no reason to stress out about life when you could let things roll off of
 
 ## Related Posts
 
-- [things you have to wait for](https://inspiration.allwomenstalk.com/things-you-should-stop-waiting-for-and-just-do-already/)
-- [how to follow your dreams](https://inspiration.allwomenstalk.com/ways-to-follow-your-dreams-while-remaining-realistic/)
-- [free confidence apps](https://inspiration.allwomenstalk.com/websites-to-build-your-confidence-and-boost-your-self-love/)
-- [short motivational mantras](https://inspiration.allwomenstalk.com/motivational-mantras-to-repeat-daily/)
-- [tips on how to succeed in life](https://inspiration.allwomenstalk.com/daily-tips-to-help-you-succeed-in-all-avenues-of-life/)
-- [pride and prejudice 2005 drinking game](https://books.allwomenstalk.com/ways-to-live-like-a-jane-austen-character/)
-- [how to give back to your community](https://lifestyle.allwomenstalk.com/ways-to-give-back-to-your-community/)
-- [can bring order](https://lifestyle.allwomenstalk.com/ways-a-planner-can-bring-order-to-your-life/)
 - [how to respond positively](https://inspiration.allwomenstalk.com/positive-responses-that-will-turn-your-life-around/)
+- [how to give back to your community](https://lifestyle.allwomenstalk.com/ways-to-give-back-to-your-community/)
+- [short motivational mantras](https://inspiration.allwomenstalk.com/motivational-mantras-to-repeat-daily/)
+- [things you have to wait for](https://inspiration.allwomenstalk.com/things-you-should-stop-waiting-for-and-just-do-already/)
 - [living in the slow lane](https://inspiration.allwomenstalk.com/ways-to-live-life-in-the-slow-lane/)
-- [7 Foods That Make You Happy ...](https://allwomenstalk.com/7-foods-that-make-you-happy/)
-- [7 Tips in Life That Lead to Happiness ...](https://allwomenstalk.com/7-tips-in-life-that-lead-to-happiness/)
+- [pride and prejudice 2005 drinking game](https://books.allwomenstalk.com/ways-to-live-like-a-jane-austen-character/)
+- [how to follow your dreams](https://inspiration.allwomenstalk.com/ways-to-follow-your-dreams-while-remaining-realistic/)
+- [can bring order](https://lifestyle.allwomenstalk.com/ways-a-planner-can-bring-order-to-your-life/)
+- [tips on how to succeed in life](https://inspiration.allwomenstalk.com/daily-tips-to-help-you-succeed-in-all-avenues-of-life/)
+- [free confidence apps](https://inspiration.allwomenstalk.com/websites-to-build-your-confidence-and-boost-your-self-love/)
+- [7 Foods That Make You Happy](https://allwomenstalk.com/7-foods-that-make-you-happy/)
+- [7 Tips in Life That Lead to Happiness](https://allwomenstalk.com/7-tips-in-life-that-lead-to-happiness/)
 
 ## Site Information
 

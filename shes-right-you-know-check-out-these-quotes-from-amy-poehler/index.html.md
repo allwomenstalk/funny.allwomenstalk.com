@@ -1,12 +1,12 @@
 ---
-title: "She's Right, You Know... Check out These 36 Quotes from Amy Poehler ..."
-description: "This; Bossy; Move down; Move down; Share Your Heart"
+title: "She's Right, You Know... Check out These 36 Quotes from Amy Poehler"
+description: "There are so, so many reasons to love Amy Poehler - she's smart, funny, and all-around awesome - but if you haven't yet developed your girl crush, let me…"
 url: "https://funny.allwomenstalk.com/shes-right-you-know-check-out-these-quotes-from-amy-poehler/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# She's Right, You Know... Check out These 36 Quotes from Amy Poehler ...
+# She's Right, You Know... Check out These 36 Quotes from Amy Poehler
 
 There are so, so many reasons to love Amy Poehler - she's smart, funny, and all-around awesome - but if you haven't yet developed your girl crush, let me help get it started! Here are a few quotes to prove that she's just the best.
 
@@ -217,18 +217,18 @@ Source: [Community Post: 22 Amy Poehler](https://www.buzzfeed.com/fivezaj/22-amy
 
 ## Related Posts
 
-- [uplifting posters](https://inspiration.allwomenstalk.com/the-most-uplifting-quotes-from-motivational-posters/)
+- [quotes from frida kahlo](https://inspiration.allwomenstalk.com/have-a-peek-at-these-frida-kahlo-quotes-to-inspire-your-inner-artist/)
+- [one day is good one day is bad](https://inspiration.allwomenstalk.com/read-these-quotes-after-a-really-rough-day/)
+- [nail quotes sayings](https://travel.allwomenstalk.com/these-beachy-quotes-will-make-you-feel-like-youre-on-vacay-even-when-youre-not/)
 - [amy schumer quotes](https://funny.allwomenstalk.com/quotes-from-amy-schumer-that-will-make-you-think/)
+- [inspirational calm quotes](https://inspiration.allwomenstalk.com/keep-calm-and-carry-on-with-these-quotes/)
+- [inspire never stop learning quotes](https://inspiration.allwomenstalk.com/stimulating-quotes-thatll-inspire-you-to-learn/)
+- [uplifting posters](https://inspiration.allwomenstalk.com/the-most-uplifting-quotes-from-motivational-posters/)
+- [a bad day doesn't mean a bad life](https://inspiration.allwomenstalk.com/quotes-for-when-youre-sad/)
 - [site:allwomenstalk.com](https://lifestyle.allwomenstalk.com/quotes-for-your-bff-and-you/)
 - [girl fashion quotes](https://funny.allwomenstalk.com/funny-fashion-quotes-every-woman-will-understand/)
-- [nail quotes sayings](https://travel.allwomenstalk.com/these-beachy-quotes-will-make-you-feel-like-youre-on-vacay-even-when-youre-not/)
-- [one day is good one day is bad](https://inspiration.allwomenstalk.com/read-these-quotes-after-a-really-rough-day/)
-- [quotes from frida kahlo](https://inspiration.allwomenstalk.com/have-a-peek-at-these-frida-kahlo-quotes-to-inspire-your-inner-artist/)
-- [inspirational calm quotes](https://inspiration.allwomenstalk.com/keep-calm-and-carry-on-with-these-quotes/)
-- [a bad day doesn't mean a bad life](https://inspiration.allwomenstalk.com/quotes-for-when-youre-sad/)
-- [inspire never stop learning quotes](https://inspiration.allwomenstalk.com/stimulating-quotes-thatll-inspire-you-to-learn/)
-- [7 Quotes You Would Never Expect out of the Mouth o...](https://celebs.allwomenstalk.com/quotes-you-would-never-expect-out-of-the-mouth-of-betty-white/)
-- [9 Interesting Quotes from Celebrities Who Support ...](https://celebs.allwomenstalk.com/quotes-from-celebrities-who-support-feminism/)
+- [7 Quotes You Would Never Expect out of the Mouth of Betty White](https://celebs.allwomenstalk.com/quotes-you-would-never-expect-out-of-the-mouth-of-betty-white/)
+- [9 Interesting Quotes from Celebrities Who Support Feminism](https://celebs.allwomenstalk.com/quotes-from-celebrities-who-support-feminism/)
 
 ## Site Information
 

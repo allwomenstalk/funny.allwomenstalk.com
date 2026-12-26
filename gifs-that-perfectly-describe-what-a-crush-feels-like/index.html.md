@@ -1,12 +1,12 @@
 ---
-title: "19 Gifs That Perfectly Describe What a Crush Feels like ..."
-description: "Every Time You See Him; On Your Heart's Desires; You Have a Pretty High Opinion of Him; Before You Know It...; Blame It on Your Brain"
+title: "19 Gifs That Perfectly Describe What a Crush Feels like"
+description: "Having a crush on someone can be so exciting and so frustrating at the same time!"
 url: "https://funny.allwomenstalk.com/gifs-that-perfectly-describe-what-a-crush-feels-like/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-10-15"
 ---
 
-# 19 Gifs That Perfectly Describe What a Crush Feels like ...
+# 19 Gifs That Perfectly Describe What a Crush Feels like
 
 Having a crush on someone can be so exciting and so frustrating at the same time! If you've got a crush on someone right now, these gifs will really hit home!
 
@@ -126,18 +126,18 @@ But you will. Because crushes are frustrating but also SO exciting! Are you crus
 
 ## Related Posts
 
-- [feeling like million bucks](https://inspiration.allwomenstalk.com/ways-to-feel-like-a-million-dollars-this-valentines-day/)
-- [boyfriend working on valentine's day](https://love.allwomenstalk.com/ways-to-cope-with-valentines-day-when-you-cant-be-with-your-partner/)
-- [food date ideas](https://love.allwomenstalk.com/food-related-date-ideas-for-hungry-couples/)
-- [statistically, a woman who purchases flowers on va...](https://love.allwomenstalk.com/valentines-day-statistics-that-might-surprise-you/)
-- [gif good morning funny](https://funny.allwomenstalk.com/funny-good-morning-gifs-to-send-your-boyfriend/)
-- [is valentine's day celebrated around the world](https://travel.allwomenstalk.com/ways-valentines-day-is-celebrated-around-the-world/)
-- [valentine blues](https://love.allwomenstalk.com/ways-to-deal-with-the-valentines-day-blues/)
-- [how old is valentine's day](https://inspiration.allwomenstalk.com/ways-to-explain-valentines-day-to-your-children/)
-- [happy valentines day best friend](https://lifestyle.allwomenstalk.com/ways-to-celebrate-valentines-day-with-your-best-friends/)
 - [valentine best gift](https://love.allwomenstalk.com/valentines-gifts-and-gestures-that-dont-cost-a-penny/)
-- [19 Signs Your Crush Likes Someone else ...](https://allwomenstalk.com/13-signs-your-crush-likes-someone-else/)
-- [9 Adorable Signs That You're Head over Heels in Lo...](https://love.allwomenstalk.com/adorable-signs-that-youre-head-over-heels-in-love/)
+- [how old is valentine's day](https://inspiration.allwomenstalk.com/ways-to-explain-valentines-day-to-your-children/)
+- [is valentine's day celebrated around the world](https://travel.allwomenstalk.com/ways-valentines-day-is-celebrated-around-the-world/)
+- [food date ideas](https://love.allwomenstalk.com/food-related-date-ideas-for-hungry-couples/)
+- [boyfriend working on valentine's day](https://love.allwomenstalk.com/ways-to-cope-with-valentines-day-when-you-cant-be-with-your-partner/)
+- [happy valentines day best friend](https://lifestyle.allwomenstalk.com/ways-to-celebrate-valentines-day-with-your-best-friends/)
+- [valentine blues](https://love.allwomenstalk.com/ways-to-deal-with-the-valentines-day-blues/)
+- [feeling like million bucks](https://inspiration.allwomenstalk.com/ways-to-feel-like-a-million-dollars-this-valentines-day/)
+- [statistically, a woman who purchases flowers on valentine's day is most likely buying them for...?](https://love.allwomenstalk.com/valentines-day-statistics-that-might-surprise-you/)
+- [gif good morning funny](https://funny.allwomenstalk.com/funny-good-morning-gifs-to-send-your-boyfriend/)
+- [19 Signs Your Crush Likes Someone else](https://allwomenstalk.com/13-signs-your-crush-likes-someone-else/)
+- [9 Adorable Signs That You're Head over Heels in Love](https://love.allwomenstalk.com/adorable-signs-that-youre-head-over-heels-in-love/)
 
 ## Site Information
 

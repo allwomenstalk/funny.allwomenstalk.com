@@ -1,12 +1,12 @@
 ---
-title: "7 Tongue-in-Cheek Things to do if Your Boyfriend Cheats with His Ex ..."
-description: "Text Him... a Lot; FBO; Make Sure He is Aware of How Much He Hurt You; Make Sure Everyone else is Aware Too; Frequently Contact His Friends"
+title: "7 Tongue-in-Cheek Things to do if Your Boyfriend Cheats with His Ex"
+description: "If your boyfriend cheats with his ex, you are going to want to do everything in your power to keep him from going back to her."
 url: "https://funny.allwomenstalk.com/tongue-in-cheek-things-to-do-if-your-boyfriend-cheats-with-his-ex/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2014-06-25"
 ---
 
-# 7 Tongue\-in\-Cheek Things to do if Your Boyfriend Cheats with His Ex ...
+# 7 Tongue\-in\-Cheek Things to do if Your Boyfriend Cheats with His Ex
 
 If your boyfriend cheats with his ex, you are going to want to do everything in your power to keep him from going back to her. This can often be quite difficult, because your natural instinct is to dump him and never look back. But do not do this! If your boyfriend cheats with his ex, there are plenty of ways to get him back in your arms after he has gone astray! So if you find yourself in a situation where your boyfriend can't decide between you and his ex, you're going to want to follow these tips to make sure he chooses you.
 
@@ -58,18 +58,18 @@ Has your boyfriend ever cheated on you with his ex? After you got him back, did 
 
 ## Related Posts
 
-- [how to deal with failing](https://teen.allwomenstalk.com/ways-to-recover-emotionally-after-failing-a-class/)
-- [i quit relationship quotes](https://love.allwomenstalk.com/reassuring-quotes-to-help-you-finally-end-a-bad-relationship/)
-- [how to fix a bad relationship](https://love.allwomenstalk.com/ways-to-fix-a-bad-relationship/)
-- [what to do when you think your boyfriend is cheati...](https://love.allwomenstalk.com/things-to-do-if-you-think-your-boyfriend-is-cheating/)
-- [how to keep busy after a breakup](https://love.allwomenstalk.com/ways-to-keep-busy-during-a-break-up/)
-- [how to not let your life revolve around your boyfr...](https://love.allwomenstalk.com/tips-on-how-to-not-let-your-life-revolve-around-him/)
-- [how to get over concert depression](https://funny.allwomenstalk.com/phases-of-post-concert-depression/)
 - [hear ex](https://love.allwomenstalk.com/things-you-feel-when-you-hear-about-an-ex/)
-- [why heartbreak is good for you](https://love.allwomenstalk.com/surprising-benefits-of-a-broken-heart/)
+- [how to get over concert depression](https://funny.allwomenstalk.com/phases-of-post-concert-depression/)
+- [how to fix a bad relationship](https://love.allwomenstalk.com/ways-to-fix-a-bad-relationship/)
+- [how to keep busy after a breakup](https://love.allwomenstalk.com/ways-to-keep-busy-during-a-break-up/)
+- [how to deal with failing](https://teen.allwomenstalk.com/ways-to-recover-emotionally-after-failing-a-class/)
+- [how to not let your life revolve around your boyfriend](https://love.allwomenstalk.com/tips-on-how-to-not-let-your-life-revolve-around-him/)
 - [why do i feel sad when my friend is sad](https://lifestyle.allwomenstalk.com/things-to-do-when-your-best-friend-is-sad/)
-- [7 Ways to Catch Your Cheating Boyfriend ...](https://allwomenstalk.com/7-ways-to-catch-your-cheating-boyfriend/)
-- [7 Ways to Deal with His Ex ...](https://allwomenstalk.com/7-ways-to-deal-with-his-ex/)
+- [i quit relationship quotes](https://love.allwomenstalk.com/reassuring-quotes-to-help-you-finally-end-a-bad-relationship/)
+- [what to do when you think your boyfriend is cheating](https://love.allwomenstalk.com/things-to-do-if-you-think-your-boyfriend-is-cheating/)
+- [why heartbreak is good for you](https://love.allwomenstalk.com/surprising-benefits-of-a-broken-heart/)
+- [7 Ways to Catch Your Cheating Boyfriend](https://allwomenstalk.com/7-ways-to-catch-your-cheating-boyfriend/)
+- [7 Ways to Deal with His Ex](https://allwomenstalk.com/7-ways-to-deal-with-his-ex/)
 
 ## Site Information
 

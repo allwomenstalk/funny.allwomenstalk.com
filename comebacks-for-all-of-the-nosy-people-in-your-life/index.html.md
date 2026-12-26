@@ -1,12 +1,12 @@
 ---
-title: "17 Comebacks for All of the Nosy People in Your Life ..."
-description: "Hey, I Found Your Nose. It’s in My Business Again!; Remember when I Asked for Your Opinion? Me Neither"
+title: "17 Comebacks for All of the Nosy People in Your Life"
+description: "Don't you hate when someone tries to invade your privacy?"
 url: "https://funny.allwomenstalk.com/comebacks-for-all-of-the-nosy-people-in-your-life/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2024-02-22"
 ---
 
-# 17 Comebacks for All of the Nosy People in Your Life ...
+# 17 Comebacks for All of the Nosy People in Your Life
 
 Don't you hate when someone tries to invade your privacy? You don't go around asking them about the intricate details of their life, so they shouldn't ask you about yours. Of course, some people will never learn, so here are a few comebacks for all of the nosy people in your life:
 
@@ -116,18 +116,18 @@ Some people need to learn to mind their own business. What other comebacks have 
 
 ## Related Posts
 
-- [what to say when a guy asks you for a picture](https://love.allwomenstalk.com/comebacks-to-use-when-he-asks-for-nudes/)
-- [how do you say hi in other languages](https://lifestyle.allwomenstalk.com/how-to-say-hello-in-languages-from-around-the-world/)
 - [words that should exist but don't](https://lifestyle.allwomenstalk.com/words-that-dont-exist-but-should/)
-- [synonyms for him](https://love.allwomenstalk.com/alternative-words-to-boyfriend-that-sound-much-better/)
-- [sounds water makes](https://books.allwomenstalk.com/onomatopoeia-words-to-use-in-your-fiction/)
-- [missile pronunciation](https://lifestyle.allwomenstalk.com/words-that-brits-and-americans-pronounce-differently/)
-- [funniest movies you've never seen](https://movies.allwomenstalk.com/the-funniest-movie-insults-that-you-should-totally-steal/)
 - [canadian vocabulary](https://lifestyle.allwomenstalk.com/common-canadian-words-you-should-steal/)
 - [how to talk in different languages](https://love.allwomenstalk.com/how-to-talk-dirty-in-different-languages/)
+- [how do you say hi in other languages](https://lifestyle.allwomenstalk.com/how-to-say-hello-in-languages-from-around-the-world/)
+- [funniest movies you've never seen](https://movies.allwomenstalk.com/the-funniest-movie-insults-that-you-should-totally-steal/)
+- [sounds water makes](https://books.allwomenstalk.com/onomatopoeia-words-to-use-in-your-fiction/)
 - [i dont even know what to say](https://love.allwomenstalk.com/things-to-talk-about-when-you-dont-know-what-to-say/)
-- [7 People to Ask for Advice ...](https://lifestyle.allwomenstalk.com/people-to-ask-for-advice/)
-- [7 Things Not to Say to Strangers ...](https://allwomenstalk.com/7-things-not-to-say-to-strangers/)
+- [missile pronunciation](https://lifestyle.allwomenstalk.com/words-that-brits-and-americans-pronounce-differently/)
+- [synonyms for him](https://love.allwomenstalk.com/alternative-words-to-boyfriend-that-sound-much-better/)
+- [what to say when a guy asks you for a picture](https://love.allwomenstalk.com/comebacks-to-use-when-he-asks-for-nudes/)
+- [7 People to Ask for Advice](https://lifestyle.allwomenstalk.com/people-to-ask-for-advice/)
+- [7 Things Not to Say to Strangers](https://allwomenstalk.com/7-things-not-to-say-to-strangers/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Decembeard: the 12 Beards of Christmas Will Get You in the Holiday Spirit ..."
-description: "Christmas Tree; Santa; Mistletoe; Christmas Lights; Elf"
+title: "Decembeard: the 12 Beards of Christmas Will Get You in the Holiday Spirit"
+description: "Happy Decembeard! Yup, that's a thing."
 url: "https://funny.allwomenstalk.com/decembeard-the-beards-of-christmas-will-get-you-in-the-holiday-spirit/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# Decembeard: the 12 Beards of Christmas Will Get You in the Holiday Spirit ...
+# Decembeard: the 12 Beards of Christmas Will Get You in the Holiday Spirit
 
 ![](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/c4/yl/q4cymvc4_570x440.jpg)
 
@@ -68,18 +68,18 @@ Which of these were your favorite? You can see more of Sarah's photography on he
 
 ## Related Posts
 
-- [Hop to It - Special Treats for Your Man's Easter B...](https://love.allwomenstalk.com/hop-to-it-special-treats-for-your-mans-easter-basket/)
-- [15 Gorgeous Gifts for the Girlfriend That They'll ...](https://love.allwomenstalk.com/gorgeous-gifts-for-the-girlfriend-that-theyll-actually-want/)
-- [Here's What's on Your Dad's Wish-List ...](https://eatial.com/heres-whats-on-your-dads-wish-list/)
-- [Got $20 in Your Pocket: Here Are Gifts for Him You...](https://lifestyle.allwomenstalk.com/got-20-in-your-pocket-here-are-gifts-for-him-you-can-buy-right-now/)
-- [Merry Doggone Christmas: Perfect Presents for Your...](https://lifestyle.allwomenstalk.com/perfect-presents-for-your-pup/)
-- [17 Perfect Gifts for the Guy Who Has Everything .....](https://love.allwomenstalk.com/perfect-gifts-for-the-guy-who-has-everything/)
-- [7 Great Gifts for an Expectant Mom ...](https://parenting.allwomenstalk.com/great-gifts-for-an-expectant-mom/)
-- [Here's What Your Mom (or Any Mom) Wants You to Giv...](https://lifestyle.allwomenstalk.com/heres-what-your-mom-or-any-mom-wants-you-to-give-her/)
-- [17 Amazing Gifts for Her That She'll Fall in Love ...](https://gifts.allwomenstalk.com/amazing-gifts-for-her-that-shell-fall-in-love-with/)
-- [Make the Man in Your Life Happy with One of These ...](https://lifestyle.allwomenstalk.com/make-the-man-in-your-life-happy-with-one-of-these-thoughtful-gifts/)
-- [8 Things to Love about the Holiday Season ...](https://allwomenstalk.com/8-things-to-love-about-the-holiday-season/)
-- [8 Delightful Christmas Crafts ...](https://allwomenstalk.com/8-delightful-christmas-crafts/)
+- [Merry Doggone Christmas: Perfect Presents for Your Pup](https://lifestyle.allwomenstalk.com/perfect-presents-for-your-pup/)
+- [7 Great Gifts for an Expectant Mom](https://parenting.allwomenstalk.com/great-gifts-for-an-expectant-mom/)
+- [17 Amazing Gifts for Her That She'll Fall in Love with](https://gifts.allwomenstalk.com/amazing-gifts-for-her-that-shell-fall-in-love-with/)
+- [15 Gorgeous Gifts for the Girlfriend That They'll Actually Want](https://love.allwomenstalk.com/gorgeous-gifts-for-the-girlfriend-that-theyll-actually-want/)
+- [17 Perfect Gifts for the Guy Who Has Everything](https://love.allwomenstalk.com/perfect-gifts-for-the-guy-who-has-everything/)
+- [Got $20 in Your Pocket: Here Are Gifts for Him You Can Buy Right Now](https://lifestyle.allwomenstalk.com/got-20-in-your-pocket-here-are-gifts-for-him-you-can-buy-right-now/)
+- [Hop to It - Special Treats for Your Man's Easter Basket](https://love.allwomenstalk.com/hop-to-it-special-treats-for-your-mans-easter-basket/)
+- [Here's What's on Your Dad's Wish-List](https://eatial.com/heres-whats-on-your-dads-wish-list/)
+- [Make the Man in Your Life Happy with One of These Thoughtful Gifts](https://lifestyle.allwomenstalk.com/make-the-man-in-your-life-happy-with-one-of-these-thoughtful-gifts/)
+- [Here's What Your Mom (or Any Mom) Wants You to Give Her](https://lifestyle.allwomenstalk.com/heres-what-your-mom-or-any-mom-wants-you-to-give-her/)
+- [8 Things to Love about the Holiday Season](https://allwomenstalk.com/8-things-to-love-about-the-holiday-season/)
+- [8 Delightful Christmas Crafts](https://allwomenstalk.com/8-delightful-christmas-crafts/)
 
 ## Site Information
 

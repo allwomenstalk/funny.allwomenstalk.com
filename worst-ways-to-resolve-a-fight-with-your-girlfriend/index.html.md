@@ -1,12 +1,12 @@
 ---
-title: "10 Worst Ways to Resolve a Fight with Your Girlfriend ..."
-description: "Tell Her She's over-reacting; Ask Her if She's on Her Period; Apologize without Sincerity...; Put Your Hands on Her; Turn It around"
+title: "10 Worst Ways to Resolve a Fight with Your Girlfriend"
+description: "(this topic was suggested by Ryan M Shea via our Facebook page) It's bound to happen sooner or later in any relationship: a fight."
 url: "https://funny.allwomenstalk.com/worst-ways-to-resolve-a-fight-with-your-girlfriend/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-07-29"
 ---
 
-# 10 Worst Ways to Resolve a Fight with Your Girlfriend ...
+# 10 Worst Ways to Resolve a Fight with Your Girlfriend
 
 (this topic was suggested by [Ryan M Shea](https://www.facebook.com/unsupportedbrowser) via our Facebook page)
 It's bound to happen sooner or later in any relationship: a fight. Whether it's a minor disagreement (she roots for the Blackhawks?) or a major fight, there are some very good ways to resolve it, and one the flip side, some terrible ways to make it worse. Let's have a look at some of the fails, the things you can say or do that will wreck any chance you have at not sleeping on the couch for the next few days. Please note: this is NOT to be taken seriously, though these things are all somewhat true - and no offense is meant. That's why this article's in the Funny section, not the Love section.
@@ -73,18 +73,18 @@ What other fight non-resolvers would you add to this list?
 
 ## Related Posts
 
-- [Be the Best BFF Ever with These Simple Suggestions...](https://inspiration.allwomenstalk.com/be-the-best-bff-ever-with-these-simple-suggestions/)
-- [What to do when You're Body Shamed ...](https://inspiration.allwomenstalk.com/what-to-do-when-youre-body-shamed/)
-- [How to Make Friends if You're Not the "Popular" Ty...](https://inspiration.allwomenstalk.com/readerknows-how-to-make-friends-if-youre-not-the-popular-type/)
-- [Ways to Avoid the Temptation to Cheat ...](https://love.allwomenstalk.com/ways-to-avoid-the-temptation-to-cheat/)
+- [How to Make Friends if You're Not the "Popular" Type](https://inspiration.allwomenstalk.com/readerknows-how-to-make-friends-if-youre-not-the-popular-type/)
+- [How to Make Peace with the Mean Girls in Your Workplace](https://money.allwomenstalk.com/how-to-make-peace-with-the-mean-girls-in-your-workplace/)
+- [What to do when You're Body Shamed](https://inspiration.allwomenstalk.com/what-to-do-when-youre-body-shamed/)
+- [Be the Best BFF Ever with These Simple Suggestions](https://inspiration.allwomenstalk.com/be-the-best-bff-ever-with-these-simple-suggestions/)
+- [This is How to Properly Resolve a Fight with Your BFF](https://lifestyle.allwomenstalk.com/this-is-how-to-properly-resolve-a-fight-with-your-bff/)
+- [Ways to Avoid the Temptation to Cheat](https://love.allwomenstalk.com/ways-to-avoid-the-temptation-to-cheat/)
+- [Communication Tips to Get Others to Actual Listen](https://lifestyle.allwomenstalk.com/communication-tips-to-get-others-to-actual-listen/)
+- [How to Help a Friend out of an Abusive Relationship](https://lifestyle.allwomenstalk.com/how-to-help-a-friend-out-of-an-abusive-relationship/)
 - [how to say no to family christmas](https://lifestyle.allwomenstalk.com/how-to-say-no-to-holiday-invites/)
-- [This is How to Properly Resolve a Fight with Your ...](https://lifestyle.allwomenstalk.com/this-is-how-to-properly-resolve-a-fight-with-your-bff/)
-- [How to Make Peace with the Mean Girls in Your Work...](https://money.allwomenstalk.com/how-to-make-peace-with-the-mean-girls-in-your-workplace/)
-- [Communication Tips to Get Others to Actual Listen ...](https://lifestyle.allwomenstalk.com/communication-tips-to-get-others-to-actual-listen/)
-- [Do These Things if You Want to Be a Better Friend ...](https://lifestyle.allwomenstalk.com/do-these-things-if-you-want-to-be-a-better-friend/)
-- [How to Help a Friend out of an Abusive Relationshi...](https://lifestyle.allwomenstalk.com/how-to-help-a-friend-out-of-an-abusive-relationship/)
-- [8 Ways to Make up with Your Boyfriend after a Figh...](https://love.allwomenstalk.com/ways-to-make-up-with-your-boyfriend-after-a-fight/)
-- [8 Common Relationship Fights to Avoid ...](https://love.allwomenstalk.com/common-relationship-fights-to-avoid/)
+- [Do These Things if You Want to Be a Better Friend](https://lifestyle.allwomenstalk.com/do-these-things-if-you-want-to-be-a-better-friend/)
+- [8 Ways to Make up with Your Boyfriend after a Fight](https://love.allwomenstalk.com/ways-to-make-up-with-your-boyfriend-after-a-fight/)
+- [8 Common Relationship Fights to Avoid](https://love.allwomenstalk.com/common-relationship-fights-to-avoid/)
 
 ## Site Information
 

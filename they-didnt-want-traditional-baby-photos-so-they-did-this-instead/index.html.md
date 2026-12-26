@@ -1,12 +1,12 @@
 ---
-title: "They Didn't Want Traditional Baby Photos, so They Did This Instead ..."
-description: "Jan and Chase Renegar's \"Baby\" Shoot; Justin Sylvester's Man-ternity Shoot; Dave Engledow (and Alice Bee)"
+title: "They Didn't Want Traditional Baby Photos, so They Did This Instead"
+description: "Who hasn't fallen in love with the gorgeous maternity and newborn baby shots our friends have posted on Facebook (and we've secretly pinned on a…"
 url: "https://funny.allwomenstalk.com/they-didnt-want-traditional-baby-photos-so-they-did-this-instead/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2023-12-14"
 ---
 
-# They Didn't Want Traditional Baby Photos, so They Did This Instead ...
+# They Didn't Want Traditional Baby Photos, so They Did This Instead
 
 Who hasn't fallen in love with the gorgeous maternity and newborn baby shots our friends have posted on Facebook (and we've secretly pinned on a "someday" board on Pinterest)? If you're looking for a new (and hilarious) twist on these traditional shots, read on - three couples have broken the internet with their own takes on the trend.
 
@@ -70,18 +70,18 @@ Have you seen any other non-traditional (and completely hilarious) baby photos? 
 
 ## Related Posts
 
-- [7 Changes to the Way You Use Social Media That We'...](https://apps.allwomenstalk.com/changes-to-the-way-you-use-social-media-that-well-likely-see-in/)
 - [diddy instagram post](https://celebs.allwomenstalk.com/need-some-motivation-here-are-diddys-most-inspiring-instagram-posts/)
-- [7 New Photography Apps That Will Make You Feel lik...](https://apps.allwomenstalk.com/new-photography-apps-that-will-make-you-feel-like-a-pro/)
-- [Weekend Wrap-up: 20 Celeb Insta Posts You Need to ...](https://celebs.allwomenstalk.com/weekend-wrap-up-celeb-insta-posts-you-need-to-see/)
+- [Weekend Wrap-up: 20 Celeb Insta Posts You Need to See](https://celebs.allwomenstalk.com/weekend-wrap-up-celeb-insta-posts-you-need-to-see/)
+- [Prepared to Be Awed: Photographer's Girlfriend Leads Him All around the World](https://love.allwomenstalk.com/prepared-to-be-awed-photographers-girlfriend-leads-him-all-around-the-world/)
+- [Jessica Simpson's Instagram Posts Prove Her Kids Are Ridiculously Cute](https://celebs.allwomenstalk.com/jessica-simpsons-instagram-posts-prove-her-kids-are-ridiculously-cute/)
+- [Photographer's Wife Chases Storms in Stunning Photo Series](https://lifestyle.allwomenstalk.com/photographers-wife-chases-storms-in-stunning-photo-series/)
+- [These Photos of Christian Grey's Family Will You Have You Obsessed](https://movies.allwomenstalk.com/these-photos-of-christian-greys-family-will-you-have-you-obsessed/)
+- [7 New Photography Apps That Will Make You Feel like a Pro](https://apps.allwomenstalk.com/new-photography-apps-that-will-make-you-feel-like-a-pro/)
+- [7 Changes to the Way You Use Social Media That We'll Likely See in 2015](https://apps.allwomenstalk.com/changes-to-the-way-you-use-social-media-that-well-likely-see-in/)
 - [online dating photo tips](https://love.allwomenstalk.com/tips-for-better-online-dating-profile-photos/)
-- [Prepared to Be Awed: Photographer's Girlfriend Lea...](https://love.allwomenstalk.com/prepared-to-be-awed-photographers-girlfriend-leads-him-all-around-the-world/)
-- [Jessica Simpson's Instagram Posts Prove Her Kids A...](https://celebs.allwomenstalk.com/jessica-simpsons-instagram-posts-prove-her-kids-are-ridiculously-cute/)
-- [8 Amazing Puppy Instagram Accounts You Need to Fol...](https://apps.allwomenstalk.com/amazing-puppy-instagram-accounts-you-need-to-follow/)
-- [These Photos of Christian Grey's Family Will You H...](https://movies.allwomenstalk.com/these-photos-of-christian-greys-family-will-you-have-you-obsessed/)
-- [Photographer's Wife Chases Storms in Stunning Phot...](https://lifestyle.allwomenstalk.com/photographers-wife-chases-storms-in-stunning-photo-series/)
-- [A Quirky and Romantic Engagement Shoot: TinyWater ...](https://wedding.allwomenstalk.com/a-quirky-and-romantic-engagement-shoot-tinywater-photography/)
-- [Engagement Shoot: Forever Friends ...](https://wedding.allwomenstalk.com/engagement-shoot-forever-friends/)
+- [8 Amazing Puppy Instagram Accounts You Need to Follow](https://apps.allwomenstalk.com/amazing-puppy-instagram-accounts-you-need-to-follow/)
+- [A Quirky and Romantic Engagement Shoot: TinyWater Photography](https://wedding.allwomenstalk.com/a-quirky-and-romantic-engagement-shoot-tinywater-photography/)
+- [Engagement Shoot: Forever Friends](https://wedding.allwomenstalk.com/engagement-shoot-forever-friends/)
 
 ## Site Information
 

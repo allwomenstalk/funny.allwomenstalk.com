@@ -1,12 +1,12 @@
 ---
-title: "How Your Zodiac Sign Would Handle a Zombie Apocalypse ..."
-description: "Ever wondered how your zodiac sign would handle a zombie apocalypse ? Thanks to the likes of The Walking Dead to 28 Days Later to classics like Night Of The…"
+title: "How Your Zodiac Sign Would Handle a Zombie Apocalypse"
+description: "Ever wondered how your zodiac sign would handle a zombie apocalypse ?"
 url: "https://funny.allwomenstalk.com/how-your-zodiac-sign-would-handle-a-zombie-apocalypse/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-10-19"
 ---
 
-# How Your Zodiac Sign Would Handle a Zombie Apocalypse ...
+# How Your Zodiac Sign Would Handle a Zombie Apocalypse
 
 Ever wondered **how your zodiac sign would handle a zombie apocalypse**? Thanks to the likes of The Walking Dead to 28 Days Later to classics like Night Of The Living Dead, the world has a pretty good idea of what a zombie apocalypse is going to look like should the time ever come! We all love watching the trials and tribulations of these types of shows and movies unfold, and one area of debate always come to the forefront, how exactly do you think you would cope with the insane prospect of a dystopian future filled with murderous zombies? I know it’s something that keeps me awake at night 😊
 
@@ -17,17 +17,17 @@ Here’s the thing, you might like to think that you have an idea of how you wou
 ## Related Posts
 
 - [why we fall in love with the wrong person](https://love.allwomenstalk.com/why-you-fall-in-love-with-the-wrong-people-according-to-your-zodiac-sign/)
+- [while analyzing sonia's features, you noticed that she has a double chin. how can you use makeup to reduce the appearance of her double chin?](https://love.allwomenstalk.com/why-you-ve-never-been-in-love-according-to-your-zodiac-sign/)
+- [The Thing You Need to Overcome to Find Love According to Your Zodiac Sign](https://love.allwomenstalk.com/the-thing-you-need-to-overcome-to-find-love-according-to-your-own-zodiac-sign/)
 - [Which Zodiac Signs Make the Best Couples ?](https://love.allwomenstalk.com/which-zodiac-signs-make-the-best-couples/)
-- [How to Make Your LDR Work According to Your Zodiac...](https://love.allwomenstalk.com/how-to-make-your-ldr-work-according-to-your-zodiac-sign/)
-- [What about Your Zodiac Sign is Holding You Back fr...](https://inspiration.allwomenstalk.com/what-about-your-zodiac-sign-is-holding-you-back-from-living-the-life-you-want/)
-- [Why You Are Unhappy with Your Life According to Yo...](https://inspiration.allwomenstalk.com/why-you-are-unhappy-with-your-life-according-to-your-zodiac-sign/)
-- [The Thing You Need to Overcome to Find Love Accord...](https://love.allwomenstalk.com/the-thing-you-need-to-overcome-to-find-love-according-to-your-own-zodiac-sign/)
-- [Why You Struggle in Relationships According to You...](https://love.allwomenstalk.com/why-you-struggle-in-relationships-according-to-your-zodiac-sign/)
-- [while analyzing sonia's features, you noticed that...](https://love.allwomenstalk.com/why-you-ve-never-been-in-love-according-to-your-zodiac-sign/)
-- [The Place You Should Have Sex This Summer Accordin...](https://love.allwomenstalk.com/the-place-you-should-have-sex-this-summer-according-to-your-zodiac-sign/)
-- [How to Fall in Love with Your Life Again Based on ...](https://inspiration.allwomenstalk.com/how-to-fall-in-love-with-your-life-based-on-your-zodiac-sign/)
-- [The Type of Friend You Are According to Your Zodia...](https://lifestyle.allwomenstalk.com/the-type-of-friend-you-are-according-to-your-zodiac-sign/)
-- [The Ways Your Zodiac Sign Affects Your Relationshi...](https://love.allwomenstalk.com/the-ways-your-zodiac-sign-affects-your-relationship/)
+- [How to Fall in Love with Your Life Again Based on Your Zodiac Sign](https://inspiration.allwomenstalk.com/how-to-fall-in-love-with-your-life-based-on-your-zodiac-sign/)
+- [How to Make Your LDR Work According to Your Zodiac Sign](https://love.allwomenstalk.com/how-to-make-your-ldr-work-according-to-your-zodiac-sign/)
+- [Why You Struggle in Relationships According to Your Zodiac Sign](https://love.allwomenstalk.com/why-you-struggle-in-relationships-according-to-your-zodiac-sign/)
+- [What about Your Zodiac Sign is Holding You Back from Living the Life You Want](https://inspiration.allwomenstalk.com/what-about-your-zodiac-sign-is-holding-you-back-from-living-the-life-you-want/)
+- [The Place You Should Have Sex This Summer According to Your Zodiac Sign](https://love.allwomenstalk.com/the-place-you-should-have-sex-this-summer-according-to-your-zodiac-sign/)
+- [Why You Are Unhappy with Your Life According to Your Zodiac Sign](https://inspiration.allwomenstalk.com/why-you-are-unhappy-with-your-life-according-to-your-zodiac-sign/)
+- [The Type of Friend You Are According to Your Zodiac Sign](https://lifestyle.allwomenstalk.com/the-type-of-friend-you-are-according-to-your-zodiac-sign/)
+- [The Ways Your Zodiac Sign Affects Your Relationship](https://love.allwomenstalk.com/the-ways-your-zodiac-sign-affects-your-relationship/)
 
 ## Site Information
 

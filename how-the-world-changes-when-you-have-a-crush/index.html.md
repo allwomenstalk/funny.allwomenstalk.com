@@ -1,12 +1,12 @@
 ---
-title: "How the World Changes when You Have a Crush ..."
-description: "Texting; Jealousy; Compliments; Waiting; Dates"
+title: "How the World Changes when You Have a Crush"
+description: "College Humor knows what it's like to have a crush. In fact, Allison Strejlau has even illustrated it."
 url: "https://funny.allwomenstalk.com/how-the-world-changes-when-you-have-a-crush/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2020-12-16"
 ---
 
-# How the World Changes when You Have a Crush ...
+# How the World Changes when You Have a Crush
 
 [College Humor](https://bit.ly/1njcbIh) knows what it's like to have a crush. In fact, Allison Strejlau has even illustrated it.
 
@@ -44,18 +44,18 @@ Do you think this is a pretty accurate description of the way you behave when yo
 
 ## Related Posts
 
-- [17 Things That'll Give Away Who You're Crushing on...](https://love.allwomenstalk.com/things-thatll-give-away-who-youre-crushing-on/)
-- [17 Questions to Help You Figure out Where to Go on...](https://love.allwomenstalk.com/questions-thatll-help-you-figure-out-where-to-go-on-a-date/)
-- [17 Things Your BF Should do without Being Asked .....](https://love.allwomenstalk.com/things-your-bf-should-do-without-being-asked/)
-- [how to read flirting signals](https://love.allwomenstalk.com/how-to-read-flirting-signals-from-men-and-women/)
+- [7 Beginners Flirting Tips for Teens New to the Game](https://love.allwomenstalk.com/beginning-flirting-tips-for-teens/)
 - [emojis to use when flirting](https://love.allwomenstalk.com/the-most-effective-emojis-to-use-when-flirting/)
-- [16 True Confessions about First Dates That Will Ma...](https://love.allwomenstalk.com/true-confessions-about-first-dates-that-will-make-you-feel-less-awkward/)
-- [7 Beginners Flirting Tips for Teens New to the Gam...](https://love.allwomenstalk.com/beginning-flirting-tips-for-teens/)
-- [how to improve my dating profile](https://love.allwomenstalk.com/tips-for-enhancing-your-dating-profile/)
+- [17 Things Your BF Should do without Being Asked](https://love.allwomenstalk.com/things-your-bf-should-do-without-being-asked/)
+- [17 Things That'll Give Away Who You're Crushing on](https://love.allwomenstalk.com/things-thatll-give-away-who-youre-crushing-on/)
+- [16 True Confessions about First Dates That Will Make You Feel Less Awkward](https://love.allwomenstalk.com/true-confessions-about-first-dates-that-will-make-you-feel-less-awkward/)
+- [how to read flirting signals](https://love.allwomenstalk.com/how-to-read-flirting-signals-from-men-and-women/)
 - [What Should You Text Back Your Crush?](https://love.allwomenstalk.com/what-should-you-text-back-your-crush/)
-- [How to Guide for Letting Your Man Know He's Your "...](https://love.allwomenstalk.com/how-to-let-him-know-hes-your-person/)
-- [It's Just a Little Crush ...](https://allwomenstalk.com/its-just-a-little-crush/)
-- [9 Adorable Signs That You're Head over Heels in Lo...](https://love.allwomenstalk.com/adorable-signs-that-youre-head-over-heels-in-love/)
+- [how to improve my dating profile](https://love.allwomenstalk.com/tips-for-enhancing-your-dating-profile/)
+- [How to Guide for Letting Your Man Know He's Your "Person" 🤞](https://love.allwomenstalk.com/how-to-let-him-know-hes-your-person/)
+- [17 Questions to Help You Figure out Where to Go on a Date](https://love.allwomenstalk.com/questions-thatll-help-you-figure-out-where-to-go-on-a-date/)
+- [It's Just a Little Crush](https://allwomenstalk.com/its-just-a-little-crush/)
+- [9 Adorable Signs That You're Head over Heels in Love](https://love.allwomenstalk.com/adorable-signs-that-youre-head-over-heels-in-love/)
 
 ## Site Information
 

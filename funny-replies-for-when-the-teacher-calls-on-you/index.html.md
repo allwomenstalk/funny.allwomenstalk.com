@@ -1,12 +1,12 @@
 ---
-title: "9 Funny Replies for when the Teacher Calls on You ..."
-description: "Don't You Already Know?; I Have Bigger Problems to Worry about; I'm More Concerned with Why You Wore That Outfit; That's Not My Name"
+title: "9 Funny Replies for when the Teacher Calls on You"
+description: "Don't you hate when the teacher calls on you when you don't know the answer?"
 url: "https://funny.allwomenstalk.com/funny-replies-for-when-the-teacher-calls-on-you/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-05-17"
 ---
 
-# 9 Funny Replies for when the Teacher Calls on You ...
+# 9 Funny Replies for when the Teacher Calls on You
 
 Don't you hate when the teacher calls on you when you don't know the answer? Not only is it embarrassing, but it can make you feel like you're not as smart as everyone else in the room. It's a crummy feeling that can make you dread coming back to school the next day. In order to avoid that sinking feeling, here are a few [funny replies](https://funny.allwomenstalk.com/funny-replies-for-when-youre-asked-whats-up/) that you can use the next time that the teacher calls on you and you have no idea how to answer the question:
 
@@ -50,18 +50,18 @@ Obviously, these things will get you in trouble, which is why you should probabl
 
 ## Related Posts
 
-- [funny things to say in class](https://funny.allwomenstalk.com/funny-excuses-for-skipping-class/)
-- [hate doesnt know own name](https://lifestyle.allwomenstalk.com/things-you-can-do-if-you-hate-your-name/)
-- [what do drunk texts look like](https://funny.allwomenstalk.com/hysterical-drunk-text-fails/)
-- [crazy things parents text](https://funny.allwomenstalk.com/embarrassing-things-our-parents-say-over-text/)
-- [six word stories funny](https://books.allwomenstalk.com/the-best-6-word-stories-ever-written/)
 - [stuff to tell your boyfriend](https://love.allwomenstalk.com/corny-phrases-hell-actually-love-to-hear/)
-- [use that word lightly](https://lifestyle.allwomenstalk.com/words-you-should-never-use-lightly/)
-- [sherlock holmes catch phrases](https://books.allwomenstalk.com/words-to-steal-from-sherlock-holmes/)
+- [six word stories funny](https://books.allwomenstalk.com/the-best-6-word-stories-ever-written/)
+- [what do drunk texts look like](https://funny.allwomenstalk.com/hysterical-drunk-text-fails/)
+- [hate doesnt know own name](https://lifestyle.allwomenstalk.com/things-you-can-do-if-you-hate-your-name/)
+- [funny things to say in class](https://funny.allwomenstalk.com/funny-excuses-for-skipping-class/)
 - [united kingdom accent](https://lifestyle.allwomenstalk.com/how-to-fake-a-british-accent/)
 - [brown food names](https://food.allwomenstalk.com/food-names-youve-been-saying-wrong/)
-- [8 Reasons Teachers Rule ...](https://parenting.allwomenstalk.com/reasons-teachers-rule/)
-- [7 Tips on Being a Substitute Teacher ...](https://allwomenstalk.com/7-tips-on-being-a-substitute-teacher/)
+- [use that word lightly](https://lifestyle.allwomenstalk.com/words-you-should-never-use-lightly/)
+- [sherlock holmes catch phrases](https://books.allwomenstalk.com/words-to-steal-from-sherlock-holmes/)
+- [crazy things parents text](https://funny.allwomenstalk.com/embarrassing-things-our-parents-say-over-text/)
+- [8 Reasons Teachers Rule](https://parenting.allwomenstalk.com/reasons-teachers-rule/)
+- [7 Tips on Being a Substitute Teacher](https://allwomenstalk.com/7-tips-on-being-a-substitute-teacher/)
 
 ## Site Information
 

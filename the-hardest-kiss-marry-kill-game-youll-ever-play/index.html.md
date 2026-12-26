@@ -1,12 +1,12 @@
 ---
-title: "The Hardest Kiss, Marry, Kill Game You'll Ever Play ..."
-description: "Nicolas Cage, John Travolta, Tom Cruise; Justin Bieber, Robin Thicke, Shia Labeouf; Steve Buscemi, Donald Trump, Kanye West"
+title: "The Hardest Kiss, Marry, Kill Game You'll Ever Play"
+description: "Normally when you play Kiss, Marry, Kill, your friends will think of the hottest celebrities around in order to make your decision difficult."
 url: "https://funny.allwomenstalk.com/the-hardest-kiss-marry-kill-game-youll-ever-play/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2023-03-10"
 ---
 
-# The Hardest Kiss, Marry, Kill Game You'll Ever Play ...
+# The Hardest Kiss, Marry, Kill Game You'll Ever Play
 
 Normally when you play Kiss, Marry, Kill, your friends will think of the [hottest celebrities](https://allwomenstalk.com/10-sexiest-women-celebrities/) around in order to make your decision difficult. However, it can be much more fun when you have to pick from three celebrities that you wouldn't really want to be around. That's why these are the hardest Kiss, Marry, Kill games you'll ever play:
 
@@ -42,18 +42,18 @@ Kiss, Marry, Kill is a great game to play with your friends at your next sleepov
 
 ## Related Posts
 
-- [death valley ufo](https://lifestyle.allwomenstalk.com/weird-ancient-alien-myths-that-will-not-let-you-sleep-at-night/)
-- [dowager countess downton abbey memes](https://movies.allwomenstalk.com/down-about-the-end-of-downton-abbey-steal-these-dowager-quotes-so-the-series-lives-on/)
 - [short faced bear vs t rex](https://lifestyle.allwomenstalk.com/wait-till-you-see-these-giant-animals-that-succeeded-the-dinosaurs/)
-- [phobias list](https://lifestyle.allwomenstalk.com/eek-these-phobia-infographics-might-freak-you-out/)
 - [toronto bungee jumping](https://travel.allwomenstalk.com/get-ready-to-scream-the-most-spine-tingling-bungee-jumps-in-the-world/)
+- [weird things to send to your friend](https://funny.allwomenstalk.com/weird-wacky-things-all-best-friends-do/)
+- [death valley ufo](https://lifestyle.allwomenstalk.com/weird-ancient-alien-myths-that-will-not-let-you-sleep-at-night/)
+- [phobias list](https://lifestyle.allwomenstalk.com/eek-these-phobia-infographics-might-freak-you-out/)
 - [awesome creations](https://lifestyle.allwomenstalk.com/is-this-americas-great-artist-the-awesome-creations-of-jeff-koons/)
+- [meaning of goosebumps](https://lifestyle.allwomenstalk.com/things-that-are-sure-to-give-you-goosebumps/)
+- [dowager countess downton abbey memes](https://movies.allwomenstalk.com/down-about-the-end-of-downton-abbey-steal-these-dowager-quotes-so-the-series-lives-on/)
 - [attempt to fly](https://travel.allwomenstalk.com/here-are-the-failed-flight-attempts-humanity-will-always-remember/)
 - [nocholas hoult](https://movies.allwomenstalk.com/news-harry-potter-fans-have-been-waiting-for/)
-- [weird things to send to your friend](https://funny.allwomenstalk.com/weird-wacky-things-all-best-friends-do/)
-- [meaning of goosebumps](https://lifestyle.allwomenstalk.com/things-that-are-sure-to-give-you-goosebumps/)
-- [Valentine's Tragedy ...](https://allwomenstalk.com/valentines-tragedy/)
-- [The Times We All Love to Be Kissed ...](https://love.allwomenstalk.com/best-times-to-be-kissed-by-your-partner/)
+- [Valentine's Tragedy](https://allwomenstalk.com/valentines-tragedy/)
+- [The Times We All Love to Be Kissed](https://love.allwomenstalk.com/best-times-to-be-kissed-by-your-partner/)
 
 ## Site Information
 

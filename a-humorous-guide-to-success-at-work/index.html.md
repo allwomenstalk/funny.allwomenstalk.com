@@ -1,12 +1,12 @@
 ---
-title: "A Humorous Guide to Success at Work ..."
-description: "Pile Your Desk High with Paperwork; Never Leave Your Desk without a Bunch of Files; Take an Imaginary Call"
+title: "A Humorous Guide to Success at Work"
+description: "So you want to get on at work? Or at least you want to get through a working day without anyone noticing that you’re not actually doing anything."
 url: "https://funny.allwomenstalk.com/a-humorous-guide-to-success-at-work/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2023-09-08"
 ---
 
-# A Humorous Guide to Success at Work ...
+# A Humorous Guide to Success at Work
 
 So you want to get on at work? Or at least you want to get through a working day without anyone noticing that you’re not actually doing anything. As the saying goes, hard work never killed anybody but why take a chance? So follow some of these very tongue-in-cheek tips and convince your colleagues and your boss that you’re the most productive employee in the entire organization.
 
@@ -40,18 +40,18 @@ Slacking is a tough job but someone has to do it. Otherwise, they might actually
 
 ## Related Posts
 
-- [What to do 🤔 before a Job Interview ...](https://money.allwomenstalk.com/what-to-do-before-a-job-interview/)
-- [Office Disease - How to Build a Career and Not Gai...](https://weightloss.allwomenstalk.com/office-disease-how-to-build-a-career-and-not-gain-extra-pounds/)
-- [The Rules for Designing a Winning ⭐️ Resume ...](https://money.allwomenstalk.com/the-rules-for-designing-a-winning-resume/)
-- [How to Be Your Own Boss by 25 ...](https://money.allwomenstalk.com/how-to-be-your-own-boss-by/)
+- [Office Disease - How to Build a Career and Not Gain Extra Pounds](https://weightloss.allwomenstalk.com/office-disease-how-to-build-a-career-and-not-gain-extra-pounds/)
+- [The Rules for Designing a Winning ⭐️ Resume](https://money.allwomenstalk.com/the-rules-for-designing-a-winning-resume/)
 - [characteristics of a hunter](https://money.allwomenstalk.com/characteristics-of-a-successful-job-hunter/)
-- [The 7 Essential Traits You Need to Be Your Own Bos...](https://money.allwomenstalk.com/the-essential-traits-you-need-to-be-your-own-boss/)
-- [Tips for Finding a Job after College ...](https://money.allwomenstalk.com/tips-for-finding-a-job-after-college/)
-- [6 Things That Job Hunters do That Piss off Recruit...](https://money.allwomenstalk.com/things-that-job-hunters-do-that-piss-off-recruiters/)
-- [7 Simple Ways to Enhance Your Business Productivit...](https://money.allwomenstalk.com/simple-ways-to-enhance-your-business-productivity/)
+- [What to do 🤔 before a Job Interview](https://money.allwomenstalk.com/what-to-do-before-a-job-interview/)
+- [6 Things That Job Hunters do That Piss off Recruiters](https://money.allwomenstalk.com/things-that-job-hunters-do-that-piss-off-recruiters/)
+- [7 Simple Ways to Enhance Your Business Productivity](https://money.allwomenstalk.com/simple-ways-to-enhance-your-business-productivity/)
 - [finding a job in london](https://money.allwomenstalk.com/tips-for-finding-a-job-in-london/)
-- [7 Simple Secrets of Success ...](https://lifestyle.allwomenstalk.com/simple-secrets-of-success/)
-- [8 Great Tips to Look Professional at Work ...](https://fashion.allwomenstalk.com/8-great-tips-to-look-professional-at-work/)
+- [The 7 Essential Traits You Need to Be Your Own Boss](https://money.allwomenstalk.com/the-essential-traits-you-need-to-be-your-own-boss/)
+- [Tips for Finding a Job after College](https://money.allwomenstalk.com/tips-for-finding-a-job-after-college/)
+- [How to Be Your Own Boss by 25](https://money.allwomenstalk.com/how-to-be-your-own-boss-by/)
+- [7 Simple Secrets of Success](https://lifestyle.allwomenstalk.com/simple-secrets-of-success/)
+- [8 Great Tips to Look Professional at Work](https://fashion.allwomenstalk.com/8-great-tips-to-look-professional-at-work/)
 
 ## Site Information
 

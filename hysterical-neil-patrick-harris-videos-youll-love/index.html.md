@@ -1,12 +1,12 @@
 ---
-title: "7 Hysterical Neil Patrick Harris Videos You'll Love ..."
-description: "Reenacting the Oscars with Ellen; Singing with Hugh Jackman; Running with Billy on the Street; Bollywood from Neil's Puppet Dreams"
+title: "7 Hysterical Neil Patrick Harris Videos You'll Love"
+description: "There are Neil Patrick Harris videos that will make you fall in love with him, if you haven't already done so."
 url: "https://funny.allwomenstalk.com/hysterical-neil-patrick-harris-videos-youll-love/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Hysterical Neil Patrick Harris Videos You'll Love ...
+# 7 Hysterical Neil Patrick Harris Videos You'll Love
 
 There are Neil Patrick Harris videos that will make you fall in love with him, if you haven't already done so. Whether he's on stage hosting, or sitting down during a television interview, he knows exactly what to say and do. He steals the spotlight in every situation, and he deserves the attention. If there's any doubt in your mind that he's not the greatest guy out there, here are some Neil Patrick Harris videos that will prove how legendary he is:
 
@@ -42,18 +42,18 @@ NPH is a legendary actor, singer, dancer, host, magician, father--the list goes 
 
 ## Related Posts
 
-- [ps4 games list 2014](https://lifestyle.allwomenstalk.com/ps4-games-we-cant-wait-for-this-year/)
-- [7 dates with a guy](https://love.allwomenstalk.com/disastrous-dates-weve-all-had/)
 - [daniel howell shirtless](https://funny.allwomenstalk.com/funniest-dan-and-phil-videos-on-youtube/)
-- [who was a in pll books](https://books.allwomenstalk.com/pretty-little-liars-characters-and-how-they-differ-between-the-show-and-books/)
-- [monica frizzy hair meme](https://movies.allwomenstalk.com/times-weve-all-been-one-of-the-f-r-i-e-n-d-s-characters/)
-- [i wish fictional characters were real](https://movies.allwomenstalk.com/fictional-characters-we-wish-were-real/)
 - [dante 9 circles of hell](https://books.allwomenstalk.com/circles-of-hell-from-dantes-inferno/)
 - [greek cyclopes](https://books.allwomenstalk.com/creatures-from-greek-mythology/)
+- [i wish fictional characters were real](https://movies.allwomenstalk.com/fictional-characters-we-wish-were-real/)
+- [ps4 games list 2014](https://lifestyle.allwomenstalk.com/ps4-games-we-cant-wait-for-this-year/)
+- [who was a in pll books](https://books.allwomenstalk.com/pretty-little-liars-characters-and-how-they-differ-between-the-show-and-books/)
+- [monica frizzy hair meme](https://movies.allwomenstalk.com/times-weve-all-been-one-of-the-f-r-i-e-n-d-s-characters/)
 - [jimmy kimmel's sidekick](https://movies.allwomenstalk.com/hilarious-segments-from-jimmy-kimmel-live/)
+- [7 dates with a guy](https://love.allwomenstalk.com/disastrous-dates-weve-all-had/)
 - [what is the most hated day](https://funny.allwomenstalk.com/of-the-worst-days-in-a-month/)
-- [7 Music Videos You Will Love ...](https://lifestyle.allwomenstalk.com/music-videos-you-will-love/)
-- [7 of My Favorite Funny Youtube Videos ...](https://7fun.net/7-of-my-favorite-funny-youtube-videos/)
+- [7 Music Videos You Will Love](https://lifestyle.allwomenstalk.com/music-videos-you-will-love/)
+- [7 of My Favorite Funny Youtube Videos](https://7fun.net/7-of-my-favorite-funny-youtube-videos/)
 
 ## Site Information
 

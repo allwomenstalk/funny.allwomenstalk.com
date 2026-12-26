@@ -1,12 +1,12 @@
 ---
-title: "Watch These Hilarious Pranks to Brighten Your Day ..."
-description: "Office Fumigation Prank ⚠️ 💀 🐜; Supermarket Checkout Prank 🍒 🍎 🍌; McDonalds Order Prank 🍟 🍷 🍔; Store Mannequin Prank 🚪 🏃 💃"
+title: "Watch These Hilarious Pranks to Brighten Your Day"
+description: "These hilarious prank videos will be sure to brighten your day after a bad day at work!"
 url: "https://funny.allwomenstalk.com/watch-these-hilarious-pranks-to-brighten-your-day/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# Watch These Hilarious Pranks to Brighten Your Day ...
+# Watch These Hilarious Pranks to Brighten Your Day
 
 These hilarious prank videos will be sure to brighten your day after a bad day at work! These are just a few pranks by New Zealand comedians Jono and Ben (who have heaps of laughs on their TV show) so join in on the classic New Zealand sense of humour and watch all of these funny pranks unravel over just a short couple of minutes each! 😄 ✌️ ❤️ ✨
 
@@ -44,18 +44,18 @@ In the second part of London's fake news, Olivia Lee continues her questioning o
 
 ## Related Posts
 
-- [best short series](https://movies.allwomenstalk.com/mini-series-to-binge-watch/)
+- [short stories from hogwarts of heroism, hardship and dangerous hobbies](https://books.allwomenstalk.com/just-jk-hogwarts-is-back-on-our-radar-and-heres-the-magical/)
+- [calculus videos](https://lifestyle.allwomenstalk.com/videos-in-which-a-hot-guy-completely-covers-your-calculus-i-save-it-now/)
+- [why did he ghost me](https://love.allwomenstalk.com/what-happens-when-mr-ghost-is-back/)
+- [riche stylo eye enchanted](https://lifestyle.allwomenstalk.com/real-life-enchanted-roses-just-like-beauty-and-the-beast/)
+- [jack nicholson's birthday](https://celebs.allwomenstalk.com/lets-celebrate-jack-nicholsons-80th-birthday/)
+- [lowkey fangirling](https://celebs.allwomenstalk.com/the-stages-of-being-a-fangirl-only-hard-core-fans-can-relate-to/)
 - [on screen kisses](https://movies.allwomenstalk.com/epic-on-screen-kisses-to-hit-you-in-the-feels/)
 - [provocative stories](https://books.allwomenstalk.com/a-short-story-provocative-part-one/)
-- [why did he ghost me](https://love.allwomenstalk.com/what-happens-when-mr-ghost-is-back/)
-- [lowkey fangirling](https://celebs.allwomenstalk.com/the-stages-of-being-a-fangirl-only-hard-core-fans-can-relate-to/)
-- [short stories from hogwarts of heroism, hardship a...](https://books.allwomenstalk.com/just-jk-hogwarts-is-back-on-our-radar-and-heres-the-magical/)
-- [calculus videos](https://lifestyle.allwomenstalk.com/videos-in-which-a-hot-guy-completely-covers-your-calculus-i-save-it-now/)
+- [best short series](https://movies.allwomenstalk.com/mini-series-to-binge-watch/)
 - [shelly knotek movie where to watch](https://lifestyle.allwomenstalk.com/podcasts-about-true-crimes/)
-- [jack nicholson's birthday](https://celebs.allwomenstalk.com/lets-celebrate-jack-nicholsons-80th-birthday/)
-- [riche stylo eye enchanted](https://lifestyle.allwomenstalk.com/real-life-enchanted-roses-just-like-beauty-and-the-beast/)
-- [8 DIY Rainbow Projects That Are Sure to Make You S...](https://diy.allwomenstalk.com/diy-rainbow-projects-that-are-sure-to-make-you-smile/)
-- [15 Fun Ways to Surprise Your Best Friend and Make ...](https://lifestyle.allwomenstalk.com/ways-to-surprise-your-best-friend-that-will-make-her-day/)
+- [8 DIY Rainbow Projects That Are Sure to Make You Smile](https://diy.allwomenstalk.com/diy-rainbow-projects-that-are-sure-to-make-you-smile/)
+- [15 Fun Ways to Surprise Your Best Friend and Make Her Day](https://lifestyle.allwomenstalk.com/ways-to-surprise-your-best-friend-that-will-make-her-day/)
 
 ## Site Information
 

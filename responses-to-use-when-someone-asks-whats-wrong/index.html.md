@@ -1,12 +1,12 @@
 ---
-title: "17 Responses to Someone Asking What's Wrong ..."
-description: "The Fact That I Have Resting Bitch Face; Do You Want a List?; There’s Trouble Back on My Home Planet; You Should Know; How Much I Care"
+title: "17 Responses to Someone Asking What's Wrong"
+description: "Don't you hate when you're just sitting around, minding your own business, and someone walks up to you and asks what's wrong."
 url: "https://funny.allwomenstalk.com/responses-to-use-when-someone-asks-whats-wrong/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2024-03-03"
 ---
 
-# 17 Responses to Someone Asking What's Wrong ...
+# 17 Responses to Someone Asking What's Wrong
 
 Don't you hate when you're just sitting around, minding your own business, and someone walks up to you and asks what's wrong. If you're actually in a good mood that day, you'll be insulted. Even if they hit the nail on the head and you're genuinely upset, you probably won't want to talk about it. So here are a few responses to use the next time someone asks you what's wrong:
 
@@ -116,18 +116,18 @@ Now you'll be able to put nosy people in their place. What do you usually say wh
 
 ## Related Posts
 
-- [finger trampoline tattoo](https://beauty.allwomenstalk.com/questions-girls-thinking-of-getting-their-first-tattoo-should-ask-themselves/)
 - [bras for bell shape](https://beauty.allwomenstalk.com/whats-your-breast-shape/)
+- [i trust my boyfriend](https://love.allwomenstalk.com/should-i-trust-my-boyfriend-around-my-friends/)
+- [yours pyjamas](https://fashion.allwomenstalk.com/what-do-your-pajamas-say-about-you/)
 - [what is an old soul personality](https://lifestyle.allwomenstalk.com/are-you-actually-an-old-soul-in-disguise/)
 - [new person in friend group](https://lifestyle.allwomenstalk.com/are-you-the-brutally-honest-person-in-your-friend-group/)
-- [crying watching tv](https://movies.allwomenstalk.com/did-you-know-crying-during-movies-means-youre-a-stronger-person/)
-- [i trust my boyfriend](https://love.allwomenstalk.com/should-i-trust-my-boyfriend-around-my-friends/)
+- [style quotes in english](https://fashion.allwomenstalk.com/what-does-your-fashion-style-say-about-you/)
+- [finger trampoline tattoo](https://beauty.allwomenstalk.com/questions-girls-thinking-of-getting-their-first-tattoo-should-ask-themselves/)
 - [symptoms of nomofobia](https://lifestyle.allwomenstalk.com/do-you-have-the-symptoms-of-nomophobia/)
 - [cohost snao](https://apps.allwomenstalk.com/you-can-be-our-next-snapchat-co-host-see-how/)
-- [style quotes in english](https://fashion.allwomenstalk.com/what-does-your-fashion-style-say-about-you/)
-- [yours pyjamas](https://fashion.allwomenstalk.com/what-do-your-pajamas-say-about-you/)
-- [7 of Women's Most Puzzling Behaviors Explained ...](https://love.allwomenstalk.com/of-womens-most-puzzling-behaviors-explained/)
-- [7 Things That Make Guys Upset ...](https://allwomenstalk.com/7-things-that-make-guys-upset/)
+- [crying watching tv](https://movies.allwomenstalk.com/did-you-know-crying-during-movies-means-youre-a-stronger-person/)
+- [7 of Women's Most Puzzling Behaviors Explained](https://love.allwomenstalk.com/of-womens-most-puzzling-behaviors-explained/)
+- [7 Things That Make Guys Upset](https://allwomenstalk.com/7-things-that-make-guys-upset/)
 
 ## Site Information
 

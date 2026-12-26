@@ -1,12 +1,12 @@
 ---
-title: "9 Funny Videos of Benedict Cumberbatch ..."
-description: "Pranks on Set; Detective Test; Opinion on His Looks; Debate about Dragons; Pronunciation of Smaug"
+title: "9 Funny Videos of Benedict Cumberbatch"
+description: "There are dozens of videos of Benedict Cumberbatch, the cutie that has starred in Sherlock, Star Trek Into Darkness, The Hobbit, and countless other films."
 url: "https://funny.allwomenstalk.com/funny-videos-of-benedict-cumberbatch/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Funny Videos of Benedict Cumberbatch ...
+# 9 Funny Videos of Benedict Cumberbatch
 
 There are dozens of videos of Benedict Cumberbatch, the cutie that has starred in Sherlock, Star Trek Into Darkness, The Hobbit, and countless other films. You've seen how talented he can be on screen, but have you ever watched his adorableness during interviews? Here are some funny videos of Benedict Cumberbatch that will make you love him even more--if that's possible.
 
@@ -50,18 +50,18 @@ Benedict is a lovable guy who knows how to make others smile. If you've never se
 
 ## Related Posts
 
-- [funny problems to have](https://funny.allwomenstalk.com/most-hilarious-first-world-problems/)
-- [craziest sport](https://fitness.allwomenstalk.com/craziest-sports-that-really-exist/)
-- [carnival ride names](https://lifestyle.allwomenstalk.com/classic-carnival-rides-we-cant-get-enough-of/)
-- [24 moments](https://movies.allwomenstalk.com/24-moments-that-will-get-you-pumped-for-24-live-another-day/)
-- [disney movie conspiracy theory](https://movies.allwomenstalk.com/craziest-disney-conspiracy-theories/)
-- [ghosts videos](https://movies.allwomenstalk.com/ghost-videos-on-youtube-that-cant-be-explained/)
 - [loreal color riche le stylo smoky with a twist](https://lifestyle.allwomenstalk.com/unexpected-stories-behind-famous-logos/)
+- [carnival ride names](https://lifestyle.allwomenstalk.com/classic-carnival-rides-we-cant-get-enough-of/)
+- [funny problems to have](https://funny.allwomenstalk.com/most-hilarious-first-world-problems/)
+- [disney movie conspiracy theory](https://movies.allwomenstalk.com/craziest-disney-conspiracy-theories/)
+- [kellyandryan com recipes](https://movies.allwomenstalk.com/classic-tv-couples-from-the-office/)
 - [bizarre state laws](https://lifestyle.allwomenstalk.com/bizarre-state-laws-that-are-still-on-the-books/)
 - [shows we watched as a kid](https://movies.allwomenstalk.com/childhood-tv-shows-that-will-make-you-reminisce/)
-- [kellyandryan com recipes](https://movies.allwomenstalk.com/classic-tv-couples-from-the-office/)
-- [9 Very Brainy Movie Stars ...](https://movies.allwomenstalk.com/very-brainy-movie-stars/)
-- [11 Hilarious Harry Potter Parody Videos ...](https://movies.allwomenstalk.com/hilarious-harry-potter-parody-videos/)
+- [craziest sport](https://fitness.allwomenstalk.com/craziest-sports-that-really-exist/)
+- [ghosts videos](https://movies.allwomenstalk.com/ghost-videos-on-youtube-that-cant-be-explained/)
+- [24 moments](https://movies.allwomenstalk.com/24-moments-that-will-get-you-pumped-for-24-live-another-day/)
+- [9 Very Brainy Movie Stars](https://movies.allwomenstalk.com/very-brainy-movie-stars/)
+- [11 Hilarious Harry Potter Parody Videos](https://movies.allwomenstalk.com/hilarious-harry-potter-parody-videos/)
 
 ## Site Information
 

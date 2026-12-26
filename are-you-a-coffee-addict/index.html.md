@@ -1,12 +1,12 @@
 ---
-title: "Are You a Coffee Addict? ..."
-description: "You Own More Coffee Mugs than Shoes; Everyone KNOWS; The Barista; The Smell Makes Your Mouth Water; The Prep"
+title: "Are You a Coffee Addict?"
+description: "Chances are, you already know if coffee owns you - but just in case you're still in the \"I can quit anytime I want\" denial phase of your coffee…"
 url: "https://funny.allwomenstalk.com/are-you-a-coffee-addict/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Are You a Coffee Addict? ...
+# Are You a Coffee Addict?
 
 Chances are, you already know if coffee owns you - but just in case you're still in the "I can quit anytime I want" denial phase of your coffee addiction, here's a handy list that might finally convince you.
 
@@ -42,18 +42,18 @@ So... now that you've read through this list, cup of coffee in hand, how addicte
 
 ## Related Posts
 
-- [loreal color riche stylo smoky glistening](https://love.allwomenstalk.com/whats-your-dating-personality/)
-- [why is valentine's day overrated](https://love.allwomenstalk.com/ways-valentines-day-is-overrated/)
-- [whats my real age](https://lifestyle.allwomenstalk.com/quiz-whats-your-real-age/)
-- [Are You Making Any Massive Mistakes in the Shower?...](https://beauty.allwomenstalk.com/mistakes-youre-making-in-the-shower/)
 - [Does Your Boyfriend Secretly Want You to Dump Him?](https://love.allwomenstalk.com/signs-your-boyfriend-wants-you-to-dump-him/)
+- [Are You Making Any Massive Mistakes in the Shower?](https://beauty.allwomenstalk.com/mistakes-youre-making-in-the-shower/)
+- [whats my real age](https://lifestyle.allwomenstalk.com/quiz-whats-your-real-age/)
+- [why is valentine's day overrated](https://love.allwomenstalk.com/ways-valentines-day-is-overrated/)
+- [loreal color riche stylo smoky glistening](https://love.allwomenstalk.com/whats-your-dating-personality/)
+- [Are You in a Dating Rut?](https://love.allwomenstalk.com/are-you-in-a-dating-rut/)
+- [Are You Wearing the Right Foundation?](https://makeup.allwomenstalk.com/are-you-wearing-the-right-foundation/)
 - [What do These Inkblots Say about You?](https://lifestyle.allwomenstalk.com/what-do-these-inkblots-say-about-you/)
 - [dancing in the 90s](https://music.allwomenstalk.com/which-90s-dance-are-you/)
 - [MASH: What's Your Dream Home?](https://lifestyle.allwomenstalk.com/mash-whats-your-dream-home/)
-- [Are You in a Dating Rut?](https://love.allwomenstalk.com/are-you-in-a-dating-rut/)
-- [Are You Wearing the Right Foundation?](https://makeup.allwomenstalk.com/are-you-wearing-the-right-foundation/)
-- [Drinking Coffee Elsewhere » Folgers Gourmet Blends...](https://allwomenstalk.com/drinking-coffee-elsewhere-folgers-gourmet-blends-so-what/)
-- [These Facts May Make You Rethink Your Junk Food Cr...](https://food.allwomenstalk.com/trivia-and-facts-about-junk-food-that-will-cause-a-rethink/)
+- [Drinking Coffee Elsewhere » Folgers Gourmet Blends » so What?](https://allwomenstalk.com/drinking-coffee-elsewhere-folgers-gourmet-blends-so-what/)
+- [These Facts May Make You Rethink Your Junk Food Cravings](https://food.allwomenstalk.com/trivia-and-facts-about-junk-food-that-will-cause-a-rethink/)
 
 ## Site Information
 

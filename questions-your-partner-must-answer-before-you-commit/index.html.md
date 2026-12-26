@@ -1,12 +1,12 @@
 ---
-title: "7 Questions Your Partner Must Answer before You Commit ..."
-description: "Which Hogwarts House?; Do You Have Netflix?; Do You Scream during Football?; Cats or Dogs?; What Are Your Sleeping Habits?"
+title: "7 Questions Your Partner Must Answer before You Commit"
+description: "There are certain questions your partner must answer before your relationship develops, like what their view is on marriage and children."
 url: "https://funny.allwomenstalk.com/questions-your-partner-must-answer-before-you-commit/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Questions Your Partner Must Answer before You Commit ...
+# 7 Questions Your Partner Must Answer before You Commit
 
 There are certain questions your partner must answer before your relationship develops, like what their view is on marriage and children. Of course, there are other subjects that are just as important to bring up. They may not seem all that essential, but they can make or break your relationship. If you want to make sure your partner’s right for you, here are the real questions your partner must answer:
 
@@ -42,18 +42,18 @@ Before you agree to marry someone or move in together, make sure you know enough
 
 ## Related Posts
 
-- [7 Things Every Single Person Should Know about Onl...](https://love.allwomenstalk.com/things-every-single-person-should-know-about-online-dating/)
-- [7 Points in Favor of  Pre-Marital Counseling ...](https://wedding.allwomenstalk.com/points-in-favor-of-taking-pre-marital-counseling/)
-- [7 Best Times to Be in a Relationship ...](https://funny.allwomenstalk.com/best-times-to-be-in-a-relationship/)
-- [7 Ways to Make Your Relationship Stronger ...](https://love.allwomenstalk.com/ways-to-make-your-relationship-stronger-2/)
-- [7 Ways the Dating Game Changes as You Get Older .....](https://love.allwomenstalk.com/ways-the-dating-game-changes-as-you-get-older/)
-- [7 Dating Sins to Stop Committing Right Now ...](https://love.allwomenstalk.com/dating-sins-to-stop-committing-right-now-2/)
-- [7 Things to Look for when Choosing a Running Partn...](https://running.allwomenstalk.com/things-to-look-for-when-choosing-a-running-partner/)
-- [7 Very Popular Myths about Relationships That Aren...](https://love.allwomenstalk.com/very-popular-myths-about-relationships-that-arent-true/)
+- [7 Ways to Make Your Relationship Stronger](https://love.allwomenstalk.com/ways-to-make-your-relationship-stronger-2/)
+- [7 Things to Look for when Choosing a Running Partner](https://running.allwomenstalk.com/things-to-look-for-when-choosing-a-running-partner/)
+- [7 Dating Sins to Stop Committing Right Now](https://love.allwomenstalk.com/dating-sins-to-stop-committing-right-now-2/)
 - [why can't i get a boyfriend](https://love.allwomenstalk.com/things-that-getting-a-boyfriend-wont-fix/)
-- [7 Toxic Relationship Habits That do More Damage th...](https://love.allwomenstalk.com/toxic-relationship-habits-that-do-more-damage-than-you-think/)
-- [8 Things You Should Talk about before Marriage ...](https://allwomenstalk.com/things-you-should-talk-about-before-marriage/)
-- [7 Substantial Talks You Should Have before Moving ...](https://love.allwomenstalk.com/substantial-talks-you-should-have-before-moving-in-together/)
+- [7 Points in Favor of  Pre-Marital Counseling](https://wedding.allwomenstalk.com/points-in-favor-of-taking-pre-marital-counseling/)
+- [7 Toxic Relationship Habits That do More Damage than You Think](https://love.allwomenstalk.com/toxic-relationship-habits-that-do-more-damage-than-you-think/)
+- [7 Best Times to Be in a Relationship](https://funny.allwomenstalk.com/best-times-to-be-in-a-relationship/)
+- [7 Ways the Dating Game Changes as You Get Older](https://love.allwomenstalk.com/ways-the-dating-game-changes-as-you-get-older/)
+- [7 Things Every Single Person Should Know about Online Dating](https://love.allwomenstalk.com/things-every-single-person-should-know-about-online-dating/)
+- [7 Very Popular Myths about Relationships That Aren't True](https://love.allwomenstalk.com/very-popular-myths-about-relationships-that-arent-true/)
+- [8 Things You Should Talk about before Marriage](https://allwomenstalk.com/things-you-should-talk-about-before-marriage/)
+- [7 Substantial Talks You Should Have before Moving in Together](https://love.allwomenstalk.com/substantial-talks-you-should-have-before-moving-in-together/)
 
 ## Site Information
 

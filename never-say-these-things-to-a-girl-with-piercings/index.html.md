@@ -1,12 +1,12 @@
 ---
-title: "Never Say These 7 Things to a Girl with Piercings ..."
-description: "I Would Never Date a Girl with Piercings; Did That Hurt?; Can You Eat with That in?; Why Did You do That to Yourself?; You'll Never Get a Job"
+title: "Never Say These 7 Things to a Girl with Piercings"
+description: "You love your piercings. Unfortunately, the rest of the world doesn't feel the same."
 url: "https://funny.allwomenstalk.com/never-say-these-things-to-a-girl-with-piercings/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# Never Say These 7 Things to a Girl with Piercings ...
+# Never Say These 7 Things to a Girl with Piercings
 
 You love your piercings. Unfortunately, the rest of the world doesn't feel the same. That's why [Seventeen](https://www.seventeen.com/fashion/a35892/things-never-say-girl-with-piercings/) has created a list of things that women with piercings are tired of hearing.
 
@@ -55,18 +55,18 @@ What do you hate hearing about your piercings?
 
 ## Related Posts
 
+- [overrated things in society](https://lifestyle.allwomenstalk.com/overrated-things-we-should-stop-romanticizing/)
 - [cliche advice](https://love.allwomenstalk.com/love-advice-cliches-that-you-shouldnt-actually-follow/)
-- [what makes someone nosey](https://apps.allwomenstalk.com/types-of-people-you-should-un-friend-on-facebook/)
-- [what not to talk about on a first date](https://love.allwomenstalk.com/never-talk-about-these-things-during-a-first-date/)
+- [things to do while drunk with friends](https://health.allwomenstalk.com/things-you-should-never-do-while-drunk/)
 - [cool girl definition](https://love.allwomenstalk.com/cool-girl-traits-you-dont-want-to-have/)
 - [sexual couple questions](https://love.allwomenstalk.com/never-ask-a-same-sex-couple-these-ridiculous-questions/)
-- [overrated things in society](https://lifestyle.allwomenstalk.com/overrated-things-we-should-stop-romanticizing/)
 - [how to complain to your boyfriend](https://love.allwomenstalk.com/complaints-you-shouldnt-have-about-your-boyfriend/)
-- [things to do while drunk with friends](https://health.allwomenstalk.com/things-you-should-never-do-while-drunk/)
 - [can i lie in my resume](https://money.allwomenstalk.com/things-you-should-never-lie-about-on-a-resume/)
+- [what not to talk about on a first date](https://love.allwomenstalk.com/never-talk-about-these-things-during-a-first-date/)
+- [what makes someone nosey](https://apps.allwomenstalk.com/types-of-people-you-should-un-friend-on-facebook/)
 - [don't let him in](https://love.allwomenstalk.com/dont-let-him-in-your-pants-if-he-does-these-things/)
-- [7 Worst Tattoos That You Should Never Get ...](https://lifestyle.allwomenstalk.com/worst-tattoos-that-you-should-never-get/)
-- [Don't Say It! Top Ten Lines a Woman Should Never H...](https://allwomenstalk.com/top-ten-lines-a-woman-should-never-hear-from-you/)
+- [7 Worst Tattoos That You Should Never Get](https://lifestyle.allwomenstalk.com/worst-tattoos-that-you-should-never-get/)
+- [Don't Say It! Top Ten Lines a Woman Should Never Hear from You](https://allwomenstalk.com/top-ten-lines-a-woman-should-never-hear-from-you/)
 
 ## Site Information
 

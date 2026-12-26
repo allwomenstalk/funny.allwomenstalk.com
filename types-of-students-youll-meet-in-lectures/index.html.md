@@ -1,12 +1,12 @@
 ---
-title: "11 Types of Students You'll Meet in Lectures ..."
-description: "The One That Spent Five Hours Doing Her Hair and Ten Minutes Doing Her Essays"
+title: "11 Types of Students You'll Meet in Lectures"
+description: "When you’re in college, you’re going to meet lots of different types of student. You will most keenly observe the various types in lectures."
 url: "https://funny.allwomenstalk.com/types-of-students-youll-meet-in-lectures/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2014-12-12"
 ---
 
-# 11 Types of Students You'll Meet in Lectures ...
+# 11 Types of Students You'll Meet in Lectures
 
 When you’re in college, you’re going to meet lots of different types of student. You will most keenly observe the various types in lectures. While you’re eagerly trying to pay attention to the professor, certain students will offer distractions – some good, some annoying. Let’s see how many of these types of student you recognize.
 
@@ -58,18 +58,18 @@ So now you know – how many have of these types of student have you encountered
 
 ## Related Posts
 
-- [what should i do masters in](https://lifestyle.allwomenstalk.com/points-to-consider-if-you-want-to-do-a-masters-degree/)
-- [senior year of high school quotes](https://teen.allwomenstalk.com/quotes-to-keep-in-mind-during-senior-year/)
 - [problems in high school](https://teen.allwomenstalk.com/horrible-high-school-problems-you-wont-worry-about-in-college/)
 - [why are ivy leagues so expensive](https://teen.allwomenstalk.com/benefits-of-an-ivy-league-education/)
 - [college acceptance bed party](https://teen.allwomenstalk.com/fun-ways-to-celebrate-your-college-acceptance/)
-- [how to spice up your look](https://teen.allwomenstalk.com/drastic-ways-to-change-your-appearance-before-you-graduate-high-school/)
+- [senior year of high school quotes](https://teen.allwomenstalk.com/quotes-to-keep-in-mind-during-senior-year/)
 - [questions to ask medical students](https://teen.allwomenstalk.com/questions-to-ask-yourself-before-deciding-to-study-medicine/)
-- [perfect date gif](https://funny.allwomenstalk.com/gifs-that-describe-what-dating-is-like-in-college/)
-- [best scholarship search websites](https://money.allwomenstalk.com/best-websites-to-look-for-scholarships/)
+- [how to spice up your look](https://teen.allwomenstalk.com/drastic-ways-to-change-your-appearance-before-you-graduate-high-school/)
 - [major personality](https://teen.allwomenstalk.com/personality-traits-to-pay-close-attention-to-before-deciding-on-a-major/)
-- [10 Lessons from the Classroom of Life ...](https://allwomenstalk.com/10-lessons-from-the-classroom-of-life/)
-- [8 Tips for College Students ...](https://allwomenstalk.com/8-tips-for-college-students/)
+- [what should i do masters in](https://lifestyle.allwomenstalk.com/points-to-consider-if-you-want-to-do-a-masters-degree/)
+- [best scholarship search websites](https://money.allwomenstalk.com/best-websites-to-look-for-scholarships/)
+- [perfect date gif](https://funny.allwomenstalk.com/gifs-that-describe-what-dating-is-like-in-college/)
+- [10 Lessons from the Classroom of Life](https://allwomenstalk.com/10-lessons-from-the-classroom-of-life/)
+- [8 Tips for College Students](https://allwomenstalk.com/8-tips-for-college-students/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 CotDammitElizabeth Videos to Get You into Working out Groove ..."
-description: "“when Ur Girlfriend Asks U to Help Her with Her Diet”; “when Ur Girlfriend Steals Your Snacks”"
+title: "7 CotDammitElizabeth Videos to Get You into Working out Groove"
+description: "If you checked Facebook in the last couple of weeks, you’ve probably seen several CotDammitElizabeth videos pop up on your newsfeed."
 url: "https://funny.allwomenstalk.com/cotdammitelizabeth-videos-to-get-you-into-working-out-groove/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 7 CotDammitElizabeth Videos to Get You into Working out Groove ...
+# 7 CotDammitElizabeth Videos to Get You into Working out Groove
 
 If you checked Facebook in the last couple of weeks, you’ve probably seen several CotDammitElizabeth videos pop up on your newsfeed. The couple known for the comedic snapchat video series is blowing up on the internet and for a good reason too. Their videos are light-hearted, funny and maybe a little bit too relatable for every girl who has been on a diet before. Check out the videos below for a little bit of a pick me up and inspiration!
 
@@ -42,18 +42,18 @@ Which clip will you be replaying in your head to get into a workout mood?
 
 ## Related Posts
 
-- [most effective pilates moves](https://fitness.allwomenstalk.com/powerful-pilates-workout-moves-for-a-killer-body/)
-- [wedding body ready](https://wedding.allwomenstalk.com/the-exercises-brides-to-be-should-do-one-month-before-the-wedding/)
-- [can you workout 7 days a week](https://fitness.allwomenstalk.com/this-is-what-happens-when-you-work-out-days-in-a-row/)
-- [best bottom exercises](https://fitness.allwomenstalk.com/7-of-the-best-butt-exercises-of-all-time/)
 - [non food rewards for weight loss](https://fitness.allwomenstalk.com/non-food-treats-to-reward-yourself-after-a-hard-gym-session/)
+- [wedding body ready](https://wedding.allwomenstalk.com/the-exercises-brides-to-be-should-do-one-month-before-the-wedding/)
+- [daily workout reminder](https://fitness.allwomenstalk.com/reminders-to-rev-up-your-workouts/)
+- [best bottom exercises](https://fitness.allwomenstalk.com/7-of-the-best-butt-exercises-of-all-time/)
 - [shoulder exercises for girls](https://fitness.allwomenstalk.com/sensational-exercises-for-girls-who-want-chiseled-shoulders/)
 - [work out for girls](https://fitness.allwomenstalk.com/cardio-for-girls-who-work-out-at-home/)
-- [the sensational one](https://fitness.allwomenstalk.com/sensational-ways-to-get-a-beach-bod-in-just-2-weeks/)
-- [daily workout reminder](https://fitness.allwomenstalk.com/reminders-to-rev-up-your-workouts/)
+- [can you workout 7 days a week](https://fitness.allwomenstalk.com/this-is-what-happens-when-you-work-out-days-in-a-row/)
 - [freckled yogi](https://fitness.allwomenstalk.com/build-strong-lean-muscle-with-this-beginner-yoga-sequence/)
-- [8 Amazingly Effective Tricks to Motivate Yourself ...](https://weightloss.allwomenstalk.com/amazingly-effective-tricks-to-motivate-yourself-to-work-out/)
-- [7 Quick Exercises to Get You in Shape ...](https://weightloss.allwomenstalk.com/quick-exercises-to-get-you-in-shape/)
+- [most effective pilates moves](https://fitness.allwomenstalk.com/powerful-pilates-workout-moves-for-a-killer-body/)
+- [the sensational one](https://fitness.allwomenstalk.com/sensational-ways-to-get-a-beach-bod-in-just-2-weeks/)
+- [8 Amazingly Effective Tricks to Motivate Yourself to Work out](https://weightloss.allwomenstalk.com/amazingly-effective-tricks-to-motivate-yourself-to-work-out/)
+- [7 Quick Exercises to Get You in Shape](https://weightloss.allwomenstalk.com/quick-exercises-to-get-you-in-shape/)
 
 ## Site Information
 

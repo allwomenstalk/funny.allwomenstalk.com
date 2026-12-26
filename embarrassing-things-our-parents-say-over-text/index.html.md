@@ -1,12 +1,12 @@
 ---
-title: "17 Embarrassing Things Our Parents Say over Text ..."
-description: "Swiffer...?; That's Mom's Job; I Don't Run Google Mom; AIDS; IDK"
+title: "17 Embarrassing Things Our Parents Say over Text"
+description: "How many times has your mom or dad texted you something that is so, so embarrassing?"
 url: "https://funny.allwomenstalk.com/embarrassing-things-our-parents-say-over-text/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 17 Embarrassing Things Our Parents Say over Text ...
+# 17 Embarrassing Things Our Parents Say over Text
 
 How many times has your mom or dad texted you something that is so, so embarrassing? Sometimes, our lovely parents are, let's just say, technology-challenged and below are some of the results.
 
@@ -74,18 +74,18 @@ How many times has your mom or dad texted you something that is so, so embarrass
 
 ## Related Posts
 
-- [recent additions to the dictionary](https://lifestyle.allwomenstalk.com/a-few-new-words-being-added-to-the-dictionary/)
-- [emoji pick up lines](https://funny.allwomenstalk.com/the-biggest-pick-up-line-failures/)
-- [site:allwomenstalk.com](https://funny.allwomenstalk.com/funny-comebacks-to-catcalls/)
-- [funniest roses are red poems](https://funny.allwomenstalk.com/the-funniest-lines-to-use-when-dumping-him/)
+- [apocalypse jokes](https://funny.allwomenstalk.com/dad-jokes-that-will-actually-make-you-laugh/)
+- [aussie pick up lines](https://lifestyle.allwomenstalk.com/australian-slang-terms-you-havent-heard/)
 - [how to professionally say someone is lazy](https://funny.allwomenstalk.com/the-best-comebacks-for-being-called-lazy/)
+- [funniest roses are red poems](https://funny.allwomenstalk.com/the-funniest-lines-to-use-when-dumping-him/)
+- [emoji pick up lines](https://funny.allwomenstalk.com/the-biggest-pick-up-line-failures/)
+- [recent additions to the dictionary](https://lifestyle.allwomenstalk.com/a-few-new-words-being-added-to-the-dictionary/)
+- [funny cleanliness quotes](https://funny.allwomenstalk.com/silly-quotes-for-ladies-who-hate-cleaning/)
+- [site:allwomenstalk.com](https://funny.allwomenstalk.com/funny-comebacks-to-catcalls/)
 - [busy teacher meme](https://funny.allwomenstalk.com/the-ultimate-teachers-memes-list/)
 - [phubbing urban dictionary](https://lifestyle.allwomenstalk.com/urban-dictionary-words-you-need-to-know-to-survive-in/)
-- [aussie pick up lines](https://lifestyle.allwomenstalk.com/australian-slang-terms-you-havent-heard/)
-- [apocalypse jokes](https://funny.allwomenstalk.com/dad-jokes-that-will-actually-make-you-laugh/)
-- [funny cleanliness quotes](https://funny.allwomenstalk.com/silly-quotes-for-ladies-who-hate-cleaning/)
-- [9 Things Not to Say via Text Message ...](https://lifestyle.allwomenstalk.com/things-not-to-say-via-text-message/)
-- [7 Things Your Mother-in-Law Wants to Say but Won't...](https://allwomenstalk.com/7-things-your-mother-in-law-wants-to-say-but-wont/)
+- [9 Things Not to Say via Text Message](https://lifestyle.allwomenstalk.com/things-not-to-say-via-text-message/)
+- [7 Things Your Mother-in-Law Wants to Say but Won't](https://allwomenstalk.com/7-things-your-mother-in-law-wants-to-say-but-wont/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "11 Excuses to Use the Next Time You Cancel Plans ..."
-description: "I Would, but It Would Be a Complete Waste of Make-up; I Changed the Lock on My Door and Now I Can't Get out; I Don't like People"
+title: "11 Excuses to Use the Next Time You Cancel Plans"
+description: "Last week, going bowling with your ex and his new girlfriend sounded like a great idea, but now you're looking for excuses to cancel plans."
 url: "https://funny.allwomenstalk.com/excuses-to-use-the-next-time-you-cancel-plans/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 11 Excuses to Use the Next Time You Cancel Plans ...
+# 11 Excuses to Use the Next Time You Cancel Plans
 
 Last week, going bowling with your ex and his new girlfriend sounded like a great idea, but now you're looking for excuses to cancel plans. There's nothing wrong with changing your mind, as long as you let the other person know. Of course, some people won't understand why you'd rather stay inside and read than go out with them, which is why you need excuses to cancel plans. Here are some of the most interesting ones:
 
@@ -61,18 +61,18 @@ Source
 
 ## Related Posts
 
-- [i ain't even mad gif](https://funny.allwomenstalk.com/reasons-im-not-a-bitch-just-sarcastic/)
-- [how to move back in with your parents](https://lifestyle.allwomenstalk.com/reasons-you-shouldnt-move-back-in-with-your-parents/)
 - [ic social media](https://lifestyle.allwomenstalk.com/reasons-to-spend-less-time-on-social-media/)
-- [funny answer to why are you single](https://funny.allwomenstalk.com/funny-comebacks-to-the-why-are-you-still-single-question/)
 - [never try to be like someone else](https://inspiration.allwomenstalk.com/reasons-to-avoid-trying-to-be-someone-else/)
-- [don't fight with your friends](https://lifestyle.allwomenstalk.com/important-reasons-not-to-fight-with-your-best-friend/)
 - [how to get rid of pessimism](https://inspiration.allwomenstalk.com/reasons-to-get-rid-of-pessimistic-friends-stat/)
-- [reduced partying by in](https://lifestyle.allwomenstalk.com/reasons-to-party-less/)
+- [funny answer to why are you single](https://funny.allwomenstalk.com/funny-comebacks-to-the-why-are-you-still-single-question/)
 - [things that are meant to be broken](https://inspiration.allwomenstalk.com/reasons-why-its-okay-to-be-broken/)
+- [don't fight with your friends](https://lifestyle.allwomenstalk.com/important-reasons-not-to-fight-with-your-best-friend/)
+- [how to move back in with your parents](https://lifestyle.allwomenstalk.com/reasons-you-shouldnt-move-back-in-with-your-parents/)
 - [i swear too much](https://lifestyle.allwomenstalk.com/reasons-to-stop-swearing/)
-- [7 Signs You Should Call off the Wedding... ...](https://wedding.allwomenstalk.com/7-signs-you-should-call-off-the-wedding/)
-- [10 Times You Don't Need to Apologize ...](https://lifestyle.allwomenstalk.com/times-you-dont-need-to-apologize/)
+- [reduced partying by in](https://lifestyle.allwomenstalk.com/reasons-to-party-less/)
+- [i ain't even mad gif](https://funny.allwomenstalk.com/reasons-im-not-a-bitch-just-sarcastic/)
+- [7 Signs You Should Call off the Wedding](https://wedding.allwomenstalk.com/7-signs-you-should-call-off-the-wedding/)
+- [10 Times You Don't Need to Apologize](https://lifestyle.allwomenstalk.com/times-you-dont-need-to-apologize/)
 
 ## Site Information
 

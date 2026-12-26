@@ -1,12 +1,12 @@
 ---
-title: "These Comics Will Make You Spit Coffee out Your Nose ..."
-description: "Fashions Men Hate; Anatomy of a Pug; Drive Him Crazy in Bed; Valentine's Day Cards; Blurred Lines"
+title: "These Comics Will Make You Spit Coffee out Your Nose"
+description: "I first saw Gemma Correll's comics on a feminist blog, and fell even more in love with her quirky humor when I started following her on Instagram."
 url: "https://funny.allwomenstalk.com/these-comics-will-make-you-spit-coffee-out-your-nose/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# These Comics Will Make You Spit Coffee out Your Nose ...
+# These Comics Will Make You Spit Coffee out Your Nose
 
 I first saw Gemma Correll's comics on a feminist blog, and fell even more in love with her quirky humor when I started following her on Instagram. She's made me smile, giggle, and laugh so hard I've spit coffee out my nose. Here are a few of her funniest comics - let's see if she can make you laugh, too!
 
@@ -130,18 +130,18 @@ To see more of Gemma's stellar work, follow her on Instagram at @gemmacorrell.
 
 ## Related Posts
 
-- [7 True Horror Tales That Will Leave Even Stephen K...](https://lifestyle.allwomenstalk.com/true-horror-tales-that-will-leave-even-stephen-king-speechless/)
 - [adorable cartoons](https://funny.allwomenstalk.com/need-a-giggle-these-adorable-cartoons-can-help/)
-- [The Winner is ...](https://lifestyle.allwomenstalk.com/winner-of-content-is/)
-- [New Embeds ...](https://parenting.allwomenstalk.com/new-embeds/)
-- [This is How Super-Heroes Pay Their Bills ...](https://funny.allwomenstalk.com/this-is-how-super-heroes-pay-their-bills/)
-- [This is What Happens when You Binge Watch TV ...](https://movies.allwomenstalk.com/this-is-what-happens-when-you-binge-watch-tv/)
-- [15 Game of Thrones Characters We Miss ...](https://movies.allwomenstalk.com/game-of-thrones-characters-we-miss/)
-- [13 Laws around the World That Don't Make Sense ...](https://funny.allwomenstalk.com/laws-around-the-world-that-dont-make-sense/)
+- [13 Laws around the World That Don't Make Sense](https://funny.allwomenstalk.com/laws-around-the-world-that-dont-make-sense/)
+- [This is What Happens when You Binge Watch TV](https://movies.allwomenstalk.com/this-is-what-happens-when-you-binge-watch-tv/)
+- [7 True Horror Tales That Will Leave Even Stephen King Speechless](https://lifestyle.allwomenstalk.com/true-horror-tales-that-will-leave-even-stephen-king-speechless/)
+- [This is How Super-Heroes Pay Their Bills](https://funny.allwomenstalk.com/this-is-how-super-heroes-pay-their-bills/)
+- [New Embeds](https://parenting.allwomenstalk.com/new-embeds/)
+- [The Feels! Meet Alexander & Jeanette Toczko, Married for 75 Years](https://love.allwomenstalk.com/the-feels-meet-alexander-jeanette-toczko-married-for-years/)
+- [15 Game of Thrones Characters We Miss](https://movies.allwomenstalk.com/game-of-thrones-characters-we-miss/)
 - [riche le stylo smoky eye primped previous](https://books.allwomenstalk.com/outstanding-modern-plays-shakespeare-would-have-been-jealous-of/)
-- [The Feels! Meet Alexander & Jeanette Toczko, Marri...](https://love.allwomenstalk.com/the-feels-meet-alexander-jeanette-toczko-married-for-years/)
-- [7 Great Cartoons That Will Keep Your Children Amus...](https://parenting.allwomenstalk.com/great-cartoons-that-will-keep-your-children-amused-for-a-while/)
-- [7 Shows to Tickle Your Funny Bone ...](https://movies.allwomenstalk.com/shows-to-tickle-your-funny-bone/)
+- [The Winner is](https://lifestyle.allwomenstalk.com/winner-of-content-is/)
+- [7 Great Cartoons That Will Keep Your Children Amused for a While](https://parenting.allwomenstalk.com/great-cartoons-that-will-keep-your-children-amused-for-a-while/)
+- [7 Shows to Tickle Your Funny Bone](https://movies.allwomenstalk.com/shows-to-tickle-your-funny-bone/)
 
 ## Site Information
 

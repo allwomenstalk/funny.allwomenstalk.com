@@ -1,12 +1,12 @@
 ---
-title: "17 Funny Excuses to Use for Skipping Class ..."
-description: "I’m Allergic to Responsibility; It Wasn’t Destined to Happen; I Was at a Procrastinators Club Meeting; I Couldn’t Come on an Empty Stomach"
+title: "17 Funny Excuses to Use for Skipping Class"
+description: "No one wants to go to school, especially when the weather is still nice."
 url: "https://funny.allwomenstalk.com/funny-excuses-for-skipping-class/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2024-03-07"
 ---
 
-# 17 Funny Excuses to Use for Skipping Class ...
+# 17 Funny Excuses to Use for Skipping Class
 
 No one wants to go to school, especially when the weather is still nice. That's why you need to have some good excuses ready that you can use when you decide to play hooky. Don't have any? Well, you're in luck, because here are a few of the funniest excuses you could ever use for skipping class:
 
@@ -116,18 +116,18 @@ Your teachers might not appreciate these excuses, but they certainly are funny. 
 
 ## Related Posts
 
-- [emoji pick up lines](https://funny.allwomenstalk.com/the-biggest-pick-up-line-failures/)
+- [united kingdom accent](https://lifestyle.allwomenstalk.com/how-to-fake-a-british-accent/)
+- [brown food names](https://food.allwomenstalk.com/food-names-youve-been-saying-wrong/)
 - [use that word lightly](https://lifestyle.allwomenstalk.com/words-you-should-never-use-lightly/)
-- [how to professionally say someone is lazy](https://funny.allwomenstalk.com/the-best-comebacks-for-being-called-lazy/)
+- [sherlock holmes catch phrases](https://books.allwomenstalk.com/words-to-steal-from-sherlock-holmes/)
+- [crazy things parents text](https://funny.allwomenstalk.com/embarrassing-things-our-parents-say-over-text/)
 - [apocalypse jokes](https://funny.allwomenstalk.com/dad-jokes-that-will-actually-make-you-laugh/)
 - [aussie pick up lines](https://lifestyle.allwomenstalk.com/australian-slang-terms-you-havent-heard/)
+- [how to professionally say someone is lazy](https://funny.allwomenstalk.com/the-best-comebacks-for-being-called-lazy/)
 - [funniest roses are red poems](https://funny.allwomenstalk.com/the-funniest-lines-to-use-when-dumping-him/)
-- [brown food names](https://food.allwomenstalk.com/food-names-youve-been-saying-wrong/)
-- [united kingdom accent](https://lifestyle.allwomenstalk.com/how-to-fake-a-british-accent/)
-- [crazy things parents text](https://funny.allwomenstalk.com/embarrassing-things-our-parents-say-over-text/)
-- [sherlock holmes catch phrases](https://books.allwomenstalk.com/words-to-steal-from-sherlock-holmes/)
-- [7 Tips on Being a Substitute Teacher ...](https://allwomenstalk.com/7-tips-on-being-a-substitute-teacher/)
-- [7 Ways to Get Better Grades ...](https://allwomenstalk.com/7-ways-to-get-better-grades/)
+- [emoji pick up lines](https://funny.allwomenstalk.com/the-biggest-pick-up-line-failures/)
+- [7 Tips on Being a Substitute Teacher](https://allwomenstalk.com/7-tips-on-being-a-substitute-teacher/)
+- [7 Ways to Get Better Grades](https://allwomenstalk.com/7-ways-to-get-better-grades/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Funny Break up Lines to Use on Someone You Can't Stand ..."
-description: "Is It Hot in Here or is This Relationship Suffocating Me?; I Pronounce You Dumped and Single. You May Now Kiss My Butt"
+title: "7 Funny Break up Lines to Use on Someone You Can't Stand"
+description: "When you end a relationship, you need to be polite, but you'll probably be wishing you could use funny break up lines."
 url: "https://funny.allwomenstalk.com/funny-break-up-lines-to-use-on-someone-you-cant-stand/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Funny Break up Lines to Use on Someone You Can't Stand ...
+# 7 Funny Break up Lines to Use on Someone You Can't Stand
 
 When you end a relationship, you need to be polite, but you'll probably be wishing you could use funny break up lines. When you say the same old cliché things like, "it's not you, it's me," the other person will know that you're lying. That's why if you could just be honest, things would be a whole lot simpler. Here are some funny break up lines that everyone wishes they could use when the flame dies out:
 
@@ -43,18 +43,18 @@ As tempting as these silly break up lines are to use, resist the urge. You don't
 
 ## Related Posts
 
-- [funny jokes on education](https://funny.allwomenstalk.com/jokes-about-school-for-those-who-arent-excited-about-returning/)
-- [inappropriate spelling](https://funny.allwomenstalk.com/try-not-to-laugh-at-these-childrens-inappropriate-spelling-errors/)
-- [pickup in french](https://funny.allwomenstalk.com/french-pick-up-lines-that-are-as-corny-as-they-are-romantic/)
-- [what to do if you didn't do your homework](https://funny.allwomenstalk.com/excuses-for-when-you-forget-your-homework/)
-- [importance of grammar quotes](https://funny.allwomenstalk.com/hysterical-quotes-for-grammar-nazis/)
-- [color roses and their meaning](https://gardening.allwomenstalk.com/rose-colors-and-their-meanings-the-language-of-flowers/)
 - [is funner a word oxford dictionary](https://funny.allwomenstalk.com/new-words-that-shouldnt-be-in-the-dictionary/)
-- [harry pick up lines](https://funny.allwomenstalk.com/harry-potter-pick-up-lines-thatll-work-on-any-potterhead/)
+- [pickup in french](https://funny.allwomenstalk.com/french-pick-up-lines-that-are-as-corny-as-they-are-romantic/)
+- [funny jokes on education](https://funny.allwomenstalk.com/jokes-about-school-for-those-who-arent-excited-about-returning/)
+- [what to do if you didn't do your homework](https://funny.allwomenstalk.com/excuses-for-when-you-forget-your-homework/)
 - [scandalous meaning](https://love.allwomenstalk.com/complimentary-words-to-call-your-mate-instead-of-hot/)
+- [importance of grammar quotes](https://funny.allwomenstalk.com/hysterical-quotes-for-grammar-nazis/)
 - [phrases people get wrong](https://funny.allwomenstalk.com/phrases-people-need-to-stop-using-incorrectly/)
-- [7 Devious Ways to Get over an Ex ...](https://love.allwomenstalk.com/devious-ways-to-get-over-an-ex/)
-- [7 Tips on How to Get through a Break up ...](https://love.allwomenstalk.com/tips-on-how-to-get-through-a-break-up/)
+- [color roses and their meaning](https://gardening.allwomenstalk.com/rose-colors-and-their-meanings-the-language-of-flowers/)
+- [harry pick up lines](https://funny.allwomenstalk.com/harry-potter-pick-up-lines-thatll-work-on-any-potterhead/)
+- [inappropriate spelling](https://funny.allwomenstalk.com/try-not-to-laugh-at-these-childrens-inappropriate-spelling-errors/)
+- [7 Devious Ways to Get over an Ex](https://love.allwomenstalk.com/devious-ways-to-get-over-an-ex/)
+- [7 Tips on How to Get through a Break up](https://love.allwomenstalk.com/tips-on-how-to-get-through-a-break-up/)
 
 ## Site Information
 

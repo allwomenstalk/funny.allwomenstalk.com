@@ -1,9 +1,9 @@
 ---
 title: "7 Truly Bizarre and Unexpected Finds You Can Actually Buy on Etsy"
-description: "Tooth Knuckle Ring; Moose Poop Necklace; Fetus Soap; Turkey Tortoise Cozy; Pizza, Bacon and Dill Pickle Lip Balm"
+description: "Sometimes, amongst all of the vintage objects and handmade treasures, there are some truly bizarre and unexpected finds on Etsy."
 url: "https://funny.allwomenstalk.com/strangely-terrifying-and-weird-finds-on-etsy/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2026-05-26"
 ---
 
 # 7 Truly Bizarre and Unexpected Finds You Can Actually Buy on Etsy
@@ -52,22 +52,22 @@ Before you panic, let me clarify: this candle does not smell like actual waste�
 
 Whether you want to be prepared for anything or just really, really love the humble bathroom essential, you can now wear your passion. The listing claims that “security is always having plenty of toilet paper,” and apparently, that applies to jewelry too. You can pick up this pair of toilet paper-shaped earrings—made from beads and sterling silver—for a little over US$40 right here: [etsy.com](https://www.etsy.com).
 
-Etsy really is a never-ending source of wonder! I am a huge fan of the platform, but some of the listings I stumble upon genuinely make me laugh out loud. If you are interested in more unusual finds, check out our other posts on [quirky home decor](https://www.allwomenstalk.com) and [unexpected gifts](https://www.allwomenstalk.com). What do you think—would you actually wear or use any of these wonderful items? Let me know in the comments!
+Etsy really is a never-ending source of wonder! I am a huge fan of the platform, but some of the listings I stumble upon genuinely make me laugh out loud. If you are interested in more unusual finds, check out our other posts on [quirky home decor](https://allwomenstalk.com/) and [unexpected gifts](https://allwomenstalk.com/). What do you think—would you actually wear or use any of these wonderful items? Let me know in the comments!
 
 ## Related Posts
 
-- [cool vintage toys](https://lifestyle.allwomenstalk.com/fun-vintage-toys-you-might-have-played-with/)
-- [scouting memorabilia](https://lifestyle.allwomenstalk.com/pieces-of-scout-memorabilia-that-might-bring-back-memories/)
-- [popular vintage items](https://lifestyle.allwomenstalk.com/vintage-things-that-will-make-you-yearn-for-days-of-yore/)
 - [what sound does the rain make on umbrellas](https://lifestyle.allwomenstalk.com/umbrellas-to-make-you-smile-on-a-rainy-day/)
 - [pink fluffy landline phone](https://lifestyle.allwomenstalk.com/things-if-you-have-a-passion-for-pink/)
 - [anything orange](https://lifestyle.allwomenstalk.com/orange-things-to-prove-its-an-outstanding-color/)
-- [how to get your adrenaline pumping](https://lifestyle.allwomenstalk.com/adrenaline-pumping-achievements-to-make-that-you-can-brag-about/)
 - [pinterest bike](https://fitness.allwomenstalk.com/cool-bicycles-that-might-inspire-you-to-take-up-cycling/)
 - [things for geeks](https://lifestyle.allwomenstalk.com/fun-things-for-geeks-to-drool-over/)
 - [what are some things that are purple](https://lifestyle.allwomenstalk.com/things-that-show-the-power-of-purple/)
-- [7 Wonderful Wedding Dresses from Etsy ...](https://wedding.allwomenstalk.com/7-wonderful-wedding-dresses-from-etsy/)
-- [7 Unusual Rings from Anthropologie ...](https://jewelry.allwomenstalk.com/7-unusual-rings-from-anthropologie/)
+- [cool vintage toys](https://lifestyle.allwomenstalk.com/fun-vintage-toys-you-might-have-played-with/)
+- [scouting memorabilia](https://lifestyle.allwomenstalk.com/pieces-of-scout-memorabilia-that-might-bring-back-memories/)
+- [popular vintage items](https://lifestyle.allwomenstalk.com/vintage-things-that-will-make-you-yearn-for-days-of-yore/)
+- [how to get your adrenaline pumping](https://lifestyle.allwomenstalk.com/adrenaline-pumping-achievements-to-make-that-you-can-brag-about/)
+- [7 Wonderful Wedding Dresses from Etsy](https://wedding.allwomenstalk.com/7-wonderful-wedding-dresses-from-etsy/)
+- [7 Unusual Rings from Anthropologie](https://jewelry.allwomenstalk.com/7-unusual-rings-from-anthropologie/)
 
 ## Site Information
 

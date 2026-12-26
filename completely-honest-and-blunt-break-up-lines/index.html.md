@@ -1,12 +1,12 @@
 ---
-title: "7 Completely Honest and Blunt Break up Lines ..."
-description: "I Want Anyone, but You; You’re Just Not Benedict Cumberbatch; You’re... Decent; I Don’t Even Want to Be Friends"
+title: "7 Completely Honest and Blunt Break up Lines"
+description: "Relationships are about honesty, which is why you should use honest and blunt break up lines when ending your relationship."
 url: "https://funny.allwomenstalk.com/completely-honest-and-blunt-break-up-lines/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Completely Honest and Blunt Break up Lines ...
+# 7 Completely Honest and Blunt Break up Lines
 
 Relationships are about honesty, which is why you should use honest and blunt break up lines when ending your relationship. You didn’t lie while you were together, so why should you lie when you're breaking up? Your partner deserves the truth, which is why you should use one of these honest and blunt break up lines when saying goodbye.
 
@@ -42,18 +42,18 @@ It's never fun to end a relationship, especially with someone that you really ca
 
 ## Related Posts
 
-- [7 Civil Ways to Break off Your Relationship ...](https://love.allwomenstalk.com/civil-ways-to-leave-your-lover/)
-- [7 Ways to Get over Your First Love ...](https://love.allwomenstalk.com/ways-to-get-over-your-first-love/)
-- [7 Biggest Breakup Mistakes to Avoid like the Plagu...](https://love.allwomenstalk.com/biggest-breakup-mistakes-to-avoid-like-the-plague/)
-- [7 Tips on Maintaining Relationships when You're De...](https://love.allwomenstalk.com/tips-on-maintaining-relationships-when-youre-depressed/)
-- [7 Inspiring Ways to Start over after a Divorce ...](https://love.allwomenstalk.com/inspiring-ways-to-start-over-after-a-divorce/)
-- [Things You Should Never do after a Breakup ...](https://love.allwomenstalk.com/things-to-never-do-after-a-breakup/)
-- [7 Ways to Heal after Your First Big Heartbreak ...](https://love.allwomenstalk.com/ways-to-heal-after-your-first-big-heartbreak/)
+- [loreal paris color riche le stylo eye shadow glistening garnet](https://love.allwomenstalk.com/ways-to-comfort-a-friend-going-through-a-breakup/)
 - [best ways to get over a guy](https://love.allwomenstalk.com/tips-to-get-over-a-guy-you-cant-be-with/)
-- [7 Things to Avoid after a Break up ...](https://love.allwomenstalk.com/things-to-avoid-after-a-break-up/)
-- [loreal paris color riche le stylo eye shadow glist...](https://love.allwomenstalk.com/ways-to-comfort-a-friend-going-through-a-breakup/)
-- [7 Good Pick-up Lines and How to Use Them Properly ...](https://love.allwomenstalk.com/good-pick-up-lines-and-how-to-use-them-properly/)
-- [7 Dirty Pick up Lines That Will Make You Laugh and...](https://allwomenstalk.com/7-really-terrible-pick-up-lines-from-movies/)
+- [7 Ways to Heal after Your First Big Heartbreak](https://love.allwomenstalk.com/ways-to-heal-after-your-first-big-heartbreak/)
+- [7 Ways to Get over Your First Love](https://love.allwomenstalk.com/ways-to-get-over-your-first-love/)
+- [7 Biggest Breakup Mistakes to Avoid like the Plague](https://love.allwomenstalk.com/biggest-breakup-mistakes-to-avoid-like-the-plague/)
+- [7 Tips on Maintaining Relationships when You're Depressed](https://love.allwomenstalk.com/tips-on-maintaining-relationships-when-youre-depressed/)
+- [Things You Should Never do after a Breakup](https://love.allwomenstalk.com/things-to-never-do-after-a-breakup/)
+- [7 Civil Ways to Break off Your Relationship](https://love.allwomenstalk.com/civil-ways-to-leave-your-lover/)
+- [7 Things to Avoid after a Break up](https://love.allwomenstalk.com/things-to-avoid-after-a-break-up/)
+- [7 Inspiring Ways to Start over after a Divorce](https://love.allwomenstalk.com/inspiring-ways-to-start-over-after-a-divorce/)
+- [7 Good Pick-up Lines and How to Use Them Properly](https://love.allwomenstalk.com/good-pick-up-lines-and-how-to-use-them-properly/)
+- [7 Dirty Pick up Lines That Will Make You Laugh and Cringe](https://allwomenstalk.com/7-really-terrible-pick-up-lines-from-movies/)
 
 ## Site Information
 

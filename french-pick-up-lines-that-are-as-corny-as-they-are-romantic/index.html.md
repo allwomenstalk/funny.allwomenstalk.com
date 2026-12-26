@@ -1,12 +1,12 @@
 ---
-title: "7 French Pick-up Lines That Are as Corny as They Are Romantic ..."
-description: "Do You Have a Map? I'm Lost in Your Eyes; Can I Call You Biscuit? Because I Find You Irresistible; Is It Hot in Here, or is It Just You?"
+title: "7 French Pick-up Lines That Are as Corny as They Are Romantic"
+description: "If you're planning on traveling to Paris, or just want to impress a hottie in your foreign language class, there are French pick-up lines that you should…"
 url: "https://funny.allwomenstalk.com/french-pick-up-lines-that-are-as-corny-as-they-are-romantic/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2014-09-14"
 ---
 
-# 7 French Pick\-up Lines That Are as Corny as They Are Romantic ...
+# 7 French Pick\-up Lines That Are as Corny as They Are Romantic
 
 If you're planning on traveling to Paris, or just want to impress a hottie in your foreign language class, there are French pick-up lines that you should try using. It is one of the most romantic languages, after all. How could you go wrong? Even when you're saying phrases that are completely ridiculous, they'll sound sweet to the unknowing ear. That's why you should try using these funny French pick-up lines:
 
@@ -43,17 +43,17 @@ Although you can say some pretty funny things in French, it's a beautiful langua
 ## Related Posts
 
 - [funny jokes on education](https://funny.allwomenstalk.com/jokes-about-school-for-those-who-arent-excited-about-returning/)
-- [phrases people get wrong](https://funny.allwomenstalk.com/phrases-people-need-to-stop-using-incorrectly/)
-- [inappropriate spelling](https://funny.allwomenstalk.com/try-not-to-laugh-at-these-childrens-inappropriate-spelling-errors/)
-- [negative words to remove from your vocabulary](https://inspiration.allwomenstalk.com/negative-words-to-remove-from-your-vocabulary-to-be-happier/)
-- [importance of grammar quotes](https://funny.allwomenstalk.com/hysterical-quotes-for-grammar-nazis/)
-- [scandalous meaning](https://love.allwomenstalk.com/complimentary-words-to-call-your-mate-instead-of-hot/)
-- [color roses and their meaning](https://gardening.allwomenstalk.com/rose-colors-and-their-meanings-the-language-of-flowers/)
 - [what to do if you didn't do your homework](https://funny.allwomenstalk.com/excuses-for-when-you-forget-your-homework/)
+- [scandalous meaning](https://love.allwomenstalk.com/complimentary-words-to-call-your-mate-instead-of-hot/)
+- [importance of grammar quotes](https://funny.allwomenstalk.com/hysterical-quotes-for-grammar-nazis/)
+- [phrases people get wrong](https://funny.allwomenstalk.com/phrases-people-need-to-stop-using-incorrectly/)
+- [color roses and their meaning](https://gardening.allwomenstalk.com/rose-colors-and-their-meanings-the-language-of-flowers/)
 - [harry pick up lines](https://funny.allwomenstalk.com/harry-potter-pick-up-lines-thatll-work-on-any-potterhead/)
+- [inappropriate spelling](https://funny.allwomenstalk.com/try-not-to-laugh-at-these-childrens-inappropriate-spelling-errors/)
 - [only just saw this](https://funny.allwomenstalk.com/different-text-messages-and-what-they-really-mean/)
-- [7 of the Best Love Letters Ever Written ...](https://allwomenstalk.com/7-of-the-best-love-letters-ever-written/)
-- [7 Funny Jokes ...](https://allwomenstalk.com/7-funny-jokes/)
+- [negative words to remove from your vocabulary](https://inspiration.allwomenstalk.com/negative-words-to-remove-from-your-vocabulary-to-be-happier/)
+- [7 of the Best Love Letters Ever Written](https://allwomenstalk.com/7-of-the-best-love-letters-ever-written/)
+- [7 Funny Jokes](https://allwomenstalk.com/7-funny-jokes/)
 
 ## Site Information
 

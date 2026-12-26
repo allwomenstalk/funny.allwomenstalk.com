@@ -1,12 +1,12 @@
 ---
-title: "The Complete List of Comebacks for Clichéd Breakup Lines ..."
-description: "You’re Not the Person I Fell in Love with; You Deserve Better than Me; I’m Breaking up with You; It’s Just Not Working out between Us; It’s Not You, It’s Me"
+title: "The Complete List of Comebacks for Clichéd Breakup Lines"
+description: "Breaking up is always rough. However, your heartbreak will feel ten times worse if your partner uses a cliche line to dump you."
 url: "https://funny.allwomenstalk.com/the-complete-list-of-comebacks-for-cliched-breakup-lines/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2015-06-01"
 ---
 
-# The Complete List of Comebacks for Clichéd Breakup Lines ...
+# The Complete List of Comebacks for Clichéd Breakup Lines
 
 Breaking up is always rough. However, your heartbreak will feel ten times worse if your partner uses a cliche line to dump you. It suggests that he didn't have a legitimate reason to leave, so he just resorted to the lines he's heard a thousand times before on the big screen. Here are a few cliche breakup lines, and comebacks you should use to respond to them:
 
@@ -50,18 +50,18 @@ Don't let your partner talk down to you during the breakup. You're free to fight
 
 ## Related Posts
 
-- [feeling neglected relationship](https://love.allwomenstalk.com/ways-to-stop-feeling-neglected-by-your-bf/)
-- [patron saint of breakups](https://travel.allwomenstalk.com/incredible-places-in-india-to-get-over-a-breakup/)
+- [how to trust in a new relationship after being cheated on](https://love.allwomenstalk.com/how-to-trust-again-after-being-cheated-on/)
 - [college bf](https://love.allwomenstalk.com/what-happens-when-your-bf-goes-away-to-college/)
-- [how to deal with frenemies](https://lifestyle.allwomenstalk.com/dump-your-frenemies-by-following-these-tips/)
-- [how to trust in a new relationship after being che...](https://love.allwomenstalk.com/how-to-trust-again-after-being-cheated-on/)
-- [phases of breaking up](https://love.allwomenstalk.com/the-phases-of-a-break-up/)
-- [how to distract yourself from crush](https://love.allwomenstalk.com/ways-to-distract-yourself-from-thinking-of-him/)
-- [how to make them regret losing you](https://love.allwomenstalk.com/how-to-get-back-the-guy-who-got-away/)
+- [patron saint of breakups](https://travel.allwomenstalk.com/incredible-places-in-india-to-get-over-a-breakup/)
 - [getting back on your feet after divorce](https://love.allwomenstalk.com/how-to-get-back-up-on-your-feet-after-a-bad-divorce/)
+- [how to make them regret losing you](https://love.allwomenstalk.com/how-to-get-back-the-guy-who-got-away/)
+- [how to deal with frenemies](https://lifestyle.allwomenstalk.com/dump-your-frenemies-by-following-these-tips/)
+- [feeling neglected relationship](https://love.allwomenstalk.com/ways-to-stop-feeling-neglected-by-your-bf/)
+- [how to distract yourself from crush](https://love.allwomenstalk.com/ways-to-distract-yourself-from-thinking-of-him/)
 - [i won the breakup](https://love.allwomenstalk.com/how-to-win-the-breakup/)
-- [20 Ridiculous Phrases Men Use to Break up with Us ...](https://allwomenstalk.com/20-ridiculous-phrases-men-use-to-break-up-with-us/)
-- [20 Dysfunctional Love Songs ...](https://allwomenstalk.com/20-dysfunctional-love-songs/)
+- [phases of breaking up](https://love.allwomenstalk.com/the-phases-of-a-break-up/)
+- [20 Ridiculous Phrases Men Use to Break up with Us](https://allwomenstalk.com/20-ridiculous-phrases-men-use-to-break-up-with-us/)
+- [20 Dysfunctional Love Songs](https://allwomenstalk.com/20-dysfunctional-love-songs/)
 
 ## Site Information
 

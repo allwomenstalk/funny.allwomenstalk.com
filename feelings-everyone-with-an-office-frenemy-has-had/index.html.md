@@ -1,12 +1,12 @@
 ---
-title: "17 Feelings Everyone with an Office Frenemy Has Had ..."
-description: "The Desire to Understand Them; Trying so Hard to Get to Know the Real Person; Being Fake Polite; Being Fake Friendly"
+title: "17 Feelings Everyone with an Office Frenemy Has Had"
+description: "Ah, the office frenemy – less than a friend, more than a colleague, not quite an enemy … but almost."
 url: "https://funny.allwomenstalk.com/feelings-everyone-with-an-office-frenemy-has-had/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2023-03-07"
 ---
 
-# 17 Feelings Everyone with an Office Frenemy Has Had ...
+# 17 Feelings Everyone with an Office Frenemy Has Had
 
 Ah, the office frenemy – less than a friend, more than a colleague, not quite an enemy … but almost. Almost everyone has an office frenemy – if you don't, you probably are one. These coworkers are just kind of awful. One day they're friendly, interested, and uplifting, the next they're nasty, gossiping behind your back, and seemingly trying to destroy you – and yes, things can indeed get that melodramatic. Honestly, the typical office environment is just like high school, except you finally get paid for it. The office frenemy is like the Regina George of the workplace.
 
@@ -115,18 +115,18 @@ What's the worst thing your office frenemy does?
 
 ## Related Posts
 
-- [Everyday Things 🤔 That Make You Age Much Quicker ...](https://beauty.allwomenstalk.com/everyday-things-that-make-you-age-much-quicker-without-you-realizing/)
-- [It's the Little Things That Count; 9️⃣️ Things to ...](https://inspiration.allwomenstalk.com/its-the-little-things-that-count-9-things-to-celebrate-when-lifes-got-you-down/)
-- [You Can Be Successful by Being More Vulnerable ...](https://inspiration.allwomenstalk.com/you-can-be-successful-by-being-more-vulnerable/)
-- [my mom meets with this cool guy my gardener met ye...](https://lifestyle.allwomenstalk.com/these-weird-things-always-happen-between-new-bffs/)
-- [7 Insightful Ways Social Media Can Track Your Ment...](https://health.allwomenstalk.com/ways-your-social-media-accounts-can-track-your-mental-health/)
+- [You Can Be Successful by Being More Vulnerable](https://inspiration.allwomenstalk.com/you-can-be-successful-by-being-more-vulnerable/)
 - [remember you are awesome](https://inspiration.allwomenstalk.com/things-to-remember-when-you-feel-less-than-awesome/)
-- [Netflix and 6 Other Daily Things That Are Ageing Y...](https://skincare.allwomenstalk.com/netflix-and-other-daily-things-that-are-ageing-you-prematurely/)
-- [Inspiring Career Advice from Super-Successful Peop...](https://money.allwomenstalk.com/inspiring-career-advice-from-super-successful-people-every-20-something-must-see/)
 - [funny life situations](https://funny.allwomenstalk.com/situations-in-life-when-even-socially-awkward-people-need-to-up-their-game/)
+- [my mom meets with this cool guy my gardener met yesterday for no apparent reason.](https://lifestyle.allwomenstalk.com/these-weird-things-always-happen-between-new-bffs/)
+- [7 Insightful Ways Social Media Can Track Your Mental Health 🤕](https://health.allwomenstalk.com/ways-your-social-media-accounts-can-track-your-mental-health/)
+- [It's the Little Things That Count; 9️⃣️ Things to Celebrate when Life's Got You down](https://inspiration.allwomenstalk.com/its-the-little-things-that-count-9-things-to-celebrate-when-lifes-got-you-down/)
+- [Inspiring Career Advice from Super-Successful People Every 20-Something Must See](https://money.allwomenstalk.com/inspiring-career-advice-from-super-successful-people-every-20-something-must-see/)
+- [Everyday Things 🤔 That Make You Age Much Quicker without You Realizing](https://beauty.allwomenstalk.com/everyday-things-that-make-you-age-much-quicker-without-you-realizing/)
+- [Netflix and 6 Other Daily Things That Are Ageing You Prematurely](https://skincare.allwomenstalk.com/netflix-and-other-daily-things-that-are-ageing-you-prematurely/)
 - [approval-seeking personality](https://inspiration.allwomenstalk.com/approval-seeking-behaviors-that-hold-you-back/)
-- [10 Ways to Spot a Frenemy ...](https://allwomenstalk.com/10-ways-to-spot-a-frenemy/)
-- [10 Signs Your Best Friend is Turning into a Frenem...](https://allwomenstalk.com/10-signs-your-best-friend-is-turning-into-a-frenemy/)
+- [10 Ways to Spot a Frenemy](https://allwomenstalk.com/10-ways-to-spot-a-frenemy/)
+- [10 Signs Your Best Friend is Turning into a Frenemy](https://allwomenstalk.com/10-signs-your-best-friend-is-turning-into-a-frenemy/)
 
 ## Site Information
 

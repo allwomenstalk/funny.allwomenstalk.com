@@ -1,12 +1,12 @@
 ---
-title: "7 Funny, Creative Games to Play with Your Boyfriend ..."
-description: "Adjusted JENGA; Twisted TWISTER; Spice up SPIN the BOTTLE; SEXY SCRABBLE; Clever CONVERSATION STARTERS"
+title: "7 Funny, Creative Games to Play with Your Boyfriend"
+description: "When you're lacking ideas for a date, there are creative games to play with your boyfriend."
 url: "https://funny.allwomenstalk.com/funny-creative-games-to-play-with-your-boyfriend/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2014-08-28"
 ---
 
-# 7 Funny, Creative Games to Play with Your Boyfriend ...
+# 7 Funny, Creative Games to Play with Your Boyfriend
 
 When you're lacking ideas for a date, there are creative games to play with your boyfriend. Instead of pulling out a board game that you've played one hundred times before, you can play something new, or put a new twist on an old game. Here are some creative games to play with your boyfriend that'll keep your dates nights fun:
 
@@ -42,18 +42,18 @@ When you want to have fun doing something new, try out one of these game ideas. 
 
 ## Related Posts
 
-- [dinner buffet menus](https://food.allwomenstalk.com/fall-party-buffet-menu-ideas/)
+- [ideas for festival activities](https://diy.allwomenstalk.com/diy-carnival-games-for-a-rockin-party/)
 - [host a game night](https://lifestyle.allwomenstalk.com/reasons-to-host-a-game-night-with-your-friends/)
 - [playroom layouts](https://parenting.allwomenstalk.com/epic-playroom-ideas-your-kids-are-going-to-go-crazy-for/)
-- [world teachers day gifts](https://inspiration.allwomenstalk.com/different-ways-to-celebrate-world-teachers-day/)
-- [babysitting activity ideas](https://lifestyle.allwomenstalk.com/fall-activities-to-do-when-babysitting/)
 - [activities that don't involve food](https://lifestyle.allwomenstalk.com/fun-fall-activities-that-dont-involve-food/)
 - [fun activities for singles](https://lifestyle.allwomenstalk.com/exciting-things-to-try-while-youre-still-single/)
-- [free parking hollywood walk of fame](https://travel.allwomenstalk.com/fun-free-things-to-do-in-los-angeles/)
-- [ideas for festival activities](https://diy.allwomenstalk.com/diy-carnival-games-for-a-rockin-party/)
+- [world teachers day gifts](https://inspiration.allwomenstalk.com/different-ways-to-celebrate-world-teachers-day/)
+- [dinner buffet menus](https://food.allwomenstalk.com/fall-party-buffet-menu-ideas/)
+- [babysitting activity ideas](https://lifestyle.allwomenstalk.com/fall-activities-to-do-when-babysitting/)
 - [pinktober activities](https://lifestyle.allwomenstalk.com/pink-activities-to-celebrate-breast-cancer-awareness-month/)
-- [8 Comedies to Watch with Your Boyfriend ...](https://movies.allwomenstalk.com/comedies-to-watch-with-your-boyfriend/)
-- [7 Unique Gift Ideas for Your Boyfriend ...](https://love.allwomenstalk.com/unique-gift-ideas-for-your-boyfriend/)
+- [free parking hollywood walk of fame](https://travel.allwomenstalk.com/fun-free-things-to-do-in-los-angeles/)
+- [8 Comedies to Watch with Your Boyfriend](https://movies.allwomenstalk.com/comedies-to-watch-with-your-boyfriend/)
+- [7 Unique Gift Ideas for Your Boyfriend](https://love.allwomenstalk.com/unique-gift-ideas-for-your-boyfriend/)
 
 ## Site Information
 

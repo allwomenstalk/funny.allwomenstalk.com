@@ -1,12 +1,12 @@
 ---
-title: "9 Ridiculous Excuses for when You Forget Your Homework ..."
-description: "Kanye West Ripped It up, Because He Thought Beyonce’s Homework Was Better; Aliens Took It as a Sample of Human Handwriting"
+title: "9 Ridiculous Excuses for when You Forget Your Homework"
+description: "Now that school's starting, you'll need excuses for when you forget your homework."
 url: "https://funny.allwomenstalk.com/excuses-for-when-you-forget-your-homework/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Ridiculous Excuses for when You Forget Your Homework ...
+# 9 Ridiculous Excuses for when You Forget Your Homework
 
 Now that school's starting, you'll need excuses for when you forget your homework. If you just do the work that's assigned then you won't have an issue, but there will always be days when it slips your mind. You'll risk getting in even more trouble if you actually use these excuses for when you forget your homework, but you can still daydream about using them, or tell them to your friends when they ask why you're slacking.
 
@@ -50,18 +50,18 @@ Make sure you always do your homework, so you don't have to resort to any of the
 
 ## Related Posts
 
-- [negative words to remove from your vocabulary](https://inspiration.allwomenstalk.com/negative-words-to-remove-from-your-vocabulary-to-be-happier/)
-- [color roses and their meaning](https://gardening.allwomenstalk.com/rose-colors-and-their-meanings-the-language-of-flowers/)
-- [phrases people get wrong](https://funny.allwomenstalk.com/phrases-people-need-to-stop-using-incorrectly/)
-- [harry pick up lines](https://funny.allwomenstalk.com/harry-potter-pick-up-lines-thatll-work-on-any-potterhead/)
-- [only just saw this](https://funny.allwomenstalk.com/different-text-messages-and-what-they-really-mean/)
-- [importance of grammar quotes](https://funny.allwomenstalk.com/hysterical-quotes-for-grammar-nazis/)
-- [inappropriate spelling](https://funny.allwomenstalk.com/try-not-to-laugh-at-these-childrens-inappropriate-spelling-errors/)
-- [slang of the 60s](https://funny.allwomenstalk.com/ridiculous-60s-slang-words-to-bring-back/)
-- [tsunaina plastic surgery](https://lifestyle.allwomenstalk.com/phrases-you-can-use-to-earn-trust/)
 - [scandalous meaning](https://love.allwomenstalk.com/complimentary-words-to-call-your-mate-instead-of-hot/)
-- [10 Study Tips ...](https://allwomenstalk.com/10-study-tips/)
-- [10 Top Tips on Getting Ready for Exams ...](https://allwomenstalk.com/10-top-tips-on-getting-ready-for-exams/)
+- [importance of grammar quotes](https://funny.allwomenstalk.com/hysterical-quotes-for-grammar-nazis/)
+- [phrases people get wrong](https://funny.allwomenstalk.com/phrases-people-need-to-stop-using-incorrectly/)
+- [color roses and their meaning](https://gardening.allwomenstalk.com/rose-colors-and-their-meanings-the-language-of-flowers/)
+- [harry pick up lines](https://funny.allwomenstalk.com/harry-potter-pick-up-lines-thatll-work-on-any-potterhead/)
+- [inappropriate spelling](https://funny.allwomenstalk.com/try-not-to-laugh-at-these-childrens-inappropriate-spelling-errors/)
+- [only just saw this](https://funny.allwomenstalk.com/different-text-messages-and-what-they-really-mean/)
+- [negative words to remove from your vocabulary](https://inspiration.allwomenstalk.com/negative-words-to-remove-from-your-vocabulary-to-be-happier/)
+- [tsunaina plastic surgery](https://lifestyle.allwomenstalk.com/phrases-you-can-use-to-earn-trust/)
+- [slang of the 60s](https://funny.allwomenstalk.com/ridiculous-60s-slang-words-to-bring-back/)
+- [10 Study Tips](https://allwomenstalk.com/10-study-tips/)
+- [10 Top Tips on Getting Ready for Exams](https://allwomenstalk.com/10-top-tips-on-getting-ready-for-exams/)
 
 ## Site Information
 

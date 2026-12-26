@@ -1,12 +1,12 @@
 ---
-title: "7 Awful Marriage Proposals That Will Make You Cringe ..."
-description: "Think before You Act; The Show off; The Break up; The Diet; The Hidden Ring"
+title: "7 Awful Marriage Proposals That Will Make You Cringe"
+description: "We’ve all heard about some awful marriage proposals."
 url: "https://funny.allwomenstalk.com/awful-marriage-proposals-that-will-make-you-cringe/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Awful Marriage Proposals That Will Make You Cringe ...
+# 7 Awful Marriage Proposals That Will Make You Cringe
 
 We’ve all heard about some awful marriage proposals. I mean, aiming for the world’s most romantic viral proposal video is fine…as long as you know that she’s going to say yes. Social media recently went mad with people recounting their worst proposal memories, and some of these are probably the most awful marriage proposals in history. Just be glad you weren’t asked like this!
 
@@ -42,18 +42,18 @@ Of course, for all of these awful marriage proposals, there will be loads of ult
 
 ## Related Posts
 
-- [nature themed wedding cakes](https://wedding.allwomenstalk.com/say-yes-to-these-outdoor-themed-rustic-wedding-cakes/)
-- [simple beach wedding ideas](https://wedding.allwomenstalk.com/a-fully-packed-ideas-book-for-a-beach-wedding/)
-- [outdoor church wedding](https://wedding.allwomenstalk.com/ideas-for-your-outdoor-wedding/)
-- [how to make a bridal veil with comb](https://diy.allwomenstalk.com/wonderfully-beautiful-wedding-veils-you-can-make-yourself/)
-- [infographic wedding](https://wedding.allwomenstalk.com/make-it-the-best-day-ever-wedding-infographics-for-all-you-need-to-know/)
 - [marriage in december](https://wedding.allwomenstalk.com/reasons-to-have-an-indian-wedding-in-december/)
-- [superhero groomsmen](https://wedding.allwomenstalk.com/an-album-of-some-of-the-funniest-wedding-photos-in-the-world-wait-till-you-see-40/)
-- [bye bye to bachelor life quotes](https://funny.allwomenstalk.com/adorably-silly-quotes-about-being-a-bride/)
 - [garden wedding arches](https://wedding.allwomenstalk.com/wedding-arches-arbors-and-backdrops/)
+- [outdoor church wedding](https://wedding.allwomenstalk.com/ideas-for-your-outdoor-wedding/)
+- [bye bye to bachelor life quotes](https://funny.allwomenstalk.com/adorably-silly-quotes-about-being-a-bride/)
+- [simple beach wedding ideas](https://wedding.allwomenstalk.com/a-fully-packed-ideas-book-for-a-beach-wedding/)
+- [nature themed wedding cakes](https://wedding.allwomenstalk.com/say-yes-to-these-outdoor-themed-rustic-wedding-cakes/)
+- [superhero groomsmen](https://wedding.allwomenstalk.com/an-album-of-some-of-the-funniest-wedding-photos-in-the-world-wait-till-you-see-40/)
+- [infographic wedding](https://wedding.allwomenstalk.com/make-it-the-best-day-ever-wedding-infographics-for-all-you-need-to-know/)
 - [underwater weddings](https://wedding.allwomenstalk.com/girls-who-channelled-their-inner-mermaid-underwater-weddings/)
-- [7 Weird Wedding Laws …](https://wedding.allwomenstalk.com/7-weird-wedding-laws/)
-- [7 Wackiest Proposals Ever ...](https://wedding.allwomenstalk.com/7-wackiest-proposals-ever/)
+- [how to make a bridal veil with comb](https://diy.allwomenstalk.com/wonderfully-beautiful-wedding-veils-you-can-make-yourself/)
+- [7 Weird Wedding Laws](https://wedding.allwomenstalk.com/7-weird-wedding-laws/)
+- [7 Wackiest Proposals Ever](https://wedding.allwomenstalk.com/7-wackiest-proposals-ever/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "23 Hysterically Funny Office Notes ..."
-description: "Get My Name Right, Dammit!; Leave My Stuff Alone #1; Brutally Honest Sign#1; Karma's a Bitch...; Clean up after Yourself #1"
+title: "23 Hysterically Funny Office Notes"
+description: "Sometimes funny office notes are necessary to our survival. Anyone who has ever worked in customer service can relate to the need to blow off steam."
 url: "https://funny.allwomenstalk.com/hysterically-funny-office-notes/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 23 Hysterically Funny Office Notes ...
+# 23 Hysterically Funny Office Notes
 
 Sometimes funny office notes are necessary to our survival. Anyone who has ever worked in customer service can relate to the need to blow off steam. I've done this sort of work extensively, both “on location” or in an office setting. The longest office job was at a call center for employee benefits for various companies. While we couldn't blow off steam by drooling over hot customers or making out with coworkers in the produce locker (no, I didn't do this-much), we found ways to make ourselves laugh. It was that sense of fun and desperation that inspired a lot of funny office notes, much like the ones you see online. These didn't come from my jobs, but here are some examples of funny office notes I've collected. Even if they weren't meant to be funny, the context and reactions from other people made them so.
 
@@ -152,18 +152,18 @@ I had a really hard time deciding which funny office notes to post. I suppose a 
 
 ## Related Posts
 
-- [six-word stories for students](https://books.allwomenstalk.com/six-word-stories-that-are-incredibly-powerful/)
-- [dating customs around the world](https://love.allwomenstalk.com/funny-dating-customs-around-the-world/)
-- [female police officer pick up lines](https://funny.allwomenstalk.com/funny-pick-up-lines-based-off-bbcs-sherlock/)
-- [annoying massage](https://lifestyle.allwomenstalk.com/most-annoying-things-to-do-over-text-messages/)
-- [pun lovers](https://funny.allwomenstalk.com/corny-and-hilarious-jokes-for-pun-lovers/)
 - [comedy ted talks](https://funny.allwomenstalk.com/funny-ted-talks-thatll-make-you-laugh-in-no-time/)
+- [six-word stories for students](https://books.allwomenstalk.com/six-word-stories-that-are-incredibly-powerful/)
 - [lines from hunger games](https://funny.allwomenstalk.com/hilarious-hunger-games-inspired-pick-up-lines/)
+- [annoying massage](https://lifestyle.allwomenstalk.com/most-annoying-things-to-do-over-text-messages/)
 - [gmaes to play when bored](https://funny.allwomenstalk.com/texting-games-to-play-when-youre-bored/)
-- [old fashion sayings](https://funny.allwomenstalk.com/old-sayings-and-their-origins/)
+- [dating customs around the world](https://love.allwomenstalk.com/funny-dating-customs-around-the-world/)
 - [chinese words and meanings in english](https://travel.allwomenstalk.com/chinese-words-you-need-to-know/)
-- [25 Funny Exam Answers ...](https://lifestyle.allwomenstalk.com/funny-exam-answers/)
-- [10 Wittiest One-Liners ...](https://allwomenstalk.com/10-wittiest-one-liners/)
+- [pun lovers](https://funny.allwomenstalk.com/corny-and-hilarious-jokes-for-pun-lovers/)
+- [female police officer pick up lines](https://funny.allwomenstalk.com/funny-pick-up-lines-based-off-bbcs-sherlock/)
+- [old fashion sayings](https://funny.allwomenstalk.com/old-sayings-and-their-origins/)
+- [25 Funny Exam Answers](https://lifestyle.allwomenstalk.com/funny-exam-answers/)
+- [10 Wittiest One-Liners](https://allwomenstalk.com/10-wittiest-one-liners/)
 
 ## Site Information
 

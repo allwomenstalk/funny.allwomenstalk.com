@@ -1,12 +1,12 @@
 ---
-title: "13 Things You Should Never do While on Your Period ..."
-description: "Cook Any Meals; Use Our Phones; Exercise in Any Way; Watch Romantic Comedies; Eat Tons of Chocolate"
+title: "13 Things You Should Never do While on Your Period"
+description: "Men always think we’re too emotional during that \"time of the month\", so there are things you should never do while on your period."
 url: "https://funny.allwomenstalk.com/things-you-should-never-do-while-on-your-period/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-01-03"
 ---
 
-# 13 Things You Should Never do While on Your Period ...
+# 13 Things You Should Never do While on Your Period
 
 Men always think we’re too emotional during that "time of the month", so there are things you should never do while on your period. Getting out of bed is hard enough as it is, with our cramps and other hormonal issues. If the opposite sex is right about how emotional we get, then there are tons of things you should never do while on your period. Where to start...
 
@@ -94,18 +94,18 @@ This article written in collaboration with editor, Eliza Martinez
 
 ## Related Posts
 
-- [questions you should never ask a girl](https://lifestyle.allwomenstalk.com/questions-you-should-never-ask/)
-- [10 things a man can only do](https://love.allwomenstalk.com/things-a-woman-should-never-do-for-a-man/)
-- [relationship no nos](https://love.allwomenstalk.com/online-dating-no-nos-to-stop-doing-right-now/)
 - [things never to say to someone who just came out](https://lifestyle.allwomenstalk.com/things-you-should-never-say-about-yourself/)
-- [shmerms_](https://health.allwomenstalk.com/personal-items-you-shouldnt-share-to-avoid-germ-transference/)
-- [things to talk about with a new friend](https://lifestyle.allwomenstalk.com/things-to-avoid-saying-to-a-new-friend/)
-- [why do people bark at emo's](https://movies.allwomenstalk.com/things-people-do-wrong-in-horror-movies-when-trying-to-survive/)
 - [job description cliches](https://lifestyle.allwomenstalk.com/worst-cliches-to-avoid-during-a-job-interview/)
+- [10 things a man can only do](https://love.allwomenstalk.com/things-a-woman-should-never-do-for-a-man/)
+- [questions you should never ask a girl](https://lifestyle.allwomenstalk.com/questions-you-should-never-ask/)
+- [things to talk about with a new friend](https://lifestyle.allwomenstalk.com/things-to-avoid-saying-to-a-new-friend/)
+- [shmerms_](https://health.allwomenstalk.com/personal-items-you-shouldnt-share-to-avoid-germ-transference/)
 - [loreal riche le stylo silver couture](https://inspiration.allwomenstalk.com/things-that-block-your-creativity-that-you-should-stop-doing/)
+- [why do people bark at emo's](https://movies.allwomenstalk.com/things-people-do-wrong-in-horror-movies-when-trying-to-survive/)
+- [relationship no nos](https://love.allwomenstalk.com/online-dating-no-nos-to-stop-doing-right-now/)
 - [why do i feel like i'm losing everyone](https://teen.allwomenstalk.com/worst-types-of-friends-you-shouldnt-keep-in-your-life/)
-- [11 Things to Never Tell Your Man ...](https://allwomenstalk.com/11-things-to-never-tell-your-man/)
-- [10 Things to Not do in Bed ...](https://allwomenstalk.com/10-things-to-not-do-in-bed/)
+- [11 Things to Never Tell Your Man](https://allwomenstalk.com/11-things-to-never-tell-your-man/)
+- [10 Things to Not do in Bed](https://allwomenstalk.com/10-things-to-not-do-in-bed/)
 
 ## Site Information
 

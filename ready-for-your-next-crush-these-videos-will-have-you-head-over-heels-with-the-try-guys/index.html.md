@@ -1,12 +1,12 @@
 ---
-title: "Ready for Your Next Crush? These Videos Will Have You Head-over-Heels with the Try Guys ..."
-description: "The Try Guys Try Makeup Tutorials; The Try Guys Try Magic Mike Stripping; The Try Guys Try Valentine's Day Lingerie"
+title: "Ready for Your Next Crush? These Videos Will Have You Head-over-Heels with the Try Guys"
+description: "Keith, Eugene, Zach, and Ned - these four \"average\" guys are the Try Guys, willing to try (hence the name) just about anything..."
 url: "https://funny.allwomenstalk.com/ready-for-your-next-crush-these-videos-will-have-you-head-over-heels-with-the-try-guys/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-07-29"
 ---
 
-# Ready for Your Next Crush? These Videos Will Have You Head\-over\-Heels with the Try Guys ...
+# Ready for Your Next Crush? These Videos Will Have You Head\-over\-Heels with the Try Guys
 
 Keith, Eugene, Zach, and Ned - these four "average" guys are the Try Guys, willing to try (hence the name) just about anything... and videotape it for hilarity's sake. Makeup tutorials? Sure! BDSM? Why not! European swimwear? Okay! The odd thing is, they're so funny and endearing, after watching just two or three of their videos, chances are, you'll be completely crushing on at least one of them! Warning: some of these videos are NSFW, and some will make you laugh so hard, you may snort.
 
@@ -68,16 +68,16 @@ Me? I got Zach Kornfeld. Who's your Try Guys crush?
 
 ## Related Posts
 
-- [how do i find a new boyfriend](https://travel.allwomenstalk.com/how-to-make-your-first-trip-with-a-new-boyfriend-a-success/)
-- [my boyfriend doesn't tell me his whereabouts](https://love.allwomenstalk.com/men-are-more-sensitive-than-you-think-things-you-didnt-realize-hurt-his-feelings/)
-- [flirting 101 for guys](https://love.allwomenstalk.com/flirting-101-showing-off-these-skills-is-sure-to-get-any-guys-attention/)
+- [he shy](https://love.allwomenstalk.com/decoding-shy-guys-signs-he-wants-you-to-make-the-first-move/)
 - [how to spice up a kiss](https://love.allwomenstalk.com/impress-your-boyfriend-with-these-new-kissing-techniques/)
+- [flirting 101 for guys](https://love.allwomenstalk.com/flirting-101-showing-off-these-skills-is-sure-to-get-any-guys-attention/)
+- [my boyfriend doesn't tell me his whereabouts](https://love.allwomenstalk.com/men-are-more-sensitive-than-you-think-things-you-didnt-realize-hurt-his-feelings/)
+- [how do i call my crush](https://love.allwomenstalk.com/what-to-do-when-your-crush-doesnt-even-know-your-name/)
+- [how to be more attractive for your boyfriend](https://love.allwomenstalk.com/heres-how-to-make-your-man-feel-more-confident-and-attractive/)
+- [how do i find a new boyfriend](https://travel.allwomenstalk.com/how-to-make-your-first-trip-with-a-new-boyfriend-a-success/)
+- [questions to get closer](https://love.allwomenstalk.com/ask-your-bf-these-questions-to-feel-closer/)
 - [is going to the movies with a guy a date](https://love.allwomenstalk.com/a-girls-guide-to-making-a-move-during-a-movie-date/)
 - [dating with dignity](https://love.allwomenstalk.com/how-to-chase-after-your-crush-without-losing-your-dignity/)
-- [how to be more attractive for your boyfriend](https://love.allwomenstalk.com/heres-how-to-make-your-man-feel-more-confident-and-attractive/)
-- [how do i call my crush](https://love.allwomenstalk.com/what-to-do-when-your-crush-doesnt-even-know-your-name/)
-- [questions to get closer](https://love.allwomenstalk.com/ask-your-bf-these-questions-to-feel-closer/)
-- [he shy](https://love.allwomenstalk.com/decoding-shy-guys-signs-he-wants-you-to-make-the-first-move/)
 - [Are You Ready for Your Close-up?](https://allwomenstalk.com/are-you-ready-for-your-close-up/)
 - [Are You Ready for Your Close-up?](https://allwomenstalk.com/are-you-ready-for-your-close-up-2/)
 

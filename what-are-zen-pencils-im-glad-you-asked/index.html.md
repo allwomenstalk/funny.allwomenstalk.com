@@ -1,12 +1,12 @@
 ---
-title: "What Are Zen Pencils? I'm Glad You Asked ..."
-description: "Strange like Me; Desiderata; Marcus Aurelius; All the World's a Stage; It is Only following Our Nature"
+title: "What Are Zen Pencils? I'm Glad You Asked"
+description: "Melbourne-based Artist Gavin Aung Than is a genius, plain and simple, turning our most-loved inspirational quotes from historical figures into art."
 url: "https://funny.allwomenstalk.com/what-are-zen-pencils-im-glad-you-asked/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# What Are Zen Pencils? I'm Glad You Asked ...
+# What Are Zen Pencils? I'm Glad You Asked
 
 Melbourne-based Artist Gavin Aung Than is a genius, plain and simple, turning our most-loved inspirational quotes from historical figures into art. His recent comic strip featuring a little girl feeling insecure about her unibrow has gone viral, and once you see it, you'll understand why.
 
@@ -116,17 +116,17 @@ To see more of Gavin's work, visit his website at [zenpencils.com](http://www.ze
 
 ## Related Posts
 
-- [websites like etsy](https://lifestyle.allwomenstalk.com/if-you-love-etsy-then-youll-love-these-sites/)
-- [best stores for phone cases](https://lifestyle.allwomenstalk.com/the-best-websites-for-buying-cute-phone-cases/)
-- [buy tickets to concerts](https://music.allwomenstalk.com/the-best-websites-for-buying-concert-tickets/)
-- [things that make life easier](https://lifestyle.allwomenstalk.com/gadgets-thatll-make-a-girls-life-easier/)
-- [games you can play with paper and pen](https://lifestyle.allwomenstalk.com/paper-and-pen-games-that-are-a-blast-from-the-past/)
-- [21 pineapples](https://lifestyle.allwomenstalk.com/pineapple-themed-things-you-need-in-your-life/)
 - [girl gadgets](https://food.allwomenstalk.com/unique-kitchen-gadgets-every-girl-has-got-to-have/)
-- [food trucks in nyc](https://food.allwomenstalk.com/food-trucks-in-nyc-everyone-is-talking-about/)
-- [how to get faster hotel wifi](https://lifestyle.allwomenstalk.com/laptop-hacks-how-to-get-faster-wifi/)
+- [things that make life easier](https://lifestyle.allwomenstalk.com/gadgets-thatll-make-a-girls-life-easier/)
 - [cyborg technologies](https://lifestyle.allwomenstalk.com/cyborg-technologies-that-will-turn-you-into-robocop/)
-- [PRODUCT REVIEW: Tarte 'the Eraser' ...](https://allwomenstalk.com/product-review-tarte-the-eraser/)
+- [food trucks in nyc](https://food.allwomenstalk.com/food-trucks-in-nyc-everyone-is-talking-about/)
+- [websites like etsy](https://lifestyle.allwomenstalk.com/if-you-love-etsy-then-youll-love-these-sites/)
+- [21 pineapples](https://lifestyle.allwomenstalk.com/pineapple-themed-things-you-need-in-your-life/)
+- [games you can play with paper and pen](https://lifestyle.allwomenstalk.com/paper-and-pen-games-that-are-a-blast-from-the-past/)
+- [buy tickets to concerts](https://music.allwomenstalk.com/the-best-websites-for-buying-concert-tickets/)
+- [best stores for phone cases](https://lifestyle.allwomenstalk.com/the-best-websites-for-buying-cute-phone-cases/)
+- [how to get faster hotel wifi](https://lifestyle.allwomenstalk.com/laptop-hacks-how-to-get-faster-wifi/)
+- [PRODUCT REVIEW: Tarte 'the Eraser'](https://allwomenstalk.com/product-review-tarte-the-eraser/)
 - [The Pen-It Does It for Mac](https://allwomenstalk.com/the-pen-it-does-it-for-mac/)
 
 ## Site Information

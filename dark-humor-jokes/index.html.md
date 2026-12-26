@@ -1,12 +1,12 @@
 ---
-title: "80 Dark Humor Jokes ..."
-description: "Medical dark jokes; Covid Dark Jokes; Dark jokes about climate change; Jokes to die for ...; Jokes about death from the top comedians"
+title: "80 Dark Humor Jokes"
+description: "💀Laughing is one of the best ways to feel better, and we have a list of dark jokes that are perfect for your bad mood."
 url: "https://funny.allwomenstalk.com/dark-humor-jokes/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-03-20"
 ---
 
-# 80 Dark Humor Jokes ...
+# 80 Dark Humor Jokes
 
 💀Laughing is one of the best ways to feel better, and we have a list of dark jokes that are perfect for your bad mood. Whether you need a break from the stress of work, school, or the presidency; or want to laugh at some of life's inescapable horrors, these dark jokes are sure to cheer up any mood. These jokes will make you chuckle at things like death, depression, and divorce. They won't make you feel better, but they'll bring a moment's relief and help you forget your troubles for a little while... Just keep in mind that not everyone will appreciate the humor.
 
@@ -232,18 +232,18 @@ last_updated: "2026-12-21"
 
 ## Related Posts
 
-- [10 Common Surnames and What They Mean ...](https://allwomenstalk.com/10-common-surnames-and-what-they-mean/)
-- [The Increased Tolerance of Pet Names ...](https://allwomenstalk.com/the-increased-tolerance-of-pet-names/)
+- [Fighting Words: Names We Call Ourselves and Each Other](https://allwomenstalk.com/fighting-words-names-we-call-ourselves-and-each-other/)
+- [Getting the Word out](https://allwomenstalk.com/getting-the-word-out/)
+- [The Increased Tolerance of Pet Names](https://allwomenstalk.com/the-increased-tolerance-of-pet-names/)
+- [The Instinctiv Application 'Anticipates' What You Want to Hear Next](https://allwomenstalk.com/the-instinctiv-application-anticipates-what-you-want-to-hear-next/)
+- [The Next Four Letter Word](https://allwomenstalk.com/the-next-four-letter-word/)
 - [A Couple of Jokes for Monday Morning :)](https://allwomenstalk.com/a-funny-anti-feminist-joke/)
-- [The Next Four Letter Word ...](https://allwomenstalk.com/the-next-four-letter-word/)
-- [Fighting Words: Names We Call Ourselves and Each O...](https://allwomenstalk.com/fighting-words-names-we-call-ourselves-and-each-other/)
-- [The Instinctiv Application 'Anticipates' What You ...](https://allwomenstalk.com/the-instinctiv-application-anticipates-what-you-want-to-hear-next/)
-- [Getting the Word out ...](https://allwomenstalk.com/getting-the-word-out/)
-- [10 Worst Pick up Lines ...](https://allwomenstalk.com/10-worst-pick-up-lines/)
-- [5 Things to Make You Laugh Today ...](https://allwomenstalk.com/5-things-to-make-you-laugh-today/)
-- [5 Silly Things to Make You Laugh...](https://allwomenstalk.com/5-silly-things-to-make-you-laugh/)
-- [8 Beginner Bloopers in Gardening ...](https://gardening.allwomenstalk.com/8-beginner-bloopers-in-gardening-2/)
-- [20 Funny Jokes about Men ...](https://allwomenstalk.com/20-funny-jokes-about-men/)
+- [10 Worst Pick up Lines](https://allwomenstalk.com/10-worst-pick-up-lines/)
+- [5 Things to Make You Laugh Today](https://allwomenstalk.com/5-things-to-make-you-laugh-today/)
+- [5 Silly Things to Make You Laugh](https://allwomenstalk.com/5-silly-things-to-make-you-laugh/)
+- [10 Common Surnames and What They Mean](https://allwomenstalk.com/10-common-surnames-and-what-they-mean/)
+- [8 Beginner Bloopers in Gardening](https://gardening.allwomenstalk.com/8-beginner-bloopers-in-gardening-2/)
+- [20 Funny Jokes about Men](https://allwomenstalk.com/20-funny-jokes-about-men/)
 
 ## Site Information
 

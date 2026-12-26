@@ -1,12 +1,12 @@
 ---
-title: "7 Phases of Post Concert Depression ..."
-description: "Euphoria; Reflection; Realization; Reality; Binge-watching Your Concert Vids"
+title: "7 Phases of Post Concert Depression"
+description: "All concert junkies experience something called \"post concert depression\" and yes, it's a serious thing."
 url: "https://funny.allwomenstalk.com/phases-of-post-concert-depression/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 7 Phases of Post Concert Depression ...
+# 7 Phases of Post Concert Depression
 
 All concert junkies experience something called "post concert depression" and yes, it's a serious thing. It's when we realize that the concert we've been counting down to for weeks is officially over. It's a pretty devastating time - am I right? The last time I battled post concert depression was just a few weeks ago, right after a Rixton concert in New York City. Sigh. Check out the phases of post concert depression and see if you've gone through it too!
 
@@ -42,18 +42,18 @@ Well, there you have it! If you're a concert junkie like me, these seven stages 
 
 ## Related Posts
 
-- [how to not let your life revolve around your boyfr...](https://love.allwomenstalk.com/tips-on-how-to-not-let-your-life-revolve-around-him/)
-- [what to do when you think your boyfriend is cheati...](https://love.allwomenstalk.com/things-to-do-if-you-think-your-boyfriend-is-cheating/)
-- [how to not message your ex](https://love.allwomenstalk.com/tips-to-avoid-texting-your-ex/)
-- [how to deal with failing](https://teen.allwomenstalk.com/ways-to-recover-emotionally-after-failing-a-class/)
-- [when your ex dates your friend](https://love.allwomenstalk.com/ways-to-deal-with-your-friend-dating-your-ex/)
-- [why do i feel sad when my friend is sad](https://lifestyle.allwomenstalk.com/things-to-do-when-your-best-friend-is-sad/)
-- [why heartbreak is good for you](https://love.allwomenstalk.com/surprising-benefits-of-a-broken-heart/)
 - [how to fix a bad relationship](https://love.allwomenstalk.com/ways-to-fix-a-bad-relationship/)
 - [how to keep busy after a breakup](https://love.allwomenstalk.com/ways-to-keep-busy-during-a-break-up/)
+- [how to deal with failing](https://teen.allwomenstalk.com/ways-to-recover-emotionally-after-failing-a-class/)
+- [how to not let your life revolve around your boyfriend](https://love.allwomenstalk.com/tips-on-how-to-not-let-your-life-revolve-around-him/)
+- [why do i feel sad when my friend is sad](https://lifestyle.allwomenstalk.com/things-to-do-when-your-best-friend-is-sad/)
 - [i quit relationship quotes](https://love.allwomenstalk.com/reassuring-quotes-to-help-you-finally-end-a-bad-relationship/)
-- [7 Ways to Beat Post-Vacation Blues ...](https://travel.allwomenstalk.com/ways-to-beat-post-vacation-blues/)
-- [7 Things about Postpartum Depression You Must Know...](https://allwomenstalk.com/7-things-about-postpartum-depression-you-must-know/)
+- [what to do when you think your boyfriend is cheating](https://love.allwomenstalk.com/things-to-do-if-you-think-your-boyfriend-is-cheating/)
+- [why heartbreak is good for you](https://love.allwomenstalk.com/surprising-benefits-of-a-broken-heart/)
+- [when your ex dates your friend](https://love.allwomenstalk.com/ways-to-deal-with-your-friend-dating-your-ex/)
+- [how to not message your ex](https://love.allwomenstalk.com/tips-to-avoid-texting-your-ex/)
+- [7 Ways to Beat Post-Vacation Blues](https://travel.allwomenstalk.com/ways-to-beat-post-vacation-blues/)
+- [7 Things about Postpartum Depression You Must Know](https://allwomenstalk.com/7-things-about-postpartum-depression-you-must-know/)
 
 ## Site Information
 

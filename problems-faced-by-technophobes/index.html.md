@@ -1,12 +1,12 @@
 ---
-title: "7 Problems Faced by Technophobes ..."
-description: "You Argue with Inanimate Objects; You’re Lost in a Sea of Remote Controls; You Feel Left out by Updates; Technology Gets Better Quicker than You do"
+title: "7 Problems Faced by Technophobes"
+description: "I am sad to say I am well acquainted with the problems faced by technophobes."
 url: "https://funny.allwomenstalk.com/problems-faced-by-technophobes/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Problems Faced by Technophobes ...
+# 7 Problems Faced by Technophobes
 
 I am sad to say I am well acquainted with the problems faced by technophobes. Considering I work on a computer all day every day, I really should be more tech-savvy than I am. I’ve learned enough to get by, but all too often I am struck by the problems faced by technophobes – let’s see if you’re on the same page.
 
@@ -42,18 +42,18 @@ How many of these challenges do you recognize? Are you tech savvy or a technopho
 
 ## Related Posts
 
-- [real and fake friends](https://lifestyle.allwomenstalk.com/major-differences-between-real-friends-and-fake-friends/)
-- [the holiday season is a perfect time to reflect](https://inspiration.allwomenstalk.com/important-things-to-reflect-upon-during-the-holiday-season/)
-- [irritating facebook posts](https://funny.allwomenstalk.com/annoying-facebook-habits-we-all-have/)
-- [the struggles of a younger top](https://funny.allwomenstalk.com/very-real-struggles-of-being-short/)
-- [is family more important than work](https://lifestyle.allwomenstalk.com/things-that-are-more-important-than-work/)
-- [the funny one in the group](https://inspiration.allwomenstalk.com/awesome-things-about-being-the-funny-one/)
+- [what is your favourite memory from your childhood answer in 9 words](https://lifestyle.allwomenstalk.com/childhood-memories-you-never-forget/)
 - [why not everyone can be successful](https://lifestyle.allwomenstalk.com/interesting-reasons-why-some-people-will-never-succeed/)
+- [the funny one in the group](https://inspiration.allwomenstalk.com/awesome-things-about-being-the-funny-one/)
+- [the struggles of a younger top](https://funny.allwomenstalk.com/very-real-struggles-of-being-short/)
+- [irritating facebook posts](https://funny.allwomenstalk.com/annoying-facebook-habits-we-all-have/)
 - [taylor swift philosophy in life](https://inspiration.allwomenstalk.com/inspirational-things-taylor-swift-has-taught-us/)
-- [what is your favourite memory from your childhood ...](https://lifestyle.allwomenstalk.com/childhood-memories-you-never-forget/)
+- [is family more important than work](https://lifestyle.allwomenstalk.com/things-that-are-more-important-than-work/)
+- [real and fake friends](https://lifestyle.allwomenstalk.com/major-differences-between-real-friends-and-fake-friends/)
 - [native language effect](https://lifestyle.allwomenstalk.com/surprising-ways-your-native-language-can-affect-your-life/)
-- [7 Questions That Annoy Teenagers ...](https://fashion.allwomenstalk.com/7-questions-that-annoy-teenagers/)
-- [7 Obsolete Technologies ...](https://allwomenstalk.com/7-obsolete-technologies/)
+- [the holiday season is a perfect time to reflect](https://inspiration.allwomenstalk.com/important-things-to-reflect-upon-during-the-holiday-season/)
+- [7 Questions That Annoy Teenagers](https://fashion.allwomenstalk.com/7-questions-that-annoy-teenagers/)
+- [7 Obsolete Technologies](https://allwomenstalk.com/7-obsolete-technologies/)
 
 ## Site Information
 

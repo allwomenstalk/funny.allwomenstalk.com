@@ -1,12 +1,12 @@
 ---
-title: "7 Old Sayings and Their Origins ..."
-description: "Break the Ice; Don’t Look a Gift Horse in the Mouth; Saved by the Bell; Foaming at the Mouth; A Frog in Your Throat?"
+title: "7 Old Sayings and Their Origins"
+description: "Archaeologists track the past, siblings track their family history, and I track old sayings and their origins."
 url: "https://funny.allwomenstalk.com/old-sayings-and-their-origins/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Old Sayings and Their Origins ...
+# 7 Old Sayings and Their Origins
 
 Archaeologists track the past, siblings track their family history, and I track old sayings and their origins. It's fascinating how people capture and hold on to elements of the past and incorporate them into everyday living. Something that does inevitably get handed down throughout generations are common sayings. Now it's time to discover more about old sayings and their origins.
 
@@ -42,18 +42,18 @@ I cannot tell you the amount of other amazing, wacky old saying origins my frien
 
 ## Related Posts
 
+- [i do desire we may be better strangers.](https://funny.allwomenstalk.com/clever-shakespearean-insults-to-add-to-your-vocabulary/)
+- [if you’re here, who’s running heaven?](https://funny.allwomenstalk.com/funny-replies-to-overused-pesky-pick-up-lines/)
 - [paris riche stylo smoky eye spark](https://inspiration.allwomenstalk.com/limiting-phrases-you-say-that-age-you/)
-- [all intensive purposes other misused phrases](https://funny.allwomenstalk.com/commonly-misused-words-and-expressions-in-my-neck-of-the-woods/)
 - [50s slang for cool](https://funny.allwomenstalk.com/silly-slang-terms-from-the-50s-to-bring-back/)
+- [long smart sounding words](https://lifestyle.allwomenstalk.com/intelligent-sounding-words-you-can-easily-slip-into-a-conversation-today/)
 - [marvel chat up lines](https://funny.allwomenstalk.com/funny-comic-book-pick-up-lines-to-use-on-any-marvel-fan/)
+- [all intensive purposes other misused phrases](https://funny.allwomenstalk.com/commonly-misused-words-and-expressions-in-my-neck-of-the-woods/)
 - [western slang terms](https://funny.allwomenstalk.com/funny-old-west-slang-terms-we-should-use-again/)
 - [slang of the 80s](https://lifestyle.allwomenstalk.com/slang-words-from-the-80s-you-need-to-start-using/)
-- [if you’re here, who’s running heaven?](https://funny.allwomenstalk.com/funny-replies-to-overused-pesky-pick-up-lines/)
-- [long smart sounding words](https://lifestyle.allwomenstalk.com/intelligent-sounding-words-you-can-easily-slip-into-a-conversation-today/)
-- [i do desire we may be better strangers.](https://funny.allwomenstalk.com/clever-shakespearean-insults-to-add-to-your-vocabulary/)
 - [coldest comebacks](https://funny.allwomenstalk.com/clever-comebacks-to-use-in-any-argument/)
-- [7 Weirdest Urban Legends ...](https://allwomenstalk.com/7-urban-legends/)
-- [7 Funny Jokes ...](https://allwomenstalk.com/7-funny-jokes/)
+- [7 Weirdest Urban Legends](https://allwomenstalk.com/7-urban-legends/)
+- [7 Funny Jokes](https://allwomenstalk.com/7-funny-jokes/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Things We Did before the Internet ..."
-description: "We Went outside; We Had Polite Disagreements; We Used the Phone Book; We Waited Forever for Things; We Bought Magazines"
+title: "7 Things We Did before the Internet"
+description: "It's hard for some of us to remember any of the things we did before the Internet, although some you lovely ladies born in the 1990s may not remember a…"
 url: "https://funny.allwomenstalk.com/things-we-did-before-the-internet/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2014-02-24"
 ---
 
-# 7 Things We Did before the Internet ...
+# 7 Things We Did before the Internet
 
 It's hard for some of us to remember any of the things we did before the Internet, although some you lovely ladies born in the 1990s may not remember a time without it. What did we do before DSL, streaming movies, and instant connections to our family and friends? There had to be something – even those endless evenings when none of the local numbers for your AOL dial-up connection worked, you had to find some way to entertain yourself, right? What on earth did we do? Well, just in case you're in need of some nostalgia – or if some of you younger readers need some information for your next history report – take a look at this very, very tongue-in-cheek view of some of the things we did before the Internet ruled everything.
 
@@ -42,18 +42,18 @@ This is a humorous slant (I hope!), but it really is hard to remember how we ent
 
 ## Related Posts
 
-- [29 New Things We Learned from the News in 2013 ...](https://lifestyle.allwomenstalk.com/new-things-we-learned-from-the-news-in/)
-- [socute 7tv](https://movies.allwomenstalk.com/tv-cliques-i-wish-i-couldve-been-a-part-of/)
-- [7 Friends Episodes That Will Always Make You Roar ...](https://funny.allwomenstalk.com/friends-episodes-that-will-always-make-you-roar/)
-- [7 Television Shows on Right Now That Are Already C...](https://movies.allwomenstalk.com/television-shows-on-right-now-that-are-already-classics/)
-- [7 Shocking TV Moments That Made Us Say "What?!" .....](https://movies.allwomenstalk.com/shocking-tv-moments-that-made-us-say-what/)
-- [what is the most infuriating case of double standa...](https://lifestyle.allwomenstalk.com/infuriating-double-standards-that-should-no-longer-exist/)
-- [9 Creature Features to Make You Scream ...](https://bilbr.com/creature-features-to-make-you-scream/)
+- [29 New Things We Learned from the News in 2013](https://lifestyle.allwomenstalk.com/new-things-we-learned-from-the-news-in/)
+- [7 Television Shows on Right Now That Are Already Classics](https://movies.allwomenstalk.com/television-shows-on-right-now-that-are-already-classics/)
+- [7 Shocking TV Moments That Made Us Say "What?!"](https://movies.allwomenstalk.com/shocking-tv-moments-that-made-us-say-what/)
 - [loreal paris color riche stylo timeless blue](https://movies.allwomenstalk.com/fun-shows-to-watch-on-hulu-when-youre-feeling-low/)
 - [ricky gervais comedies](https://movies.allwomenstalk.com/ricky-gervais-comedy-classics-everyone-should-check-out/)
 - [victorious wedgie](https://movies.allwomenstalk.com/upcoming-tv-series-starring-familiar-faces-from-past-shows/)
-- [7 Everyday Fun Hobbies ...](https://allwomenstalk.com/7-everyday-fun-hobbies/)
-- [7 Things to Teach Your Children ...](https://allwomenstalk.com/7-things-to-teach-your-children/)
+- [what is the most infuriating case of double standards](https://lifestyle.allwomenstalk.com/infuriating-double-standards-that-should-no-longer-exist/)
+- [socute 7tv](https://movies.allwomenstalk.com/tv-cliques-i-wish-i-couldve-been-a-part-of/)
+- [9 Creature Features to Make You Scream](https://bilbr.com/creature-features-to-make-you-scream/)
+- [7 Friends Episodes That Will Always Make You Roar](https://funny.allwomenstalk.com/friends-episodes-that-will-always-make-you-roar/)
+- [7 Everyday Fun Hobbies](https://allwomenstalk.com/7-everyday-fun-hobbies/)
+- [7 Things to Teach Your Children](https://allwomenstalk.com/7-things-to-teach-your-children/)
 
 ## Site Information
 

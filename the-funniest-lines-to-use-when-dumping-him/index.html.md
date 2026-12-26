@@ -1,12 +1,12 @@
 ---
-title: "The 17 Funniest Lines to Use when Dumping Him ..."
-description: "Is It Hot in Here or Are You Just Suffocating Me?; I Now Pronounce You Dumped and Single; You Deserve Better and so do I"
+title: "The 17 Funniest Lines to Use when Dumping Him"
+description: "Sometimes, your boyfriend doesn't deserve your respect. After all, if he treats you poorly, why wouldn't you treat him poorly?"
 url: "https://funny.allwomenstalk.com/the-funniest-lines-to-use-when-dumping-him/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# The 17 Funniest Lines to Use when Dumping Him ...
+# The 17 Funniest Lines to Use when Dumping Him
 
 Sometimes, your boyfriend doesn't deserve your respect. After all, if he treats you poorly, why wouldn't you treat him poorly? You shouldn't be so sweet and subtle when breaking up with a pig. So here are some of the funniest lines you can use when dumping him:
 
@@ -116,18 +116,18 @@ You probably shouldn't use any of these on your boyfriend, unless you want to sh
 
 ## Related Posts
 
-- [busy teacher meme](https://funny.allwomenstalk.com/the-ultimate-teachers-memes-list/)
-- [site:allwomenstalk.com](https://funny.allwomenstalk.com/funny-comebacks-to-catcalls/)
-- [phubbing urban dictionary](https://lifestyle.allwomenstalk.com/urban-dictionary-words-you-need-to-know-to-survive-in/)
-- [funny cleanliness quotes](https://funny.allwomenstalk.com/silly-quotes-for-ladies-who-hate-cleaning/)
-- [recent additions to the dictionary](https://lifestyle.allwomenstalk.com/a-few-new-words-being-added-to-the-dictionary/)
 - [emoji pick up lines](https://funny.allwomenstalk.com/the-biggest-pick-up-line-failures/)
-- [11 rules of grammar](https://lifestyle.allwomenstalk.com/grammar-rules-that-most-people-have-never-learned/)
-- [psychology of a nosy person](https://funny.allwomenstalk.com/comebacks-for-all-of-the-nosy-people-in-your-life/)
-- [if you were a holiday you'd be pick up line](https://love.allwomenstalk.com/pickup-lines-to-use-underneath-the-mistletoe/)
+- [recent additions to the dictionary](https://lifestyle.allwomenstalk.com/a-few-new-words-being-added-to-the-dictionary/)
+- [funny cleanliness quotes](https://funny.allwomenstalk.com/silly-quotes-for-ladies-who-hate-cleaning/)
+- [site:allwomenstalk.com](https://funny.allwomenstalk.com/funny-comebacks-to-catcalls/)
+- [busy teacher meme](https://funny.allwomenstalk.com/the-ultimate-teachers-memes-list/)
+- [phubbing urban dictionary](https://lifestyle.allwomenstalk.com/urban-dictionary-words-you-need-to-know-to-survive-in/)
 - [sign language russian](https://lifestyle.allwomenstalk.com/sign-language-infographics-thatll-make-you-smarter/)
-- [7 Ideas on How to Dump a Guy Nicely ...](https://allwomenstalk.com/7-ideas-on-how-to-dump-a-guy-nicely/)
-- [15 Sweet Things to Say to Your Boyfriend ...](https://allwomenstalk.com/8-sweet-things-to-say-to-your-boyfriend/)
+- [11 rules of grammar](https://lifestyle.allwomenstalk.com/grammar-rules-that-most-people-have-never-learned/)
+- [if you were a holiday you'd be pick up line](https://love.allwomenstalk.com/pickup-lines-to-use-underneath-the-mistletoe/)
+- [psychology of a nosy person](https://funny.allwomenstalk.com/comebacks-for-all-of-the-nosy-people-in-your-life/)
+- [7 Ideas on How to Dump a Guy Nicely](https://allwomenstalk.com/7-ideas-on-how-to-dump-a-guy-nicely/)
+- [15 Sweet Things to Say to Your Boyfriend](https://allwomenstalk.com/8-sweet-things-to-say-to-your-boyfriend/)
 
 ## Site Information
 

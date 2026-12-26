@@ -1,9 +1,9 @@
 ---
 title: "What Does Your Cat do While You're Away? Cat Selfies!"
-description: "What... the?!; Paw's in the Way; In the Plants; Perfect!; With My Human"
+description: "1. What..."
 url: "https://funny.allwomenstalk.com/what-does-your-cat-do-while-youre-away-cat-selfies/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-07-29"
 ---
 
 # What Does Your Cat do While You're Away? Cat Selfies!
@@ -186,18 +186,18 @@ Source: [14 Tips For Taking The](https://www.buzzfeed.com/expresident/tips-for-t
 
 ## Related Posts
 
-- [animals gifs](https://funny.allwomenstalk.com/these-animal-gifs-will-definitely-make-your-day/)
-- [good pets to have](https://love.allwomenstalk.com/the-best-pets-to-raise-with-your-boyfriend/)
-- [if animals could talk](https://funny.allwomenstalk.com/if-animals-could-talk/)
-- [spirit animal tattoo](https://beauty.allwomenstalk.com/find-your-inner-wild-with-these-gorgeous-spirit-animal-tattoos/)
-- [animals that are surprisingly dangerous](https://lifestyle.allwomenstalk.com/surprisingly-deadly-animals-youve-never-even-heard-of/)
-- [all cats are beautiful tattoo](https://beauty.allwomenstalk.com/meow-check-out-these-best-ever-kitty-tattoos/)
 - [animals with bow ties](https://funny.allwomenstalk.com/how-adorkable-are-these-animals-in-bow-ties/)
+- [good pets to have](https://love.allwomenstalk.com/the-best-pets-to-raise-with-your-boyfriend/)
 - [photoshoot ideas for puppies](https://lifestyle.allwomenstalk.com/absolutely-adorable-pet-photography-ideas-for-your-next-photo-shoot/)
+- [if animals could talk](https://funny.allwomenstalk.com/if-animals-could-talk/)
 - [cloud animals](https://lifestyle.allwomenstalk.com/amazing-nature-clouds-that-look-like-animals/)
+- [animals that are surprisingly dangerous](https://lifestyle.allwomenstalk.com/surprisingly-deadly-animals-youve-never-even-heard-of/)
 - [domesticated wild animals](https://lifestyle.allwomenstalk.com/wild-animals-that-are-becoming-domesticated-household-pets/)
-- [10 Things to Daydream about ...](https://lifestyle.allwomenstalk.com/things-to-daydream-about/)
-- [7 Things Couples Can do Online Together ...](https://allwomenstalk.com/7-things-couples-can-do-online-together/)
+- [all cats are beautiful tattoo](https://beauty.allwomenstalk.com/meow-check-out-these-best-ever-kitty-tattoos/)
+- [animals gifs](https://funny.allwomenstalk.com/these-animal-gifs-will-definitely-make-your-day/)
+- [spirit animal tattoo](https://beauty.allwomenstalk.com/find-your-inner-wild-with-these-gorgeous-spirit-animal-tattoos/)
+- [10 Things to Daydream about](https://lifestyle.allwomenstalk.com/things-to-daydream-about/)
+- [7 Things Couples Can do Online Together](https://allwomenstalk.com/7-things-couples-can-do-online-together/)
 
 ## Site Information
 

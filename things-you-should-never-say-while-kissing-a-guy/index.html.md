@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Should Never Say While Kissing a Guy ..."
-description: "Now I Know Why Your Ex Dumped You; Oooh, Sherlock; Am I Doing This Right?; This Would Be More Fun with More People; Let Me Tweet This"
+title: "7 Things You Should Never Say While Kissing a Guy"
+description: "A lot of women worry about whether or not they're doing the right things with their hands while they're kissing a guy."
 url: "https://funny.allwomenstalk.com/things-you-should-never-say-while-kissing-a-guy/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Things You Should Never Say While Kissing a Guy ...
+# 7 Things You Should Never Say While Kissing a Guy
 
 A lot of women worry about whether or not they're doing the right things with their hands while they're kissing a guy. However, your movements aren't the only things you should be concerned about. The words you say in between kisses are just as important. If you spit out the wrong sentence, then he's going to hit the road. In order to avoid such an embarrassing situation, here are a few things you should never say while kissing a guy:
 
@@ -56,18 +56,18 @@ If you want the kissing to continue, avoid saying these silly things. What's the
 
 ## Related Posts
 
-- [how to make him lose interest in you](https://love.allwomenstalk.com/things-thatll-make-him-lose-interest-in-you-right-away/)
-- [cliche advice](https://love.allwomenstalk.com/love-advice-cliches-that-you-shouldnt-actually-follow/)
-- [what to do at 12 am with friends](https://lifestyle.allwomenstalk.com/things-you-should-never-do-after-midnight/)
-- [forced relationship](https://love.allwomenstalk.com/you-dont-belong-together-if-youre-forcing-these-things/)
 - [things not to post on social media](https://lifestyle.allwomenstalk.com/things-you-should-never-post-on-social-media/)
-- [overrated things in society](https://lifestyle.allwomenstalk.com/overrated-things-we-should-stop-romanticizing/)
-- [egirl piercings](https://funny.allwomenstalk.com/never-say-these-things-to-a-girl-with-piercings/)
+- [forced relationship](https://love.allwomenstalk.com/you-dont-belong-together-if-youre-forcing-these-things/)
+- [what to do at 12 am with friends](https://lifestyle.allwomenstalk.com/things-you-should-never-do-after-midnight/)
+- [how to make him lose interest in you](https://love.allwomenstalk.com/things-thatll-make-him-lose-interest-in-you-right-away/)
 - [short dress thong](https://fashion.allwomenstalk.com/times-when-you-shouldnt-wear-a-thong/)
 - [condom mistakes](https://love.allwomenstalk.com/condom-mistakes-you-dont-want-to-make/)
+- [egirl piercings](https://funny.allwomenstalk.com/never-say-these-things-to-a-girl-with-piercings/)
+- [overrated things in society](https://lifestyle.allwomenstalk.com/overrated-things-we-should-stop-romanticizing/)
+- [cliche advice](https://love.allwomenstalk.com/love-advice-cliches-that-you-shouldnt-actually-follow/)
 - [things to do while drunk with friends](https://health.allwomenstalk.com/things-you-should-never-do-while-drunk/)
-- [11 Things to Never Tell Your Man ...](https://allwomenstalk.com/11-things-to-never-tell-your-man/)
-- [6 Things You Should Never Say to a Man ...](https://allwomenstalk.com/6-things-you-should-never-say-to-a-man/)
+- [11 Things to Never Tell Your Man](https://allwomenstalk.com/11-things-to-never-tell-your-man/)
+- [6 Things You Should Never Say to a Man](https://allwomenstalk.com/6-things-you-should-never-say-to-a-man/)
 
 ## Site Information
 

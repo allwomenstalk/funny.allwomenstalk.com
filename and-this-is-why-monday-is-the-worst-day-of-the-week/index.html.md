@@ -1,12 +1,12 @@
 ---
-title: "And This is Why Monday is the Worst Day of the Week ..."
-description: "No Force Left; Exactly; Yep; *sobs*; Every Week"
+title: "And This is Why Monday is the Worst Day of the Week"
+description: "Ugh, Monday, the worst way to finish a weekend."
 url: "https://funny.allwomenstalk.com/and-this-is-why-monday-is-the-worst-day-of-the-week/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-25"
 ---
 
-# And This is Why Monday is the Worst Day of the Week ...
+# And This is Why Monday is the Worst Day of the Week
 
 Ugh, Monday, the worst way to finish a weekend. If you dread the start of the new workweek as much as I do, here are a few GIFs to enjoy as you procrastinate getting ready for the day ahead.
 
@@ -81,17 +81,17 @@ Ugh, Monday, the worst way to finish a weekend. If you dread the start of the ne
 ## Related Posts
 
 - [unemployed after college](https://money.allwomenstalk.com/reasons-its-okay-to-be-unemployed-after-graduation/)
-- [single at christmas](https://love.allwomenstalk.com/why-it-really-is-awesome-to-be-single-at-christmas/)
+- [no need boyfriend](https://love.allwomenstalk.com/reasons-you-dont-need-a-boyfriend-right-now/)
+- [smile if you are single](https://love.allwomenstalk.com/reasons-to-smile-when-youre-single/)
 - [is a rebound a good idea](https://love.allwomenstalk.com/these-are-the-reasons-not-to-have-a-rebound-relationship/)
+- [single at christmas](https://love.allwomenstalk.com/why-it-really-is-awesome-to-be-single-at-christmas/)
+- [reasons relationships end](https://love.allwomenstalk.com/the-top-reasons-why-relationships-come-to-an-end/)
+- [relationship didn't work out meaning](https://love.allwomenstalk.com/low-key-reasons-why-your-relationship-didnt-work-out/)
+- [why would a guy suddenly lose interest](https://love.allwomenstalk.com/reasons-why-he-suddenly-lost-interest/)
 - [why do we choose to text instead of talk](https://lifestyle.allwomenstalk.com/this-is-why-you-should-talk-instead-of-text/)
 - [outkick meaning](https://love.allwomenstalk.com/perfectly-acceptable-reasons-to-break-up-with-him/)
-- [no need boyfriend](https://love.allwomenstalk.com/reasons-you-dont-need-a-boyfriend-right-now/)
-- [why would a guy suddenly lose interest](https://love.allwomenstalk.com/reasons-why-he-suddenly-lost-interest/)
-- [smile if you are single](https://love.allwomenstalk.com/reasons-to-smile-when-youre-single/)
-- [relationship didn't work out meaning](https://love.allwomenstalk.com/low-key-reasons-why-your-relationship-didnt-work-out/)
-- [reasons relationships end](https://love.allwomenstalk.com/the-top-reasons-why-relationships-come-to-an-end/)
-- [7 Reasons to Skip a Work-out ...](https://allwomenstalk.com/7-reasons-to-skip-a-work-out/)
-- [10 Reasons to Stay Home on Friday Night ...](https://allwomenstalk.com/10-reasons-to-stay-home-on-friday-night/)
+- [7 Reasons to Skip a Work-out](https://allwomenstalk.com/7-reasons-to-skip-a-work-out/)
+- [10 Reasons to Stay Home on Friday Night](https://allwomenstalk.com/10-reasons-to-stay-home-on-friday-night/)
 
 ## Site Information
 

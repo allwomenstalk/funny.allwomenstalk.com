@@ -1,12 +1,12 @@
 ---
-title: "17 Struggles All Short Girls Can Relate to in Life ..."
-description: "Capris, Please; Mirror, Mirror; Shopping the Shelves; Long Sleeves; Two Hug Choices"
+title: "17 Struggles All Short Girls Can Relate to in Life"
+description: "Tall girls - and heck, even normal-height girls - just don't understand the daily struggles of short girls."
 url: "https://funny.allwomenstalk.com/short-girl-problems-that-need-to-be-solved/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 17 Struggles All Short Girls Can Relate to in Life ...
+# 17 Struggles All Short Girls Can Relate to in Life
 
 Tall girls - and heck, even normal-height girls - just don't understand the daily struggles of short girls. The advantages are few (plane travel is more comfortable, for one) but the struggle is real. Here are a few of the short girl problems that need to be solved, stat.
 
@@ -114,18 +114,18 @@ It's so not fair! Ride in a car with four or more friends, and guess who gets re
 
 ## Related Posts
 
-- [depressed makeup look](https://inspiration.allwomenstalk.com/tips-for-those-who-are-not-depressed-but-feel-kinda-lost-in-life/)
 - [keep radiating positivity](https://inspiration.allwomenstalk.com/ways-to-radiate-positivity-for-insecure-girls/)
-- [women classic style](https://fashion.allwomenstalk.com/dont-make-these-style-mistakes-if-youre-a-petite-woman/)
-- [it's ok to be bigger than your partner](https://love.allwomenstalk.com/tips-for-tall-girls-who-are-bigger-than-their-boyfriends/)
 - [coffee board scholarship](https://teen.allwomenstalk.com/college-scholarships-that-are-a-godsend/)
-- [ralph lauren singles day](https://lifestyle.allwomenstalk.com/things-successful-women-do-at-work-every-day/)
-- [can tall girls be cute](https://lifestyle.allwomenstalk.com/the-best-things-about-being-a-tall-girl/)
 - [ways to pamper your wife](https://beauty.allwomenstalk.com/ways-to-pamper-yourself-for-women-who-never-have-time/)
 - [is being bossy a bad thing](https://lifestyle.allwomenstalk.com/this-is-why-its-better-to-be-a-bossy-girl/)
+- [can tall girls be cute](https://lifestyle.allwomenstalk.com/the-best-things-about-being-a-tall-girl/)
+- [depressed makeup look](https://inspiration.allwomenstalk.com/tips-for-those-who-are-not-depressed-but-feel-kinda-lost-in-life/)
 - [keep him busy](https://inspiration.allwomenstalk.com/simple-ways-to-keep-busy-and-entertained-for-girls-who-are-always-bored/)
-- [7 Shows That Relate to Any Girl's Life ...](https://lifestyle.allwomenstalk.com/shows-that-relate-to-any-girls-life/)
-- [7 Common Female Problems That "Girl Code" Discusse...](https://lifestyle.allwomenstalk.com/common-female-problems-that-girl-code-discusses/)
+- [it's ok to be bigger than your partner](https://love.allwomenstalk.com/tips-for-tall-girls-who-are-bigger-than-their-boyfriends/)
+- [ralph lauren singles day](https://lifestyle.allwomenstalk.com/things-successful-women-do-at-work-every-day/)
+- [women classic style](https://fashion.allwomenstalk.com/dont-make-these-style-mistakes-if-youre-a-petite-woman/)
+- [7 Shows That Relate to Any Girl's Life](https://lifestyle.allwomenstalk.com/shows-that-relate-to-any-girls-life/)
+- [7 Common Female Problems That "Girl Code" Discusses](https://lifestyle.allwomenstalk.com/common-female-problems-that-girl-code-discusses/)
 
 ## Site Information
 

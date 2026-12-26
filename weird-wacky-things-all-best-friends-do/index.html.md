@@ -1,12 +1,12 @@
 ---
-title: "7 Weird, Wacky Things All Best Friends do ..."
-description: "Constant Chats; Invalid Insults; Telepathic Talks; One Word; Bogus Bands"
+title: "7 Weird, Wacky Things All Best Friends do"
+description: "Your BFF is so much more than just a friend--she's practically your sister."
 url: "https://funny.allwomenstalk.com/weird-wacky-things-all-best-friends-do/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Weird, Wacky Things All Best Friends do ...
+# 7 Weird, Wacky Things All Best Friends do
 
 Your BFF is so much more than just a friend--she's practically your sister. She's been with you through it all, so she's seen you at your best and at your worst. Although she's witnessed every side of you, her favorite is your psychotic side, the side that you'd be embarrassed for anyone else to see. Here are some weird, wacky things all best friends do:
 
@@ -56,18 +56,18 @@ Go tell your BFF that you love her! She deserves to be complimented, so don't fo
 
 ## Related Posts
 
-- [nocholas hoult](https://movies.allwomenstalk.com/news-harry-potter-fans-have-been-waiting-for/)
-- [attempt to fly](https://travel.allwomenstalk.com/here-are-the-failed-flight-attempts-humanity-will-always-remember/)
-- [awesome creations](https://lifestyle.allwomenstalk.com/is-this-americas-great-artist-the-awesome-creations-of-jeff-koons/)
-- [beryl utah hotels](https://travel.allwomenstalk.com/coffins-cars-and-cribs-the-craziest-hotel-beds/)
-- [meaning of goosebumps](https://lifestyle.allwomenstalk.com/things-that-are-sure-to-give-you-goosebumps/)
-- [humans of new york santa](https://inspiration.allwomenstalk.com/inspirational-humans-of-new-york-hony-stories/)
-- [dowager countess downton abbey memes](https://movies.allwomenstalk.com/down-about-the-end-of-downton-abbey-steal-these-dowager-quotes-so-the-series-lives-on/)
-- [phobias list](https://lifestyle.allwomenstalk.com/eek-these-phobia-infographics-might-freak-you-out/)
-- [much marcle yew tree](https://lifestyle.allwomenstalk.com/youve-never-seen-anything-quite-like-these-ancient-trees/)
 - [death valley ufo](https://lifestyle.allwomenstalk.com/weird-ancient-alien-myths-that-will-not-let-you-sleep-at-night/)
-- [7 Outrageously Excellent Ways to Find New Friends ...](https://lifestyle.allwomenstalk.com/outrageously-excellent-ways-to-find-new-friends/)
-- [7 Ways to Be a Great Friend ...](https://allwomenstalk.com/7-ways-to-be-a-great-friend/)
+- [phobias list](https://lifestyle.allwomenstalk.com/eek-these-phobia-infographics-might-freak-you-out/)
+- [awesome creations](https://lifestyle.allwomenstalk.com/is-this-americas-great-artist-the-awesome-creations-of-jeff-koons/)
+- [meaning of goosebumps](https://lifestyle.allwomenstalk.com/things-that-are-sure-to-give-you-goosebumps/)
+- [dowager countess downton abbey memes](https://movies.allwomenstalk.com/down-about-the-end-of-downton-abbey-steal-these-dowager-quotes-so-the-series-lives-on/)
+- [attempt to fly](https://travel.allwomenstalk.com/here-are-the-failed-flight-attempts-humanity-will-always-remember/)
+- [nocholas hoult](https://movies.allwomenstalk.com/news-harry-potter-fans-have-been-waiting-for/)
+- [humans of new york santa](https://inspiration.allwomenstalk.com/inspirational-humans-of-new-york-hony-stories/)
+- [much marcle yew tree](https://lifestyle.allwomenstalk.com/youve-never-seen-anything-quite-like-these-ancient-trees/)
+- [beryl utah hotels](https://travel.allwomenstalk.com/coffins-cars-and-cribs-the-craziest-hotel-beds/)
+- [7 Outrageously Excellent Ways to Find New Friends](https://lifestyle.allwomenstalk.com/outrageously-excellent-ways-to-find-new-friends/)
+- [7 Ways to Be a Great Friend](https://allwomenstalk.com/7-ways-to-be-a-great-friend/)
 
 ## Site Information
 

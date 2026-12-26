@@ -1,12 +1,12 @@
 ---
-title: "9 Harry Potter Pick-up Lines That'll Work on Any Potterhead ..."
-description: "My Name May Not Be Luna, but I Sure Know How to Lovegood; Going to Bed? Mind if I Slytherin?; I Was the One Who Gave Moaning Myrtle Her Nickname"
+title: "9 Harry Potter Pick-up Lines That'll Work on Any Potterhead"
+description: "If you've read every book and seen all of the films, you're going to love using Harry Potter pick-up lines. K."
 url: "https://funny.allwomenstalk.com/harry-potter-pick-up-lines-thatll-work-on-any-potterhead/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2014-10-30"
 ---
 
-# 9 Harry Potter Pick\-up Lines That'll Work on Any Potterhead ...
+# 9 Harry Potter Pick\-up Lines That'll Work on Any Potterhead
 
 If you've read every book and seen all of the films, you're going to love using Harry Potter pick-up lines. You don't have to forget about your love of Hogwarts, just because J.K. Rowling supposedly finished writing about the school. You can still reference it as much as you'd like by using these Harry Potter pick-up lines. If you use them on a fellow fan, they're sure to fall for you.
 
@@ -50,18 +50,18 @@ Harry Potter shall never be forgotten, because the books and movies have such a 
 
 ## Related Posts
 
-- [how do you answer what's up](https://funny.allwomenstalk.com/funny-replies-for-when-youre-asked-whats-up/)
-- [negative words to remove from your vocabulary](https://inspiration.allwomenstalk.com/negative-words-to-remove-from-your-vocabulary-to-be-happier/)
-- [slang of the 60s](https://funny.allwomenstalk.com/ridiculous-60s-slang-words-to-bring-back/)
-- [crazy grandma memes](https://funny.allwomenstalk.com/hilarious-grandmas-has-yours-ever-given-you-advice-as-crazy-as-this/)
-- [learn new language online free](https://lifestyle.allwomenstalk.com/best-ways-to-learn-languages-for-free-online/)
-- [hilarious period jokes](https://funny.allwomenstalk.com/comebacks-for-when-youre-asked-if-youre-on-your-period/)
-- [only just saw this](https://funny.allwomenstalk.com/different-text-messages-and-what-they-really-mean/)
-- [tsunaina plastic surgery](https://lifestyle.allwomenstalk.com/phrases-you-can-use-to-earn-trust/)
 - [inappropriate spelling](https://funny.allwomenstalk.com/try-not-to-laugh-at-these-childrens-inappropriate-spelling-errors/)
+- [only just saw this](https://funny.allwomenstalk.com/different-text-messages-and-what-they-really-mean/)
+- [negative words to remove from your vocabulary](https://inspiration.allwomenstalk.com/negative-words-to-remove-from-your-vocabulary-to-be-happier/)
+- [tsunaina plastic surgery](https://lifestyle.allwomenstalk.com/phrases-you-can-use-to-earn-trust/)
+- [slang of the 60s](https://funny.allwomenstalk.com/ridiculous-60s-slang-words-to-bring-back/)
+- [learn new language online free](https://lifestyle.allwomenstalk.com/best-ways-to-learn-languages-for-free-online/)
 - [oxford dictionary word of the year 2014](https://lifestyle.allwomenstalk.com/oxford-dictionaries-has-spoken-2014s-word-of-the-year-is/)
-- [7 Good Pick-up Lines and How to Use Them Properly ...](https://love.allwomenstalk.com/good-pick-up-lines-and-how-to-use-them-properly/)
-- [9 Easy Ways to Ask a Guy out ...](https://love.allwomenstalk.com/easy-ways-to-ask-a-guy-out/)
+- [how do you answer what's up](https://funny.allwomenstalk.com/funny-replies-for-when-youre-asked-whats-up/)
+- [hilarious period jokes](https://funny.allwomenstalk.com/comebacks-for-when-youre-asked-if-youre-on-your-period/)
+- [crazy grandma memes](https://funny.allwomenstalk.com/hilarious-grandmas-has-yours-ever-given-you-advice-as-crazy-as-this/)
+- [7 Good Pick-up Lines and How to Use Them Properly](https://love.allwomenstalk.com/good-pick-up-lines-and-how-to-use-them-properly/)
+- [9 Easy Ways to Ask a Guy out](https://love.allwomenstalk.com/easy-ways-to-ask-a-guy-out/)
 
 ## Site Information
 

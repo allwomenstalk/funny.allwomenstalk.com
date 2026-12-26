@@ -1,12 +1,12 @@
 ---
-title: "! We Found Waldo ..."
-description: "Yoga in the Park; ... and Maybe Ballet in the Park?; At the Beach; With His Lady Friend?; Feeding the Birds"
+title: "! We Found Waldo"
+description: "If you've spent even one moment of your childhood - or let's be honest, adulthood - wondering \"where's Waldo?\""
 url: "https://funny.allwomenstalk.com/look-we-found-waldo/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2018-02-20"
 ---
 
-# ! We Found Waldo ...
+# ! We Found Waldo
 
 If you've spent even one moment of your childhood - or let's be honest, adulthood - wondering "where's Waldo?" then you've had an awesome childhood (or adulthood). We've caught up to Waldo recently, and here he is, in a few settings where he's surprisingly easy to spot.
 
@@ -104,18 +104,18 @@ If you've spent even one moment of your childhood - or let's be honest, adulthoo
 
 ## Related Posts
 
-- [Short Story: the Bachelorette (Part 3) ...](https://7fun.net/short-story-the-bachelorette-part-3/)
-- [Coming out Secrets from the LGBT ...](https://lifestyle.allwomenstalk.com/coming-out-secrets-from-the-lgbt/)
-- [Short Story: the Bachelorette (Part 4) ...](https://love.allwomenstalk.com/short-story-the-bachelorette-part-4/)
-- [Why "Friends" is Still the Best Show out There ...](https://movies.allwomenstalk.com/why-friends-is-still-the-best-show-out-there/)
-- [Short Story: the Bachelorette (Part 5) ...](https://love.allwomenstalk.com/short-story-the-bachelorette-part-5/)
-- [The Most Anticipated Video Games of 2016 ...](https://lifestyle.allwomenstalk.com/the-most-anticipated-video-games-of/)
-- [The New Dating Site for Disney Lovers ...](https://love.allwomenstalk.com/the-new-dating-site-for-disney-lovers/)
-- [Short Story: the Bachelorette (Part 2) ...](https://love.allwomenstalk.com/short-story-the-bachelorette-part-2/)
-- [Challenge Yourself to Watch This without Laughing ...](https://funny.allwomenstalk.com/challenge-yourself-to-watch-this-without-laughing-or-grinning/)
-- [Short Story: Dancing in the Sky ...](https://love.allwomenstalk.com/short-story-dancing-in-the-sky/)
-- [The Magical Journey across Middle Earth Continues ...](https://celebs.allwomenstalk.com/the-magical-journey-across-middle-earth-continues/)
-- [We Are the Wal-Mart Cat: Life through the Eyes of ...](https://allwomenstalk.com/we-are-the-wal-mart-cat-life-through-the-eyes-of-the-royal-feline-with-or-without-bennies/)
+- [The New Dating Site for Disney Lovers](https://love.allwomenstalk.com/the-new-dating-site-for-disney-lovers/)
+- [Why "Friends" is Still the Best Show out There](https://movies.allwomenstalk.com/why-friends-is-still-the-best-show-out-there/)
+- [Short Story: the Bachelorette (Part 3)](https://7fun.net/short-story-the-bachelorette-part-3/)
+- [Coming out Secrets from the LGBT](https://lifestyle.allwomenstalk.com/coming-out-secrets-from-the-lgbt/)
+- [Short Story: the Bachelorette (Part 2)](https://love.allwomenstalk.com/short-story-the-bachelorette-part-2/)
+- [Short Story: Dancing in the Sky](https://love.allwomenstalk.com/short-story-dancing-in-the-sky/)
+- [The Most Anticipated Video Games of 2016](https://lifestyle.allwomenstalk.com/the-most-anticipated-video-games-of/)
+- [Short Story: the Bachelorette (Part 4)](https://love.allwomenstalk.com/short-story-the-bachelorette-part-4/)
+- [Short Story: the Bachelorette (Part 5)](https://love.allwomenstalk.com/short-story-the-bachelorette-part-5/)
+- [Challenge Yourself to Watch This without Laughing or Grinning](https://funny.allwomenstalk.com/challenge-yourself-to-watch-this-without-laughing-or-grinning/)
+- [The Magical Journey across Middle Earth Continues](https://celebs.allwomenstalk.com/the-magical-journey-across-middle-earth-continues/)
+- [We Are the Wal-Mart Cat: Life through the Eyes of the Royal Feline (with or without Bennies)](https://allwomenstalk.com/we-are-the-wal-mart-cat-life-through-the-eyes-of-the-royal-feline-with-or-without-bennies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Ridiculous Words That Used to Be Considered Curses ..."
-description: "'Snails; By God's Bones; Sard; Trollop; Rover Cripes"
+title: "9 Ridiculous Words That Used to Be Considered Curses"
+description: "We all have our favorite curse words, whether we feel comfortable using them or not. However, some of them didn't even exist a few decades ago."
 url: "https://funny.allwomenstalk.com/ridiculous-words-that-used-to-be-considered-curses/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2023-02-27"
 ---
 
-# 9 Ridiculous Words That Used to Be Considered Curses ...
+# 9 Ridiculous Words That Used to Be Considered Curses
 
 We all have our favorite curse words, whether we feel comfortable using them or not. However, some of them didn't even exist a few decades ago. Back then, they had an entirely different set of curse words, most of which sound funny to us today. Here are some vintage curse words that you can use in this century without offending anybody:
 
@@ -50,18 +50,18 @@ Our language is constantly changing, even when you don't realize it. It's why so
 
 ## Related Posts
 
-- [is conversate a real word](https://lifestyle.allwomenstalk.com/words-you-use-that-dont-actually-exist-in-dictionaries/)
-- [text before calling](https://lifestyle.allwomenstalk.com/important-times-to-call-instead-of-text/)
-- [how many unwritten rules of texting are there](https://lifestyle.allwomenstalk.com/unwritten-rules-of-texting-you-should-know/)
-- [truth or dare pick up lines](https://funny.allwomenstalk.com/funniest-things-to-ask-during-truth-or-dare/)
-- [kissing humor](https://funny.allwomenstalk.com/cute-jokes-about-kissing/)
-- [how to turn down a date](https://funny.allwomenstalk.com/funny-responses-to-use-when-turning-down-a-date/)
-- [invented words by shakespeare](https://lifestyle.allwomenstalk.com/words-invented-by-shakespeare-we-still-use-today/)
-- [how to reply to a compliment on instagram](https://funny.allwomenstalk.com/funny-responses-for-when-you-need-to-accept-a-compliment/)
-- [glamorous words](https://lifestyle.allwomenstalk.com/classy-words-to-use-to-sound-like-a-lady/)
 - [charmander pick up lines](https://funny.allwomenstalk.com/silly-pokemon-pick-up-lines/)
-- [7 Everyday Phrases Attributed to Shakespeare ...](https://lifestyle.allwomenstalk.com/everyday-phrases-attributed-to-shakespeare/)
-- [10 Funny Things That Children Say ...](https://allwomenstalk.com/10-funny-things-that-children-say/)
+- [how to reply to a compliment on instagram](https://funny.allwomenstalk.com/funny-responses-for-when-you-need-to-accept-a-compliment/)
+- [how to turn down a date](https://funny.allwomenstalk.com/funny-responses-to-use-when-turning-down-a-date/)
+- [truth or dare pick up lines](https://funny.allwomenstalk.com/funniest-things-to-ask-during-truth-or-dare/)
+- [how many unwritten rules of texting are there](https://lifestyle.allwomenstalk.com/unwritten-rules-of-texting-you-should-know/)
+- [text before calling](https://lifestyle.allwomenstalk.com/important-times-to-call-instead-of-text/)
+- [is conversate a real word](https://lifestyle.allwomenstalk.com/words-you-use-that-dont-actually-exist-in-dictionaries/)
+- [invented words by shakespeare](https://lifestyle.allwomenstalk.com/words-invented-by-shakespeare-we-still-use-today/)
+- [glamorous words](https://lifestyle.allwomenstalk.com/classy-words-to-use-to-sound-like-a-lady/)
+- [kissing humor](https://funny.allwomenstalk.com/cute-jokes-about-kissing/)
+- [7 Everyday Phrases Attributed to Shakespeare](https://lifestyle.allwomenstalk.com/everyday-phrases-attributed-to-shakespeare/)
+- [10 Funny Things That Children Say](https://allwomenstalk.com/10-funny-things-that-children-say/)
 
 ## Site Information
 

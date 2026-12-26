@@ -1,12 +1,12 @@
 ---
-title: "9 Ridiculous Things You Should Never Say to a Police Officer ..."
-description: "\"You're Kinda Short for a Police Officer.\"; \"I Was Speeding, What about You?\""
+title: "9 Ridiculous Things You Should Never Say to a Police Officer"
+description: "If you have had the misfortune of being arrested for being a naughty girl (or boy), there are certain things you should never say to a police officer, as…"
 url: "https://funny.allwomenstalk.com/hilariously-ridiculous-things-you-should-never-say-to-a-police-officer/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2022-04-10"
 ---
 
-# 9 Ridiculous Things You Should Never Say to a Police Officer ...
+# 9 Ridiculous Things You Should Never Say to a Police Officer
 
 If you have had the misfortune of being arrested for being a naughty girl (or boy), there are certain things you should never say to a police officer, as it's likely to do you more harm than good. If you have ever been stopped by the police, you will know what a nerve-wracking experience it is. I don't know about you but whenever I'm driving and a police car is behind me and even though I know I have done nothing wrong, I break out into a cold sweat, am overcome with feelings of guilt for no apparent reason and have this fear of doing something wrong solely because they're behind me. Here are some things you should never say to a police officer if you are ever stopped.
 
@@ -50,18 +50,18 @@ So, if you are ever stopped by a police officer in the future, firstly, shame on
 
 ## Related Posts
 
-- [how much alone time do introverts need](https://inspiration.allwomenstalk.com/things-you-should-never-say-to-introverts/)
 - [average price for tattoos](https://lifestyle.allwomenstalk.com/types-of-tattoos-to-avoid/)
-- [why do i sneeze when cooking](https://food.allwomenstalk.com/things-you-should-not-do-while-cooking/)
-- [little girls taboo](https://parenting.allwomenstalk.com/toys-you-should-not-buy-for-your-little-girl/)
-- [should you brag in your college essay](https://teen.allwomenstalk.com/things-to-avoid-when-writing-a-college-essay/)
-- [how to lose weight as a stay at home mom](https://parenting.allwomenstalk.com/worst-things-to-say-to-a-stay-at-home-mom/)
-- [three ways how travellers should be considerate to...](https://travel.allwomenstalk.com/things-you-should-never-do-on-public-transport/)
 - [first day at work funny](https://funny.allwomenstalk.com/worst-things-to-say-on-your-first-day-at-work/)
-- [7 Hilariously Terrible Online Dating Photos Men Sh...](https://funny.allwomenstalk.com/hilariously-terrible-online-dating-photos-men-should-avoid/)
+- [how much alone time do introverts need](https://inspiration.allwomenstalk.com/things-you-should-never-say-to-introverts/)
+- [three ways how travellers should be considerate towards travellers when using public transport](https://travel.allwomenstalk.com/things-you-should-never-do-on-public-transport/)
+- [7 Hilariously Terrible Online Dating Photos Men Should Avoid](https://funny.allwomenstalk.com/hilariously-terrible-online-dating-photos-men-should-avoid/)
+- [little girls taboo](https://parenting.allwomenstalk.com/toys-you-should-not-buy-for-your-little-girl/)
+- [why do i sneeze when cooking](https://food.allwomenstalk.com/things-you-should-not-do-while-cooking/)
 - [how to ruin a date in the first minute](https://funny.allwomenstalk.com/things-that-ruin-a-date-instantly/)
-- [9 Things Not to Say via Text Message ...](https://lifestyle.allwomenstalk.com/things-not-to-say-via-text-message/)
-- [8 Questions You Should Never Ask ...](https://allwomenstalk.com/8-questions-you-should-never-ask/)
+- [how to lose weight as a stay at home mom](https://parenting.allwomenstalk.com/worst-things-to-say-to-a-stay-at-home-mom/)
+- [should you brag in your college essay](https://teen.allwomenstalk.com/things-to-avoid-when-writing-a-college-essay/)
+- [9 Things Not to Say via Text Message](https://lifestyle.allwomenstalk.com/things-not-to-say-via-text-message/)
+- [8 Questions You Should Never Ask](https://allwomenstalk.com/8-questions-you-should-never-ask/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "13 Photos of Frogs That Perfectly Describe Your Teen Years ..."
-description: "The Dreamer; Caught in the Act; Guilty as Charged; Texting; Playing It Cool"
+title: "13 Photos of Frogs That Perfectly Describe Your Teen Years"
+description: "I was lying in bed sleepless a few nights ago and my mind started wandering to the weirdest places, so I found myself thinking what life as a frog must…"
 url: "https://funny.allwomenstalk.com/photos-of-frogs-that-perfectly-describe-your-teen-years/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 13 Photos of Frogs That Perfectly Describe Your Teen Years ...
+# 13 Photos of Frogs That Perfectly Describe Your Teen Years
 
 I was lying in bed sleepless a few nights ago and my mind started wandering to the weirdest places, so I found myself thinking what life as a frog must be like (yes, I'm deep like that); I turned on the PC and, tons of cute photos of frogs later, this silly article idea came to be. If you're looking for a useless (but fun) way to postpone whatever work you have to be doing right now, check out these adorable photos of frogs that perfectly describe your teen years!
 
@@ -92,18 +92,18 @@ You can go back to work now; you've reached the end of my list. I hope you enjoy
 
 ## Related Posts
 
-- [mauve stinger wow](https://lifestyle.allwomenstalk.com/a-photographic-insight-into-the-world-of-jellyfish/)
-- [men taking selfies](https://lifestyle.allwomenstalk.com/crazy-reasons-guys-take-way-too-many-selfies/)
-- [crazy selfie](https://lifestyle.allwomenstalk.com/bizarre-selfie-studies-you-should-know-about/)
-- [best accessories instagram accounts](https://fashion.allwomenstalk.com/instagram-accounts-to-follow-if-you-love-accessories/)
-- [plant based instagram](https://food.allwomenstalk.com/delicious-instagram-vegan-accounts-you-should-be-following-2/)
-- [teen girl selfie planner](https://lifestyle.allwomenstalk.com/fun-things-to-do-with-your-selfies/)
-- [cute couple pic](https://love.allwomenstalk.com/cute-couple-photos-to-recreate-this-winter/)
 - [top yoga instagram accounts](https://fitness.allwomenstalk.com/yoga-inspirational-instagram-accounts-to-follow/)
-- [dress up challenge ideas](https://inspiration.allwomenstalk.com/ready-set-click-photo-challenges-for/)
+- [best accessories instagram accounts](https://fashion.allwomenstalk.com/instagram-accounts-to-follow-if-you-love-accessories/)
+- [mauve stinger wow](https://lifestyle.allwomenstalk.com/a-photographic-insight-into-the-world-of-jellyfish/)
 - [pinterest lamb cake fail](https://funny.allwomenstalk.com/hilarious-pinterest-fails/)
-- [9 Friendship Quotes ...](https://lifestyle.allwomenstalk.com/friendship-quotes/)
-- [10 Coolest Insects ...](https://allwomenstalk.com/10-coolest-insects/)
+- [teen girl selfie planner](https://lifestyle.allwomenstalk.com/fun-things-to-do-with-your-selfies/)
+- [crazy selfie](https://lifestyle.allwomenstalk.com/bizarre-selfie-studies-you-should-know-about/)
+- [cute couple pic](https://love.allwomenstalk.com/cute-couple-photos-to-recreate-this-winter/)
+- [dress up challenge ideas](https://inspiration.allwomenstalk.com/ready-set-click-photo-challenges-for/)
+- [men taking selfies](https://lifestyle.allwomenstalk.com/crazy-reasons-guys-take-way-too-many-selfies/)
+- [plant based instagram](https://food.allwomenstalk.com/delicious-instagram-vegan-accounts-you-should-be-following-2/)
+- [9 Friendship Quotes](https://lifestyle.allwomenstalk.com/friendship-quotes/)
+- [10 Coolest Insects](https://allwomenstalk.com/10-coolest-insects/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Hilarious Women Who Are Killing the Comedy Game ..."
-description: "Amy Poehler; Amy Schumer; Chelsea Peretti; Shelby Fero; June Diane Raphael"
+title: "9 Hilarious Women Who Are Killing the Comedy Game"
+description: "I adore comedy. One of my secret dreams involves trying a stand-up routine at some random open mic or amateur night."
 url: "https://funny.allwomenstalk.com/hilarious-women-who-are-killing-the-comedy-game/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 9 Hilarious Women Who Are Killing the Comedy Game ...
+# 9 Hilarious Women Who Are Killing the Comedy Game
 
 I adore comedy. One of my secret dreams involves trying a stand-up routine at some random open mic or amateur night. Until I'm brave enough to do that, I'm happy to spend my time watching and listening to my favorite comedians – and my favorite comediennes. There's this unfounded, ridiculous idea that women aren't funny. That is kind of crap. Women are hilarious. At least, these women are hilarious.
 
@@ -50,18 +50,18 @@ All right, stalkers, speak up! Who are your favorite comediennes? We're talking 
 
 ## Related Posts
 
-- [patricia bright and mike](https://parenting.allwomenstalk.com/the-ultimate-hot-mama-of-youtube-right-here/)
-- [woman empowerment quotes](https://celebs.allwomenstalk.com/quotes-on-female-empowerment/)
 - [muslim engagement rings](https://wedding.allwomenstalk.com/beyond-stunning-muslim-brides-we-can-all-be-envious-of/)
-- [mother nature](https://lifestyle.allwomenstalk.com/heres-a-proof-that-mother-nature-is-stronger-than-any-man/)
-- [video game characters girl](https://apps.allwomenstalk.com/most-badass-female-video-game-characters/)
-- [hottest ballet dancers](https://lifestyle.allwomenstalk.com/ballet-dancers-who-are-talented-af/)
-- [internet chick](https://fashion.allwomenstalk.com/the-hottest-chick-on-the-internet-for-black-girls-to-check-out/)
-- [inspiring women podcast](https://inspiration.allwomenstalk.com/inspiring-women-run-podcasts-to-listen-to-this-weekend/)
 - [epitome of class](https://fashion.allwomenstalk.com/check-out-this-woman-for-the-epitome-of-class-and-beauty/)
+- [hottest ballet dancers](https://lifestyle.allwomenstalk.com/ballet-dancers-who-are-talented-af/)
+- [mother nature](https://lifestyle.allwomenstalk.com/heres-a-proof-that-mother-nature-is-stronger-than-any-man/)
+- [internet chick](https://fashion.allwomenstalk.com/the-hottest-chick-on-the-internet-for-black-girls-to-check-out/)
 - [youtubeig](https://makeup.allwomenstalk.com/this-youtubeig-queen-is-an-inspiration-to-women-of-colour-everywhere/)
-- [10 Stunning Leading Ladies ...](https://movies.allwomenstalk.com/stunning-leading-ladies/)
-- [8 Notorious Women ...](https://celebs.allwomenstalk.com/8-notorious-women/)
+- [patricia bright and mike](https://parenting.allwomenstalk.com/the-ultimate-hot-mama-of-youtube-right-here/)
+- [inspiring women podcast](https://inspiration.allwomenstalk.com/inspiring-women-run-podcasts-to-listen-to-this-weekend/)
+- [woman empowerment quotes](https://celebs.allwomenstalk.com/quotes-on-female-empowerment/)
+- [video game characters girl](https://apps.allwomenstalk.com/most-badass-female-video-game-characters/)
+- [10 Stunning Leading Ladies](https://movies.allwomenstalk.com/stunning-leading-ladies/)
+- [8 Notorious Women](https://celebs.allwomenstalk.com/8-notorious-women/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "The 17 Best Comebacks for Being Called Lazy ..."
-description: "I’m Too Lazy to Think of a Comeback; I’m Not Lazy. I’m Conserving Energy; I Don’t like Anything That Requires a Bra"
+title: "The 17 Best Comebacks for Being Called Lazy"
+description: "Some people will call you lazy, just because you like to lounge around on your days off. Of course, that doesn't make you lazy."
 url: "https://funny.allwomenstalk.com/the-best-comebacks-for-being-called-lazy/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2023-12-29"
 ---
 
-# The 17 Best Comebacks for Being Called Lazy ...
+# The 17 Best Comebacks for Being Called Lazy
 
 Some people will call you lazy, just because you like to lounge around on your days off. Of course, that doesn't make you lazy. It just makes you good at enjoying a vacation. Whether of not you're legitimately lazy, here are a few of the best comebacks to use the next time someone calls you that:
 
@@ -117,17 +117,17 @@ We're all capable of being lazy every once in a while, so don't worry about it. 
 ## Related Posts
 
 - [funniest roses are red poems](https://funny.allwomenstalk.com/the-funniest-lines-to-use-when-dumping-him/)
-- [11 rules of grammar](https://lifestyle.allwomenstalk.com/grammar-rules-that-most-people-have-never-learned/)
 - [emoji pick up lines](https://funny.allwomenstalk.com/the-biggest-pick-up-line-failures/)
-- [phubbing urban dictionary](https://lifestyle.allwomenstalk.com/urban-dictionary-words-you-need-to-know-to-survive-in/)
-- [busy teacher meme](https://funny.allwomenstalk.com/the-ultimate-teachers-memes-list/)
-- [sign language russian](https://lifestyle.allwomenstalk.com/sign-language-infographics-thatll-make-you-smarter/)
 - [recent additions to the dictionary](https://lifestyle.allwomenstalk.com/a-few-new-words-being-added-to-the-dictionary/)
 - [funny cleanliness quotes](https://funny.allwomenstalk.com/silly-quotes-for-ladies-who-hate-cleaning/)
 - [site:allwomenstalk.com](https://funny.allwomenstalk.com/funny-comebacks-to-catcalls/)
+- [busy teacher meme](https://funny.allwomenstalk.com/the-ultimate-teachers-memes-list/)
+- [phubbing urban dictionary](https://lifestyle.allwomenstalk.com/urban-dictionary-words-you-need-to-know-to-survive-in/)
+- [sign language russian](https://lifestyle.allwomenstalk.com/sign-language-infographics-thatll-make-you-smarter/)
+- [11 rules of grammar](https://lifestyle.allwomenstalk.com/grammar-rules-that-most-people-have-never-learned/)
 - [if you were a holiday you'd be pick up line](https://love.allwomenstalk.com/pickup-lines-to-use-underneath-the-mistletoe/)
-- [7 Popular Excuses for Calling into Work ...](https://allwomenstalk.com/7-popular-excuses-for-calling-into-work/)
-- [7 Fashionable Excuses for Being Late ...](https://fashion.allwomenstalk.com/fashionable-excuses-for-being-late/)
+- [7 Popular Excuses for Calling into Work](https://allwomenstalk.com/7-popular-excuses-for-calling-into-work/)
+- [7 Fashionable Excuses for Being Late](https://fashion.allwomenstalk.com/fashionable-excuses-for-being-late/)
 
 ## Site Information
 

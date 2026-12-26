@@ -1,12 +1,12 @@
 ---
-title: "7 Silly Slang Terms from the '50s to Bring Back ..."
-description: "Backseat Bingo; Big Tickle; Wet Rag; Word from the Bird; Ankle-biter"
+title: "7 Silly Slang Terms from the '50s to Bring Back"
+description: "Every time period has something good to offer, which is why there are slang terms from the '50s that should be brought back."
 url: "https://funny.allwomenstalk.com/silly-slang-terms-from-the-50s-to-bring-back/"
 category: "funny"
-last_updated: "2026-12-21"
+last_updated: "2024-01-08"
 ---
 
-# 7 Silly Slang Terms from the '50s to Bring Back ...
+# 7 Silly Slang Terms from the '50s to Bring Back
 
 Every time period has something good to offer, which is why there are slang terms from the '50s that should be brought back. The words may sound silly now, but think of all of the odd modern terms we have like 'selfie' and 'twerk.' The only reason those phrases don't sound strange to us is because we're familiar with them. Here are some slang terms from the '50s that you'll find silly, although they're no weirder than some of the things we currently say:
 
@@ -42,18 +42,18 @@ Hundreds of slang terms have died out, but we're capable of bringing them back. 
 
 ## Related Posts
 
-- [7 Popular Sayings That Are Just Plain Dumb ...](https://lifestyle.allwomenstalk.com/popular-sayings-that-are-just-plain-dumb/)
-- [marvel chat up lines](https://funny.allwomenstalk.com/funny-comic-book-pick-up-lines-to-use-on-any-marvel-fan/)
-- [when something means something else](https://lifestyle.allwomenstalk.com/colloquial-words-that-used-to-mean-something-else/)
 - [long smart sounding words](https://lifestyle.allwomenstalk.com/intelligent-sounding-words-you-can-easily-slip-into-a-conversation-today/)
-- [slang of the 80s](https://lifestyle.allwomenstalk.com/slang-words-from-the-80s-you-need-to-start-using/)
-- [peter pan puns](https://funny.allwomenstalk.com/of-the-wittiest-puns-you-must-hear/)
-- [western slang terms](https://funny.allwomenstalk.com/funny-old-west-slang-terms-we-should-use-again/)
+- [marvel chat up lines](https://funny.allwomenstalk.com/funny-comic-book-pick-up-lines-to-use-on-any-marvel-fan/)
 - [all intensive purposes other misused phrases](https://funny.allwomenstalk.com/commonly-misused-words-and-expressions-in-my-neck-of-the-woods/)
-- [who invented tv shows](https://movies.allwomenstalk.com/words-invented-by-tv-shows/)
+- [western slang terms](https://funny.allwomenstalk.com/funny-old-west-slang-terms-we-should-use-again/)
+- [slang of the 80s](https://lifestyle.allwomenstalk.com/slang-words-from-the-80s-you-need-to-start-using/)
 - [coldest comebacks](https://funny.allwomenstalk.com/clever-comebacks-to-use-in-any-argument/)
-- [7 Words That Are Funny to Say ...](https://allwomenstalk.com/7-words-that-are-funny-to-say/)
-- [7 Commonly Misused Words and Expressions ...](https://lifestyle.allwomenstalk.com/commonly-misused-words-and-expressions/)
+- [7 Popular Sayings That Are Just Plain Dumb](https://lifestyle.allwomenstalk.com/popular-sayings-that-are-just-plain-dumb/)
+- [who invented tv shows](https://movies.allwomenstalk.com/words-invented-by-tv-shows/)
+- [when something means something else](https://lifestyle.allwomenstalk.com/colloquial-words-that-used-to-mean-something-else/)
+- [peter pan puns](https://funny.allwomenstalk.com/of-the-wittiest-puns-you-must-hear/)
+- [7 Words That Are Funny to Say](https://allwomenstalk.com/7-words-that-are-funny-to-say/)
+- [7 Commonly Misused Words and Expressions](https://lifestyle.allwomenstalk.com/commonly-misused-words-and-expressions/)
 
 ## Site Information
 

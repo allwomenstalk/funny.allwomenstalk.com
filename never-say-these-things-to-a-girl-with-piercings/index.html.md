@@ -3,7 +3,7 @@ title: "Never Say These 7 Things to a Girl with Piercings"
 description: "You love your piercings. Unfortunately, the rest of the world doesn't feel the same."
 url: "https://funny.allwomenstalk.com/never-say-these-things-to-a-girl-with-piercings/"
 category: "funny"
-last_updated: "2022-07-30"
+last_updated: "2026-12-28"
 ---
 
 # Never Say These 7 Things to a Girl with Piercings
@@ -42,7 +42,8 @@ Believe it or not, it's actually possible to have a job with piercings and tatto
 
 ## 6. What else do You Have Pierced [creepy Grin]?
 
-[https://media.giphy.com/media/3oEdv82s0aUQmFAxIA/giphy.gif](https://media.giphy.com/media/3oEdv82s0aUQmFAxIA/giphy.gif)
+![What else do You Have Pierced \[creepy Grin\]?](https://media.giphy.com/media/3oEdv82s0aUQmFAxIA/giphy.gif)
+
 Your body is none of their business.
 
 ## 7. You'd Be so Pretty without All That Metal

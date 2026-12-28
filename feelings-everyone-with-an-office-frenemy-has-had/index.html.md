@@ -3,7 +3,7 @@ title: "17 Feelings Everyone with an Office Frenemy Has Had"
 description: "Ah, the office frenemy – less than a friend, more than a colleague, not quite an enemy … but almost."
 url: "https://funny.allwomenstalk.com/feelings-everyone-with-an-office-frenemy-has-had/"
 category: "funny"
-last_updated: "2023-03-07"
+last_updated: "2026-12-28"
 ---
 
 # 17 Feelings Everyone with an Office Frenemy Has Had
@@ -108,7 +108,8 @@ Doesn't matter if they got fired, promoted, transferred – they're gone!
 
 ## 17. Having a Party Every Day Once They're Gone
 
-[https://media.giphy.com/media/6BJfLW4ecofLy/giphy.gif](https://media.giphy.com/media/6BJfLW4ecofLy/giphy.gif)
+![Having a Party Every Day Once They're Gone](https://media.giphy.com/media/6BJfLW4ecofLy/giphy.gif)
+
 Again, mean-spirited, but who cares?
 
 What's the worst thing your office frenemy does?

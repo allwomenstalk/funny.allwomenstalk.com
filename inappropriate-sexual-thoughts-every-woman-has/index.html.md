@@ -3,7 +3,7 @@ title: "7 Inappropriate Sexual Thoughts Every Woman Has"
 description: "The writers at Women's Health Mag know what it's like to be a woman."
 url: "https://funny.allwomenstalk.com/inappropriate-sexual-thoughts-every-woman-has/"
 category: "funny"
-last_updated: "2024-04-10"
+last_updated: "2026-12-28"
 ---
 
 # 7 Inappropriate Sexual Thoughts Every Woman Has
@@ -48,7 +48,8 @@ When you're naked with others, how could you stop yourself from thinking about s
 
 ## 7. "I Wonder if They Had Sex on This Couch"
 
-[https://media.giphy.com/media/yHUiExmU40A4U/giphy.gif](https://media.giphy.com/media/yHUiExmU40A4U/giphy.gif)
+!["I Wonder if They Had Sex on This Couch"](https://media.giphy.com/media/yHUiExmU40A4U/giphy.gif)
+
 When you're at your friends house, it's hard not to wonder if you're sitting in a place she's slept with her boyfriend.
 
 Do you ever have these inappropriate thoughts pop into your mind?

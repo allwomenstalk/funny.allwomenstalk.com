@@ -3,7 +3,7 @@ title: "Thoughts We've All Had While Giving a Blowjob!"
 description: "Samantha Jones said it best when she said \"You men have no idea what we're dealing with down there."
 url: "https://funny.allwomenstalk.com/thoughts-weve-all-had-while-giving-a-blowjob/"
 category: "funny"
-last_updated: "2024-04-10"
+last_updated: "2026-12-28"
 ---
 
 # Thoughts We've All Had While Giving a Blowjob!
@@ -24,7 +24,8 @@ No matter how much (or how little) experience you've had, there's no escaping th
 
 ## 3. "Should I Make Eye Contact?"
 
-[https://media.giphy.com/media/LZ7zDjZ0znDlm/giphy.gif](https://media.giphy.com/media/LZ7zDjZ0znDlm/giphy.gif)
+!["Should I Make Eye Contact?"](https://media.giphy.com/media/LZ7zDjZ0znDlm/giphy.gif)
+
 Is it rude to stare? Should I close my eyes? Should I look up to see if he's enjoying it? Seriously, what's proper blow job etiquette?!
 
 ## 4. "and We've Got Moans, People!"
@@ -53,7 +54,8 @@ Hello Level 2.
 
 ## 8. "Can't.breathe!"
 
-[https://media.giphy.com/media/C526TuZyim8XC/giphy.gif](https://media.giphy.com/media/C526TuZyim8XC/giphy.gif)
+!["Can't.breathe!"](https://media.giphy.com/media/C526TuZyim8XC/giphy.gif)
+
 When you feel like you're choking and about to throw up on his little friend at the same time and you're like "This is how I'm going to die!".
 
 ## 9. "Okay Control Your Gag Reflex..."

@@ -3,7 +3,7 @@ title: "Yuk! 12 Stomach Churning Kisses We Can't Stand"
 description: "kissing is truly magical, right? Well, yes of course but where there's good, there's also evil and some kisses are downright disgusting!"
 url: "https://funny.allwomenstalk.com/yuk-stomach-churning-kisses-we-cant-stand/"
 category: "funny"
-last_updated: "2023-04-01"
+last_updated: "2026-12-28"
 ---
 
 # Yuk! 12 Stomach Churning Kisses We Can't Stand
@@ -60,7 +60,8 @@ What's the accidental kiss, you ask? Well you know, when you lean in to do the "
 
 ## 9. The "Pecker"
 
-[https://media.giphy.com/media/8lz87DaYAURSo/giphy.gif](https://media.giphy.com/media/8lz87DaYAURSo/giphy.gif)
+![The "Pecker"](https://media.giphy.com/media/8lz87DaYAURSo/giphy.gif)
+
 Yes, pecks are cute but not when it's the only thing you do...over and over. You're not a bird!
 
 ## 10. The "vacuum"

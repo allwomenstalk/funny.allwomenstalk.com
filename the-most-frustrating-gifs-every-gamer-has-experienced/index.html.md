@@ -3,7 +3,7 @@ title: "The Most Frustrating GIFs Every Gamer Has Experienced"
 description: "I'm an avid gamer. I'm a weird gamer, too – I don't branch out often."
 url: "https://funny.allwomenstalk.com/the-most-frustrating-gifs-every-gamer-has-experienced/"
 category: "funny"
-last_updated: "2022-07-31"
+last_updated: "2026-12-28"
 ---
 
 # The Most Frustrating GIFs Every Gamer Has Experienced
@@ -78,7 +78,8 @@ The only thing I really hate about maps is navigating them. It's boring and it t
 
 ## 12. Those Loops
 
-[https://media.giphy.com/media/2idW0HDxx5zCU/giphy.gif](https://media.giphy.com/media/2idW0HDxx5zCU/giphy.gif)
+![Those Loops](https://media.giphy.com/media/2idW0HDxx5zCU/giphy.gif)
+
 But once you perfected this, it was pretty cool, right?
 
 ## 13. WTF?

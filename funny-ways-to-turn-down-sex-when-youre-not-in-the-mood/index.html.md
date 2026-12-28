@@ -3,7 +3,7 @@ title: "7 Funny Ways to Turn down Sex when You're Not in the Mood"
 description: "You shouldn't have sex with your boyfriend whenever he tries to initiate it. If you're not turned on, then don't go through with it just to please him."
 url: "https://funny.allwomenstalk.com/funny-ways-to-turn-down-sex-when-youre-not-in-the-mood/"
 category: "funny"
-last_updated: "2024-03-03"
+last_updated: "2026-12-28"
 ---
 
 # 7 Funny Ways to Turn down Sex when You're Not in the Mood
@@ -36,7 +36,8 @@ Here's a line to use on a stranger at the bar. After all, you're the sexiest wom
 
 ## 5. You Can’t Touch This
 
-[https://media.giphy.com/media/352iODH9ALg7C/giphy.gif](https://media.giphy.com/media/352iODH9ALg7C/giphy.gif)
+![You Can’t Touch This](https://media.giphy.com/media/352iODH9ALg7C/giphy.gif)
+
 When all else fails, you might as well quote a hit song. If your man still tries to have sex with you, then you can start singing the rest of the lyrics. It should be a big enough turn off to get him to leave you alone.
 
 ## 6. I’m Trying to Get a Gold Medal in Abstinence

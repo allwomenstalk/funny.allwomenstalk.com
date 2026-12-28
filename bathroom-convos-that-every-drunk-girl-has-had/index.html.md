@@ -3,7 +3,7 @@ title: "18 Bathroom Convos That Every Drunk Girl Has Had"
 description: "The powder room is always an interesting place. I don't know what guys do in the bathroom, but there's a certain level of bonding in the women's room."
 url: "https://funny.allwomenstalk.com/bathroom-convos-that-every-drunk-girl-has-had/"
 category: "funny"
-last_updated: "2022-07-31"
+last_updated: "2026-12-28"
 ---
 
 # 18 Bathroom Convos That Every Drunk Girl Has Had
@@ -36,7 +36,8 @@ Happens every time, doesn't it? Trust in your sisters, though – unless you're 
 
 ## 5. “Boys Are so Dumb.”
 
-[https://media.giphy.com/media/c50XYN6BwRIU8/giphy.gif](https://media.giphy.com/media/c50XYN6BwRIU8/giphy.gif)
+![“Boys Are so Dumb.”](https://media.giphy.com/media/c50XYN6BwRIU8/giphy.gif)
+
 There will always be a girl with a broken heart in a bar bathroom. Always.
 
 ## 6. “Should We Take Another Shot?”
@@ -107,7 +108,8 @@ Ladies, always let this girl go ahead of you. She deserves some frontsies.
 
 ## 17. “I Love Your Top!”
 
-[https://media.giphy.com/media/z44UfaKcn6Pcc/giphy.gif](https://media.giphy.com/media/z44UfaKcn6Pcc/giphy.gif)
+![“I Love Your Top!”](https://media.giphy.com/media/z44UfaKcn6Pcc/giphy.gif)
+
 Remember, compliments abound in the bathroom.
 
 ## 18. “do I Look Ugly?”
